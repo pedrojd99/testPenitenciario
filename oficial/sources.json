@@ -1,0 +1,86 @@
+{
+  "_comentario": "Catalogo de fuentes oficiales ACAIP. Las urls.test/supuestos/plantilla apuntan a un PDF combinado. Si una convocatoria tiene la plantilla separada en test y supuestos, se usa plantilla_test y plantilla_supuestos.",
+  "convocatorias": {
+    "OEP_2025": {
+      "fecha_examen": "2026-01-19",
+      "plazas_aprox": 900,
+      "fuente_principal": "ACAIP",
+      "urls": {
+        "test": "https://www.acaip.es/areas/concursos-oposiciones/oposiciones/cuerpo-ayudantes/item/download/2277_1e54fd4e5d9d8af98207975ddc7551ba",
+        "supuestos": "https://www.acaip.es/areas/concursos-oposiciones/oposiciones/cuerpo-ayudantes/item/download/2278_a3da673035e1f7b47ab1c38140e609ed",
+        "plantilla": "https://www.acaip.es/areas/concursos-oposiciones/oposiciones/cuerpo-ayudantes/item/download/2273_1779a99e35dc46b3a46e05fa060ab951"
+      }
+    },
+    "OEP_2024": {
+      "fecha_examen": "2025-02-02",
+      "plazas_aprox": 900,
+      "fuente_principal": "ACAIP",
+      "urls": {
+        "test": "https://www.acaip.es/areas/concursos-oposiciones/oposiciones/cuerpo-ayudantes/item/download/2173_1505fa26111c86b05cc3df2bc1fa9c9b",
+        "supuestos": "https://www.acaip.es/areas/concursos-oposiciones/oposiciones/cuerpo-ayudantes/item/download/2172_bd40756e7c030555e9949d17b13424f4",
+        "plantilla": "https://www.acaip.es/areas/concursos-oposiciones/oposiciones/cuerpo-ayudantes/item/download/2174_62225bc1e8a69092cacf8e8154b2f5d6"
+      }
+    },
+    "OEP_2023": {
+      "fecha_examen": "2024-02-04",
+      "plazas_aprox": 900,
+      "fuente_principal": "ACAIP",
+      "urls": {
+        "test": "https://www.acaip.es/areas/concursos-oposiciones/oposiciones/cuerpo-ayudantes/item/download/2067_9cf02e680a1b181b5deb9af356e0fb93",
+        "supuestos": "https://www.acaip.es/areas/concursos-oposiciones/oposiciones/cuerpo-ayudantes/item/download/2068_3db0a1ddd15868d813d6bc63d0f899c5",
+        "plantilla": "https://www.acaip.es/areas/concursos-oposiciones/oposiciones/cuerpo-ayudantes/item/download/2072_fd5335b9b66de4a213ba345a02464576"
+      }
+    },
+    "OEP_2021_2022": {
+      "fecha_examen": "2022-12-07",
+      "plazas_aprox": "reducidas (COVID)",
+      "fuente_principal": "ACAIP",
+      "_nota": "Convocatoria agrupada por COVID. Plantillas separadas en test y supuestos.",
+      "urls": {
+        "test": "https://www.acaip.es/areas/concursos-oposiciones/oposiciones/cuerpo-ayudantes/item/download/1865_ea25949f1056fe04eb81f3ca24546b72",
+        "supuestos": "https://www.acaip.es/areas/concursos-oposiciones/oposiciones/cuerpo-ayudantes/item/download/1875_839e2ccad716c98645c6006dcace9e26",
+        "plantilla": "https://www.acaip.es/areas/concursos-oposiciones/oposiciones/cuerpo-ayudantes/item/download/1866_bebfb90c977444bbcea1f3d82ca2bcd0",
+        "plantilla_supuestos": "https://www.acaip.es/areas/concursos-oposiciones/oposiciones/cuerpo-ayudantes/item/download/1874_b26abba3306f0461d169d71abd2a7b7c"
+      }
+    },
+    "OEP_2020": {
+      "fecha_examen": "2021-11-13",
+      "plazas_aprox": 600,
+      "fuente_principal": "ACAIP",
+      "_nota": "Plantillas separadas en test y supuestos. Para enunciados ver respaldo.",
+      "urls": {
+        "test": null,
+        "supuestos": null,
+        "plantilla": "https://www.acaip.es/areas/concursos-oposiciones/oposiciones/cuerpo-ayudantes/item/download/1598_56b391e87fbf712f2cc335dd2db5ee7f",
+        "plantilla_supuestos": "https://www.acaip.es/areas/concursos-oposiciones/oposiciones/cuerpo-ayudantes/item/download/1620_f98e1beda2195a6c233a42526e573101"
+      },
+      "respaldo": "https://funcionarioprisiones.com/examenes-anteriores/"
+    },
+    "OEP_2019": {
+      "fecha_examen": "2020-02-23",
+      "fuente_principal": "prisionesformacion.com",
+      "_nota": "TODOS los PDFs son escaneados. Sin OCR (tesseract+poppler) la plantilla y los enunciados no son extraibles automaticamente. Mirror autorizado de la plantilla oficial.",
+      "_estado": "descargado, requiere OCR",
+      "urls": {
+        "test": "https://prisionesformacion.com/wp-content/uploads/2019_primer_ejercicio_ayudantesiipp.pdf",
+        "supuestos": "https://prisionesformacion.com/wp-content/uploads/2019_segundo_ejercicio_23-02-2020.pdf",
+        "plantilla": "https://prisionesformacion.com/wp-content/uploads/2019_Plantilla_correctora_primer_ejercicio.pdf",
+        "plantilla_supuestos": "https://prisionesformacion.com/wp-content/uploads/2019_Plantilla_correctora_segundo_ejercicio.pdf"
+      },
+      "respaldo_acaip": "https://www.acaip.es/areas/concursos-oposiciones/oposiciones/cuerpo-ayudantes/item/download/561_eb43538b7f714d0183cdef83e25448c6"
+    },
+    "OEP_2018": {
+      "fecha_examen": "2019-01-27",
+      "fuente_principal": "prisionesformacion.com",
+      "_nota": "Enunciados (test y supuestos) son PDF de TEXTO con artefactos OCR-like (extraidos a OEP_2018/test_text.txt y supuestos_text.txt — utiles para alimentar al pipeline de IA con limpieza). Plantillas son escaneadas, requieren OCR.",
+      "_estado": "enunciados extraidos como texto-con-ruido, plantillas requieren OCR",
+      "urls": {
+        "test": "https://prisionesformacion.com/wp-content/uploads/2018_primer_ejercicio_ayudantesiipp.pdf",
+        "supuestos": "https://prisionesformacion.com/wp-content/uploads/OEP2018_examen-supuestos.pdf",
+        "plantilla": "https://prisionesformacion.com/wp-content/uploads/2018_Plantilla_correctora_primer_ejercicio.pdf",
+        "plantilla_supuestos": "https://prisionesformacion.com/wp-content/uploads/OEP2018_2o-ejercicio_plantilla-correctora.pdf"
+      },
+      "respaldo_aladino": "https://aladinoprisiones.com/examen/plantillaayudantes2018.pdf"
+    }
+  }
+}

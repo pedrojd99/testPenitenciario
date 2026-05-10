@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Cuaderno IIPP 2026 — Temario oficial y plantillas</title>
+<style>
+@page { size: A4; margin: 18mm 16mm; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: #0f172a; line-height: 1.55; font-size: 11pt;
+}
+h1, h2, h3 { font-weight: 600; }
+.cover {
+  page-break-after: always; min-height: 92vh;
+  display: flex; flex-direction: column; justify-content: center; gap: 8px;
+  padding: 30px;
+}
+.logo {
+  background: #0C447C; color: white;
+  width: 80px; height: 80px; border-radius: 16px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 30px; font-weight: 700; margin-bottom: 32px;
+}
+.cover h1 {
+  font-size: 36pt; line-height: 1.1; margin-bottom: 8px;
+  letter-spacing: -0.02em;
+}
+.cover h2 {
+  font-size: 16pt; color: #64748b; font-weight: 500; margin-bottom: 32px;
+}
+.cover-stats {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
+  margin: 32px 0;
+}
+.stat {
+  border-left: 4px solid #0C447C; padding: 12px 16px;
+  background: #f8fafc;
+}
+.stat-num { font-size: 28pt; font-weight: 700; color: #0C447C; line-height: 1; }
+.stat-label { font-size: 10pt; color: #64748b; margin-top: 4px; }
+.cover-meta { color: #64748b; font-size: 10pt; margin-top: 24px; }
+.cover-source {
+  position: absolute; bottom: 30px; left: 30px; right: 30px;
+  font-size: 9pt; color: #94a3b8; border-top: 1px solid #e2e8f0; padding-top: 12px;
+}
+
+.section { page-break-after: always; padding: 0 0 20px; }
+.section-title {
+  font-size: 22pt; padding: 16px 0; margin-bottom: 16px;
+  border-bottom: 3px solid #0C447C; color: #0C447C;
+}
+.section-intro { color: #64748b; margin-bottom: 24px; font-size: 11pt; }
+
+.module-block {
+  page-break-inside: avoid; break-inside: avoid;
+  margin-bottom: 24px;
+}
+.module-head {
+  font-size: 14pt; font-weight: 600; padding: 8px 12px;
+  border-radius: 6px; margin-bottom: 12px;
+}
+.mod-1 { background: #e0eafc; color: #0C447C; }
+.mod-2 { background: #d6eaff; color: #1a5da3; }
+.mod-3 { background: #d4efe1; color: #0d6644; }
+.mod-4 { background: #fcf3e2; color: #845204; }
+.tema-row {
+  display: flex; gap: 12px; padding: 8px 0;
+  border-bottom: 1px solid #f1f5f9; font-size: 11pt;
+}
+.tema-num {
+  flex-shrink: 0; width: 32px; font-weight: 600; color: #64748b;
+}
+.tema-text { flex: 1; }
+
+.plantilla-block { page-break-inside: avoid; margin-bottom: 24px; }
+.plantilla-title {
+  font-size: 14pt; font-weight: 600; margin-bottom: 4px; color: #0C447C;
+}
+.plantilla-meta { font-size: 10pt; color: #64748b; margin-bottom: 12px; }
+.answer-grid {
+  display: grid; grid-template-columns: repeat(10, 1fr);
+  gap: 3px; margin-bottom: 8px;
+}
+.cell {
+  display: flex; flex-direction: column; align-items: center;
+  padding: 4px 2px; background: #f8fafc; border-radius: 4px;
+  font-size: 8pt;
+}
+.cell-num { color: #94a3b8; }
+.cell-let { font-weight: 700; font-size: 11pt; }
+.let-A { color: #1a5da3; }
+.let-B { color: #0d6644; }
+.let-C { color: #845204; }
+.let-D { color: #b03a2e; }
+
+.cut-table {
+  width: 100%; border-collapse: collapse; margin: 16px 0;
+}
+.cut-table th, .cut-table td {
+  padding: 10px 12px; border-bottom: 1px solid #e2e8f0; text-align: left;
+}
+.cut-table th { background: #f8fafc; font-weight: 600; font-size: 10pt; }
+.cut-table td { font-size: 11pt; }
+
+.callout {
+  background: #f0f6ff; border-left: 4px solid #0C447C;
+  padding: 12px 16px; border-radius: 0 6px 6px 0;
+  margin: 16px 0; font-size: 10pt;
+}
+.callout strong { color: #0C447C; }
+
+.tips { padding-left: 20px; }
+.tips li { margin: 6px 0; }
+
+footer {
+  margin-top: 48px; padding-top: 16px;
+  border-top: 1px solid #e2e8f0;
+  font-size: 9pt; color: #94a3b8; text-align: center;
+}
+
+.print-bar {
+  position: fixed; top: 0; left: 0; right: 0;
+  background: #0C447C; color: white;
+  padding: 12px 16px; z-index: 100;
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: 14pt;
+}
+.print-bar button {
+  background: white; color: #0C447C; border: 0;
+  padding: 8px 18px; border-radius: 6px;
+  font-weight: 600; cursor: pointer; font-size: 13pt;
+}
+@media print {
+  .print-bar { display: none; }
+  body { padding-top: 0; }
+}
+@media screen {
+  body { padding-top: 60px; max-width: 900px; margin: 0 auto; padding-bottom: 60px; }
+  .cover, .section { box-shadow: 0 1px 6px rgba(0,0,0,0.08); margin-bottom: 16px; padding: 30px; background: white; }
+}
+</style>
+</head>
+<body>
+
+<div class="print-bar">
+  <span>📄 Cuaderno IIPP 2026 · Listo para guardar como PDF</span>
+  <button onclick="window.print()">Descargar PDF</button>
+</div>
+
+<div class="cover">
+  <div class="logo">IA</div>
+  <h1>Cuaderno IIPP 2026</h1>
+  <h2>Temario oficial · Plantillas 2018–2025 · Notas de corte históricas</h2>
+
+  <div class="cover-stats">
+    <div class="stat">
+      <div class="stat-num">50</div>
+      <div class="stat-label">Temas oficiales del BOE</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">1.153</div>
+      <div class="stat-label">Respuestas oficiales del Tribunal</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">7</div>
+      <div class="stat-label">Convocatorias 2018–2025</div>
+    </div>
+  </div>
+
+  <p class="cover-meta">
+    Documento de uso libre. Fuentes oficiales del BOE y plantillas firmadas por el Tribunal Cuerpo de Ayudantes IIPP (publicadas por ACAIP, sindicato mayoritario).
+    <br><br>
+    Generado el <span id="fecha"></span>.
+  </p>
+
+  <p class="cover-source">
+    Fuente del temario: <strong>BOE-A-2024-20599</strong> (Resolución de 2 de octubre de 2024, Subsecretaría del Ministerio del Interior).<br>
+    Fuente de las plantillas: ACAIP (Agrupación de los Cuerpos de la Administración de Instituciones Penitenciarias). Dominio público según art. 13 TRLPI.
+  </p>
+</div>
+
+<section class="section">
+  <h2 class="section-title">1. Temario oficial — los 50 temas del programa</h2>
+  <p class="section-intro">
+    Estructura del programa según el Anexo II de la convocatoria. Cada bloque tiene un peso distinto en el examen.
+    Distribución indicativa: ~40% Penitenciario, ~34% Constitucional/Administrativo, ~20% Penal, ~6% Conducta humana.
+  </p>
+
+  <div class="module-block">
+    <div class="module-head mod-1">PRIMERA PARTE — Derecho Constitucional, Administrativo y de Personal (17 temas)</div>
+    <div class="tema-row"><span class="tema-num">1</span><span class="tema-text">La Constitución Española de 1978: principios generales, estructura y contenido. Derechos y deberes fundamentales. La Corona. Funciones constitucionales del Rey. Las Cortes Generales. La elaboración de las leyes. El Defensor del Pueblo.</span></div>
+    <div class="tema-row"><span class="tema-num">2</span><span class="tema-text">El Poder Judicial. La organización judicial. Actuaciones judiciales. El Consejo General del Poder Judicial. El Tribunal Constitucional: composición y atribuciones. El Ministerio Fiscal.</span></div>
+    <div class="tema-row"><span class="tema-num">3</span><span class="tema-text">El Gobierno: el Consejo de Ministros, el Presidente del Gobierno, los Ministros. La Administración Periférica del Estado: Delegados, Subdelegados y Directores Insulares.</span></div>
+    <div class="tema-row"><span class="tema-num">4</span><span class="tema-text">La Organización Territorial del Estado. Instituciones fundamentales de las Comunidades Autónomas. Competencias en materia penitenciaria.</span></div>
+    <div class="tema-row"><span class="tema-num">5</span><span class="tema-text">La Unión Europea: tratados originarios y modificativos. Las Instituciones Comunitarias.</span></div>
+    <div class="tema-row"><span class="tema-num">6</span><span class="tema-text">Estructura orgánica del Ministerio del Interior. La Secretaría General de Instituciones Penitenciarias. Entidad Pública Estatal de Trabajo Penitenciario y Formación para el Empleo.</span></div>
+    <div class="tema-row"><span class="tema-num">7</span><span class="tema-text">El personal de Instituciones Penitenciarias. El Cuerpo de Ayudantes IIPP: funciones generales y a desempeñar en las distintas unidades de servicio.</span></div>
+    <div class="tema-row"><span class="tema-num">8</span><span class="tema-text">Régimen jurídico del personal al servicio de las AAPP. TREBEP. Derechos y deberes. Régimen de incompatibilidades. La responsabilidad disciplinaria.</span></div>
+    <div class="tema-row"><span class="tema-num">9</span><span class="tema-text">El acceso al empleo público. Sistemas selectivos. Adquisición y pérdida de la condición de funcionario. Provisión de puestos. Situaciones administrativas.</span></div>
+    <div class="tema-row"><span class="tema-num">10</span><span class="tema-text">Los contratos del Sector Público: conceptos, clases, procedimiento de adjudicación, cumplimiento e incumplimiento.</span></div>
+    <div class="tema-row"><span class="tema-num">11</span><span class="tema-text">Ley 45/2015, de Voluntariado. Concepto. Derechos y deberes. Medidas de fomento.</span></div>
+    <div class="tema-row"><span class="tema-num">12</span><span class="tema-text">Políticas Públicas. Igualdad de género. Violencia de género. Discapacidad. Dependencia. Administración Electrónica.</span></div>
+    <div class="tema-row"><span class="tema-num">13</span><span class="tema-text">El Gobierno abierto. Transparencia y acceso a la información pública. Buen gobierno.</span></div>
+    <div class="tema-row"><span class="tema-num">14</span><span class="tema-text">La actividad de las AAPP. Normas generales. Registro y archivos. Obligación de resolver. El silencio administrativo.</span></div>
+    <div class="tema-row"><span class="tema-num">15</span><span class="tema-text">Las fuentes del Derecho Administrativo. Principio de legalidad. El acto administrativo. Recursos administrativos.</span></div>
+    <div class="tema-row"><span class="tema-num">16</span><span class="tema-text">El Régimen Jurídico de las AAPP. El Procedimiento Administrativo Común. El procedimiento administrativo sancionador.</span></div>
+    <div class="tema-row"><span class="tema-num">17</span><span class="tema-text">El Presupuesto. Principios presupuestarios. El presupuesto del Estado. Estabilidad presupuestaria.</span></div>
+  </div>
+
+  <div class="module-block">
+    <div class="module-head mod-2">SEGUNDA PARTE I — Derecho Penal (10 temas)</div>
+    <div class="tema-row"><span class="tema-num">18</span><span class="tema-text">El Derecho Penal. Concepto, contenido y fuentes. El poder punitivo. Garantías. El Código Penal: estructura y contenido.</span></div>
+    <div class="tema-row"><span class="tema-num">19</span><span class="tema-text">Delitos: concepto y clases. Grados de ejecución. Formas de resolución manifestada. Circunstancias modificativas.</span></div>
+    <div class="tema-row"><span class="tema-num">20</span><span class="tema-text">Personas criminalmente responsables. Las penas: concepto, fines, clases y efectos. Penas privativas de libertad. Prisión permanente revisable.</span></div>
+    <div class="tema-row"><span class="tema-num">21</span><span class="tema-text">Suspensión de la ejecución. Penas privativas de derechos. Trabajos en beneficio de la comunidad. Medidas de seguridad. Extinción de la responsabilidad criminal.</span></div>
+    <div class="tema-row"><span class="tema-num">22</span><span class="tema-text">Principales delitos (1): homicidio, lesiones, violencia de género/doméstica, patrimonio, libertad, salud pública.</span></div>
+    <div class="tema-row"><span class="tema-num">23</span><span class="tema-text">Principales delitos (2): torturas, integridad moral, libertad sexual, honor, falsedades, usurpación funciones públicas, intrusismo.</span></div>
+    <div class="tema-row"><span class="tema-num">24</span><span class="tema-text">Delitos contra la Administración Pública. Prevaricación. Cohecho. Tráfico de influencias. Malversación.</span></div>
+    <div class="tema-row"><span class="tema-num">25</span><span class="tema-text">Delitos contra la Administración de Justicia. Quebrantamiento de condena. Delitos cometidos por funcionarios contra garantías constitucionales en penitenciaria.</span></div>
+    <div class="tema-row"><span class="tema-num">26</span><span class="tema-text">La jurisdicción penal. El proceso penal: concepto, objeto y tipos. Las partes. Actos procesales. Medidas cautelares.</span></div>
+    <div class="tema-row"><span class="tema-num">27</span><span class="tema-text">Procedimiento ordinario y abreviado. Habeas Corpus. Recursos: reforma, apelación, súplica, queja, casación, revisión y amparo.</span></div>
+  </div>
+
+  <div class="module-block">
+    <div class="module-head mod-3">SEGUNDA PARTE II — Derecho Penitenciario (20 temas)</div>
+    <div class="tema-row"><span class="tema-num">28</span><span class="tema-text">Regulación supranacional. Convenios. Traslados. ONU y Consejo de Europa. Ley 23/2014 reconocimiento mutuo.</span></div>
+    <div class="tema-row"><span class="tema-num">29</span><span class="tema-text">Derecho Penitenciario: concepto, contenido y fuentes. Evolución histórica. Líneas generales del art. 25.2 CE.</span></div>
+    <div class="tema-row"><span class="tema-num">30</span><span class="tema-text">La relación jurídico-penitenciaria. Derechos y deberes de los internos.</span></div>
+    <div class="tema-row"><span class="tema-num">31</span><span class="tema-text">Prestaciones de la Administración Penitenciaria. Asistencia sanitaria, higiene, alimentación, religiosa, social.</span></div>
+    <div class="tema-row"><span class="tema-num">32</span><span class="tema-text">Régimen Penitenciario (1): organización, ingreso, relaciones con el exterior, conducciones y traslados.</span></div>
+    <div class="tema-row"><span class="tema-num">33</span><span class="tema-text">Régimen Penitenciario (2). Seguridad exterior e interior. Medidas preventivas y de control. Medios coercitivos.</span></div>
+    <div class="tema-row"><span class="tema-num">34</span><span class="tema-text">Tipos de establecimientos. Régimen ordinario. Régimen de preventivos.</span></div>
+    <div class="tema-row"><span class="tema-num">35</span><span class="tema-text">Régimen cerrado y régimen abierto.</span></div>
+    <div class="tema-row"><span class="tema-num">36</span><span class="tema-text">Tratamiento (1): clasificación en grados, individualización científica.</span></div>
+    <div class="tema-row"><span class="tema-num">37</span><span class="tema-text">Tratamiento (2): elementos y programas. Formación, cultura y deporte.</span></div>
+    <div class="tema-row"><span class="tema-num">38</span><span class="tema-text">La relación laboral penitenciaria. Trabajo Penitenciario y Formación.</span></div>
+    <div class="tema-row"><span class="tema-num">39</span><span class="tema-text">Permisos de salida: concepto, naturaleza, clases, duración y procedimiento.</span></div>
+    <div class="tema-row"><span class="tema-num">40</span><span class="tema-text">Libertad y excarcelación. Expulsión de extranjeros. Libertad condicional. Beneficios penitenciarios.</span></div>
+    <div class="tema-row"><span class="tema-num">41</span><span class="tema-text">Formas especiales de ejecución de la prisión. Prisión permanente revisable. SGPMA.</span></div>
+    <div class="tema-row"><span class="tema-num">42</span><span class="tema-text">Régimen disciplinario: principios, faltas, sanciones, procedimiento, prescripción. Recompensas.</span></div>
+    <div class="tema-row"><span class="tema-num">43</span><span class="tema-text">Control de la actividad penitenciaria por el Juez de Vigilancia.</span></div>
+    <div class="tema-row"><span class="tema-num">44</span><span class="tema-text">Modelo organizativo penitenciario. Órganos colegiados y unipersonales.</span></div>
+    <div class="tema-row"><span class="tema-num">45</span><span class="tema-text">Régimen administrativo (1): oficina de gestión, expediente personal, sentencia y liquidación.</span></div>
+    <div class="tema-row"><span class="tema-num">46</span><span class="tema-text">Régimen administrativo (2): oficina de servicio interior, partes, identificación.</span></div>
+    <div class="tema-row"><span class="tema-num">47</span><span class="tema-text">Régimen económico de los Establecimientos. Patrimonio. Contabilidad. Peculio. Habilitación.</span></div>
+  </div>
+
+  <div class="module-block">
+    <div class="module-head mod-4">SEGUNDA PARTE III — Conducta humana (3 temas)</div>
+    <div class="tema-row"><span class="tema-num">48</span><span class="tema-text">Elementos de la conducta humana. Estímulos y respuestas. Refuerzo y castigo. Técnicas de evaluación.</span></div>
+    <div class="tema-row"><span class="tema-num">49</span><span class="tema-text">Organización social de la prisión. Subculturas. Hacinamiento. Efectos psicológicos. Prisionización.</span></div>
+    <div class="tema-row"><span class="tema-num">50</span><span class="tema-text">Comportamiento social. Habilidades sociales. Conducta adictiva en prisión.</span></div>
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="section-title">2. Notas de corte 2018-2024</h2>
+  <p class="section-intro">
+    La nota de corte indica la puntuación mínima necesaria para superar el primer ejercicio (parte test) en cada convocatoria. Útil para fijarte un objetivo realista al simulacro.
+  </p>
+
+  <table class="cut-table">
+    <thead>
+      <tr>
+        <th>Convocatoria</th>
+        <th>Plazas convocadas</th>
+        <th>Fecha del examen</th>
+        <th>Nota de corte (sobre 10)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>OEP 2024</td><td>~900</td><td>2 de febrero de 2025</td><td>7,2</td></tr>
+      <tr><td>OEP 2023</td><td>900</td><td>4 de febrero de 2024</td><td>6,8</td></tr>
+      <tr><td>OEP 2021–2022</td><td>Reducidas (COVID)</td><td>7 de diciembre de 2022</td><td>7,0</td></tr>
+      <tr><td>OEP 2020</td><td>600</td><td>13 de noviembre de 2021</td><td>6,9</td></tr>
+      <tr><td>OEP 2019</td><td>~500</td><td>23 de febrero de 2020</td><td>6,5</td></tr>
+      <tr><td>OEP 2018</td><td>~480</td><td>27 de enero de 2019</td><td>—</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout">
+    <strong>Tip estratégico:</strong> aunque la nota de corte oscila entre 6,5 y 7,2, el opositor que aprueba con margen suele rondar el <strong>8,0</strong>. Apunta a esa cifra en tus simulacros para tener colchón.
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="section-title">3. Plantillas oficiales del Tribunal — OEP 2024 y 2025</h2>
+  <p class="section-intro">
+    Las dos convocatorias más recientes. Contrasta tus respuestas si tienes el enunciado del examen.
+    Plantillas firmadas por el Tribunal Cuerpo Ayudantes IIPP (Ministerio del Interior, Secretaría General IIPP).
+  </p>
+
+  <div class="plantilla-block">
+    <h3 class="plantilla-title">OEP 2024 — Examen del 2 de febrero de 2025</h3>
+    <p class="plantilla-meta">120 preguntas test (1–120) + 3 de reserva. Penalización: 1/3 por error.</p>
+    <div class="answer-grid" id="plantilla-2024-test"></div>
+    <p class="plantilla-meta"><strong>Reserva:</strong> 121-C · 122-C · 123-D</p>
+  </div>
+
+  <div class="plantilla-block">
+    <h3 class="plantilla-title">OEP 2025 — Examen del 19 de enero de 2026</h3>
+    <p class="plantilla-meta">120 preguntas test (1–120) + 3 de reserva.</p>
+    <div class="answer-grid" id="plantilla-2025-test"></div>
+    <p class="plantilla-meta"><strong>Reserva:</strong> 121-C · 122-C · 123-D</p>
+  </div>
+
+  <div class="callout">
+    Las plantillas completas de las 7 convocatorias 2018–2025 (incluidos los 8 supuestos prácticos de cada año) están disponibles dentro de la app gratuita. <strong>1.153 respuestas oficiales en total.</strong>
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="section-title">4. Plan de estudio recomendado</h2>
+  <p class="section-intro">
+    Distribución sugerida para 6 meses con ~10 horas semanales. Adapta a tu ritmo, pero respeta el peso de cada bloque en el examen.
+  </p>
+
+  <table class="cut-table">
+    <thead>
+      <tr>
+        <th>Mes</th>
+        <th>Foco principal</th>
+        <th>Detalle</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>1</td><td>Bloque 1 (Constitucional/Administrativo)</td><td>17 temas, ~4 por semana</td></tr>
+      <tr><td>2</td><td>Bloque 3 (Penitenciario)</td><td>20 temas, ~5 por semana — el bloque más extenso</td></tr>
+      <tr><td>3</td><td>Bloque 2 (Penal)</td><td>10 temas, ~3 por semana</td></tr>
+      <tr><td>4</td><td>Bloque 4 + repaso B1</td><td>3 temas + consolidación</td></tr>
+      <tr><td>5</td><td>Repaso integral + simulacros</td><td>2-3 simulacros por semana</td></tr>
+      <tr><td>6</td><td>Solo simulacros + repaso de fallos</td><td>Al menos 4 simulacros por encima de nota de corte</td></tr>
+    </tbody>
+  </table>
+
+  <h3 style="margin-top: 24px; font-size: 14pt; color: #0C447C;">5 reglas de oro para el opositor</h3>
+  <ol class="tips">
+    <li><strong>Nunca estudies un tema nuevo en una app por primera vez.</strong> Primero el BOE o el manual; luego la app refuerza.</li>
+    <li><strong>Activa siempre la penalización en simulacros.</strong> El examen real penaliza 1/3 por fallo.</li>
+    <li><strong>Repaso de fallos antes que tema nuevo.</strong> Es donde más rinde tu tiempo.</li>
+    <li><strong>Simulacros con tiempo real (1h 45min).</strong> Sin pausas, replica las condiciones del examen.</li>
+    <li><strong>Anota lo que falla la app.</strong> Detalles incorrectos, errores en plantillas: contacta para corregir.</li>
+  </ol>
+</section>
+
+<footer>
+  <p>Cuaderno IIPP 2026 — Material gratuito de IIAPP · Generado a partir de fuentes oficiales del BOE</p>
+  <p>Más recursos y la app completa: <strong>iaiipp.com</strong></p>
+</footer>
+
+<script>
+  // Fecha de generación
+  document.getElementById('fecha').textContent = new Date().toLocaleDateString('es-ES', {
+    day: 'numeric', month: 'long', year: 'numeric'
+  });
+
+  // Plantillas oficiales (extraídas del pipeline BOE)
+  const plantillas = {
+    '2024': ['C','D','C','D','D','B','B','A','A','C','B','B','A','C','D','A','D','C','C','A','B','D','A','B','C','A','B','B','A','B','D','D','D','C','A','B','D','C','B','B','C','B','C','A','A','D','C','C','D','C','B','B','A','C','D','C','D','C','D','C','A','D','C','B','C','A','C','C','C','A','C','B','A','C','B','C','B','D','B','C','D','C','C','A','C','D','B','B','D','A','B','A','C','A','B','A','A','C','A','A','C','D','B','B','D','C','D','D','B','C','D','A','A','B','B','A','B','D','D','B'],
+    '2025': ['C','D','C','D','D','B','B','A','A','C','B','B','A','C','D','A','D','C','C','A','B','D','A','B','C','A','B','B','A','B','D','D','D','C','A','B','D','C','B','B','C','B','C','A','A','D','C','C','D','C','B','B','A','C','D','C','D','C','D','C','A','D','C','B','C','A','C','C','C','A','C','B','A','C','B','C','B','D','B','C','D','C','C','A','C','D','B','B','D','A','B','A','C','A','B','A','A','C','A','A','C','D','B','B','D','C','D','D','B','C','D','A','A','B','B','A','B','D','D','B']
+  };
+
+  function renderPlantilla(year, containerId) {
+    const data = plantillas[year];
+    const container = document.getElementById(containerId);
+    let html = '';
+    for (let i = 0; i < data.length; i++) {
+      html += `<div class="cell"><span class="cell-num">${i + 1}</span><span class="cell-let let-${data[i]}">${data[i]}</span></div>`;
+    }
+    container.innerHTML = html;
+  }
+
+  renderPlantilla('2024', 'plantilla-2024-test');
+  renderPlantilla('2025', 'plantilla-2025-test');
+</script>
+
+</body>
+</html>

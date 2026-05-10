@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Admin — IIAPP Landing</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Inter', system-ui, sans-serif; color: #0f172a; padding: 24px; max-width: 1200px; margin: 0 auto; }
+h1 { font-size: 28px; margin-bottom: 8px; }
+.muted { color: #64748b; }
+.warning {
+  background: #fff8e6; border-left: 4px solid #BA7517;
+  padding: 12px 16px; margin: 16px 0 24px; border-radius: 0 6px 6px 0;
+  font-size: 14px;
+}
+.metrics {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px;
+  margin: 24px 0;
+}
+.metric {
+  background: white; border: 1px solid #e2e8f0; border-radius: 12px;
+  padding: 18px; text-align: center;
+}
+.metric-num { font-size: 28px; font-weight: 700; color: #0C447C; }
+.metric-label { font-size: 13px; color: #64748b; margin-top: 4px; }
+.section { margin-top: 32px; }
+.section h2 { font-size: 18px; margin-bottom: 12px; }
+.actions { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0; }
+.btn {
+  padding: 10px 16px; border-radius: 6px; border: 1px solid #e2e8f0;
+  background: white; color: #0f172a; cursor: pointer; font-size: 14px;
+  font-weight: 500; text-decoration: none; display: inline-block;
+}
+.btn-primary { background: #0C447C; color: white; border-color: #0C447C; }
+.btn-danger { color: #b03a2e; border-color: #b03a2e; }
+.btn:hover { opacity: 0.85; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid #e2e8f0; }
+th { background: #f8fafc; font-weight: 600; }
+.bar {
+  background: #e2e8f0; height: 14px; border-radius: 7px; overflow: hidden;
+  margin-top: 4px;
+}
+.bar-fill { background: #378ADD; height: 100%; }
+.row { display: flex; align-items: center; gap: 12px; }
+.row > span:first-child { min-width: 140px; font-size: 13px; }
+.row > span:last-child { font-size: 12px; color: #64748b; min-width: 60px; text-align: right; }
+.empty { color: #94a3b8; padding: 20px; text-align: center; font-style: italic; }
+.bar-wrap { flex: 1; }
+.progress-bar {
+  background: #e2e8f0; height: 24px; border-radius: 12px; overflow: hidden;
+  position: relative; margin: 16px 0;
+}
+.progress-fill {
+  background: linear-gradient(90deg, #1D9E75, #378ADD);
+  height: 100%; transition: width 0.4s;
+  display: flex; align-items: center; justify-content: center;
+  color: white; font-weight: 600; font-size: 13px;
+}
+</style>
+</head>
+<body>
+
+<h1>📊 Admin · IIAPP Landing</h1>
+<p class="muted">Dashboard privado de la fase de validación. Datos en local, no se envían a ningún servidor.</p>
+
+<div class="warning">
+  <b>⚠ Solo tú ves esto.</b> Esta página no está enlazada desde ningún sitio público y tiene <code>noindex</code>. Asegúrate de NO compartir esta URL.
+</div>
+
+<div class="metrics">
+  <div class="metric">
+    <div class="metric-num" id="m-subs">—</div>
+    <div class="metric-label">Suscriptores</div>
+  </div>
+  <div class="metric">
+    <div class="metric-num" id="m-views">—</div>
+    <div class="metric-label">Page views totales</div>
+  </div>
+  <div class="metric">
+    <div class="metric-num" id="m-conv">—</div>
+    <div class="metric-label">Conversión email</div>
+  </div>
+  <div class="metric">
+    <div class="metric-num" id="m-today">—</div>
+    <div class="metric-label">Suscriptores hoy</div>
+  </div>
+</div>
+
+<div class="section">
+  <h2>Progreso hacia la meta de 200 emails</h2>
+  <div class="progress-bar">
+    <div class="progress-fill" id="progress" style="width: 0%">0 / 200</div>
+  </div>
+  <p class="muted" id="progress-msg">Empieza la difusión y vuelve aquí cada día.</p>
+</div>
+
+<div class="section">
+  <h2>Acciones</h2>
+  <div class="actions">
+    <button class="btn btn-primary" onclick="exportCsv()">📥 Exportar suscriptores (CSV)</button>
+    <button class="btn" onclick="exportJson()">📥 Exportar suscriptores (JSON)</button>
+    <button class="btn" onclick="refresh()">🔄 Actualizar</button>
+    <button class="btn btn-danger" onclick="clearAll()">🗑 Borrar todo</button>
+  </div>
+</div>
+
+<div class="section">
+  <h2>📈 Visitas por día (últimos 30)</h2>
+  <div id="by-day" class="empty">Sin datos todavía</div>
+</div>
+
+<div class="section">
+  <h2>🔗 De dónde llegan los visitantes</h2>
+  <div id="by-ref" class="empty">Sin datos todavía</div>
+</div>
+
+<div class="section">
+  <h2>📄 Páginas más visitadas</h2>
+  <div id="by-path" class="empty">Sin datos todavía</div>
+</div>
+
+<div class="section">
+  <h2>👥 Últimos 20 suscriptores</h2>
+  <div id="subs-table"></div>
+</div>
+
+<div class="section">
+  <h2>💬 Respuestas a "¿qué te falta?"</h2>
+  <p class="muted" style="font-size: 13px; margin-bottom: 8px;">Léelas para ajustar el copy y prioridades del producto.</p>
+  <div id="needs-list"></div>
+</div>
+
+<script src="landing.js"></script>
+<script>
+async function refresh() {
+  // Esperar a que landing.js inicialice
+  if (!window.IIAPP_LANDING || !window.IIAPP_LANDING.list) {
+    setTimeout(refresh, 200);
+    return;
+  }
+
+  const subs = await window.IIAPP_LANDING.list().catch(() => []);
+  const stats = await window.IIAPP_LANDING.stats().catch(() => ({ total: 0, byDay: {}, byRef: {}, byPath: {} }));
+
+  // Métricas top
+  document.getElementById('m-subs').textContent = subs.length;
+  document.getElementById('m-views').textContent = stats.total;
+  const conv = stats.total > 0 ? ((subs.length / stats.total) * 100).toFixed(1) + '%' : '—';
+  document.getElementById('m-conv').textContent = conv;
+
+  const today = new Date().toISOString().split('T')[0];
+  const subsToday = subs.filter(s => s.createdAt && s.createdAt.startsWith(today)).length;
+  document.getElementById('m-today').textContent = subsToday;
+
+  // Progreso
+  const pct = Math.min(100, (subs.length / 200) * 100);
+  const progressEl = document.getElementById('progress');
+  progressEl.style.width = pct + '%';
+  progressEl.textContent = `${subs.length} / 200`;
+  const msgEl = document.getElementById('progress-msg');
+  if (subs.length === 0) msgEl.textContent = 'Empieza la difusión y vuelve aquí cada día.';
+  else if (subs.length < 50) msgEl.textContent = '🟡 <50 emails — sigue difundiendo. Si estás estancado, pivota el mensaje.';
+  else if (subs.length < 100) msgEl.textContent = '🟠 50-100 emails — buena tracción. Sigue empujando para llegar a 200.';
+  else if (subs.length < 200) msgEl.textContent = '🟢 100-200 emails — vas bien. Considera empezar a construir v1 reducido.';
+  else msgEl.textContent = '✅ ¡Pasaste validación! Construye v1 con confianza.';
+
+  // Gráfica visitas por día
+  renderBars('by-day', stats.byDay, true);
+  renderBars('by-ref', stats.byRef);
+  renderBars('by-path', stats.byPath);
+
+  // Tabla suscriptores
+  renderSubs(subs);
+
+  // Necesidades
+  renderNeeds(subs);
+}
+
+function renderBars(elId, data, isDay = false) {
+  const el = document.getElementById(elId);
+  const entries = Object.entries(data || {})
+    .sort((a, b) => isDay ? a[0].localeCompare(b[0]) : b[1] - a[1])
+    .slice(0, isDay ? -30 : 10);
+  if (entries.length === 0) {
+    el.innerHTML = '<div class="empty">Sin datos todavía</div>';
+    return;
+  }
+  const max = Math.max(...entries.map(e => e[1]));
+  el.innerHTML = entries.map(([k, v]) => `
+    <div class="row">
+      <span>${k}</span>
+      <div class="bar-wrap"><div class="bar"><div class="bar-fill" style="width:${(v/max)*100}%"></div></div></div>
+      <span>${v}</span>
+    </div>
+  `).join('');
+}
+
+function renderSubs(subs) {
+  const el = document.getElementById('subs-table');
+  if (!subs.length) {
+    el.innerHTML = '<div class="empty">Aún no hay suscriptores.</div>';
+    return;
+  }
+  const recent = [...subs].reverse().slice(0, 20);
+  el.innerHTML = `
+    <table>
+      <thead><tr><th>Email</th><th>App previa</th><th>Examen</th><th>Fecha</th></tr></thead>
+      <tbody>${recent.map(s => `
+        <tr>
+          <td>${escapeHtml(s.email)}</td>
+          <td>${s.previous_app || '—'}</td>
+          <td>${s.exam_when || '—'}</td>
+          <td>${s.createdAt ? new Date(s.createdAt).toLocaleDateString('es-ES') : '—'}</td>
+        </tr>
+      `).join('')}</tbody>
+    </table>
+  `;
+}
+
+function renderNeeds(subs) {
+  const el = document.getElementById('needs-list');
+  const needs = subs.filter(s => s.need && s.need.length > 0).reverse();
+  if (!needs.length) {
+    el.innerHTML = '<div class="empty">Aún no hay respuestas. Las verás aquí cuando los suscriptores rellenen el campo opcional.</div>';
+    return;
+  }
+  el.innerHTML = needs.map(s => `
+    <div style="background: white; border: 1px solid #e2e8f0; border-radius: 8px; padding: 14px; margin-bottom: 8px;">
+      <div style="font-size: 12px; color: #64748b; margin-bottom: 4px;">${escapeHtml(s.email)} · ${s.previous_app || 'sin app previa'}</div>
+      <div style="font-size: 14px;">${escapeHtml(s.need)}</div>
+    </div>
+  `).join('');
+}
+
+function escapeHtml(s) {
+  return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+async function exportCsv() {
+  if (window.IIAPP_LANDING) await window.IIAPP_LANDING.csv();
+}
+async function exportJson() {
+  if (window.IIAPP_LANDING) await window.IIAPP_LANDING.export();
+}
+async function clearAll() {
+  if (window.IIAPP_LANDING) {
+    await window.IIAPP_LANDING.clear();
+    refresh();
+  }
+}
+
+// Init
+setTimeout(refresh, 300);
+</script>
+</body>
+</html>

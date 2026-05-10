@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C447C"/>
+      <stop offset="100%" stop-color="#1a5da3"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <!-- Decorative grid pattern -->
+  <g opacity="0.04">
+    <pattern id="grid" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#fff" stroke-width="1"/>
+    </pattern>
+    <rect width="1200" height="630" fill="url(#grid)"/>
+  </g>
+
+  <!-- Logo + brand name -->
+  <g transform="translate(80, 80)">
+    <rect width="80" height="80" rx="18" fill="#ffffff"/>
+    <text x="40" y="55" font-family="Inter, system-ui, sans-serif" font-size="32" font-weight="700"
+          fill="#0C447C" text-anchor="middle">IA</text>
+    <text x="100" y="55" font-family="Inter, system-ui, sans-serif" font-size="36" font-weight="700"
+          fill="#ffffff">IIAPP</text>
+  </g>
+
+  <!-- Tag pill -->
+  <g transform="translate(80, 200)">
+    <rect width="380" height="36" rx="18" fill="#ffffff" fill-opacity="0.12"/>
+    <text x="20" y="24" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500" fill="#ffffff">
+      Cuerpo de Ayudantes IIPP · Convocatoria 2025
+    </text>
+  </g>
+
+  <!-- Main headline -->
+  <text x="80" y="305" font-family="Inter, system-ui, sans-serif" font-size="64" font-weight="700"
+        fill="#ffffff" letter-spacing="-1.5">
+    Tu tutor particular
+  </text>
+  <text x="80" y="375" font-family="Inter, system-ui, sans-serif" font-size="64" font-weight="700"
+        fill="#ffffff" letter-spacing="-1.5">
+    para Penitenciarías.
+  </text>
+  <text x="80" y="445" font-family="Inter, system-ui, sans-serif" font-size="48" font-style="italic"
+        font-weight="600" fill="#7BC0FF" letter-spacing="-1">
+    Con IA generativa real.
+  </text>
+
+  <!-- Stats row -->
+  <g transform="translate(80, 510)" font-family="Inter, system-ui, sans-serif">
+    <g transform="translate(0, 0)">
+      <rect width="290" height="80" rx="10" fill="url(#card)" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1"/>
+      <text x="20" y="36" font-size="32" font-weight="700" fill="#ffffff">1.153</text>
+      <text x="20" y="62" font-size="13" fill="#ffffff" fill-opacity="0.8">respuestas oficiales 2018–2025</text>
+    </g>
+    <g transform="translate(310, 0)">
+      <rect width="290" height="80" rx="10" fill="url(#card)" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1"/>
+      <text x="20" y="36" font-size="32" font-weight="700" fill="#ffffff">50</text>
+      <text x="20" y="62" font-size="13" fill="#ffffff" fill-opacity="0.8">temas con texto íntegro del BOE</text>
+    </g>
+    <g transform="translate(620, 0)">
+      <rect width="290" height="80" rx="10" fill="url(#card)" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1"/>
+      <text x="20" y="36" font-size="32" font-weight="700" fill="#ffffff">100%</text>
+      <text x="20" y="62" font-size="13" fill="#ffffff" fill-opacity="0.8">offline · sin servidor</text>
+    </g>
+  </g>
+
+  <!-- URL footer -->
+  <text x="1120" y="610" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="500"
+        fill="#ffffff" fill-opacity="0.6" text-anchor="end">iaiipp.com</text>
+</svg>

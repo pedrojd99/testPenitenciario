@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0C447C">
+<title>IIAPP — Tests para Ayudantes IIPP</title>
+<meta name="description" content="App local de tests para Ayudantes de Instituciones Penitenciarias. 100% offline, sin servidores.">
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="app-header">
+  <div class="app-header-inner">
+    <button class="brand" onclick="IIAPP.UI.show('home')">
+      <span class="brand-logo">IA</span>
+      <span>IIAPP</span>
+    </button>
+    <nav class="app-nav">
+      <button class="nav-item" data-nav="home" onclick="IIAPP.UI.show('home')">Inicio</button>
+      <button class="nav-item" data-nav="study" onclick="IIAPP.UI.show('study')">Estudiar</button>
+      <button class="nav-item" data-nav="temario" onclick="IIAPP.UI.show('temario')">Temario</button>
+      <button class="nav-item" data-nav="tribunal" onclick="IIAPP.UI.show('tribunal')">Tribunal</button>
+      <button class="nav-item" data-nav="history" onclick="IIAPP.UI.show('history')">Historial</button>
+      <button class="nav-item" data-nav="planes" onclick="IIAPP.UI.show('planes')">Planes</button>
+      <button class="nav-item" data-nav="cuenta" onclick="IIAPP.UI.show('cuenta')">Cuenta</button>
+      <button class="nav-item" data-nav="settings" onclick="IIAPP.UI.show('settings')">Ajustes</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="screen-home" class="screen"></section>
+  <section id="screen-study" class="screen hidden"></section>
+  <section id="screen-temario" class="screen hidden"></section>
+  <section id="screen-tribunal" class="screen hidden"></section>
+  <section id="screen-test" class="screen hidden"></section>
+  <section id="screen-result" class="screen hidden"></section>
+  <section id="screen-history" class="screen hidden"></section>
+  <section id="screen-planes" class="screen hidden"></section>
+  <section id="screen-cuenta" class="screen hidden"></section>
+  <section id="screen-settings" class="screen hidden"></section>
+</main>
+
+<!-- Datos -->
+<script src="data/temario.js"></script>
+<script src="data/temario_content.js"></script>
+<script src="data/temario_full.js"></script>
+<script src="data/questions.js"></script>
+<script src="data/oficiales.js"></script>
+
+<!-- Lógica -->
+<script src="js/storage.js"></script>
+<script src="js/srs.js"></script>
+<script src="js/stats.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>

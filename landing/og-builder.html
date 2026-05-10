@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>OG Image Builder — IIAPP</title>
+<style>
+body { font-family: system-ui, sans-serif; max-width: 800px; margin: 30px auto; padding: 20px; }
+canvas { max-width: 100%; height: auto; border: 1px solid #ddd; margin: 20px 0; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+button { background: #0C447C; color: white; border: 0; padding: 12px 24px; border-radius: 6px; cursor: pointer; font-size: 16px; }
+button:hover { opacity: 0.9; }
+.note { background: #f1f5f9; padding: 16px; border-radius: 8px; font-size: 14px; margin: 16px 0; }
+</style>
+</head>
+<body>
+
+<h1>Generador de og-image.png</h1>
+<p>Esta página convierte <code>og-image.svg</code> a un PNG de 1200×630 px. Solo necesitas hacerlo una vez antes de desplegar.</p>
+
+<div class="note">
+  <strong>Pasos:</strong>
+  <ol>
+    <li>Espera 1-2 segundos a que se renderice el SVG en el canvas.</li>
+    <li>Pulsa <b>Descargar PNG</b>.</li>
+    <li>Sube el archivo descargado a la raíz de <code>landing/</code> con el nombre <code>og-image.png</code>.</li>
+  </ol>
+</div>
+
+<canvas id="c" width="1200" height="630"></canvas>
+
+<button onclick="downloadPng()">Descargar PNG (1200×630)</button>
+
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+
+// Cargar el SVG y dibujarlo en el canvas
+fetch('og-image.svg')
+  .then(r => r.text())
+  .then(svgText => {
+    const blob = new Blob([svgText], { type: 'image/svg+xml' });
+    const url = URL.createObjectURL(blob);
+    const img = new Image();
+    img.onload = () => {
+      ctx.drawImage(img, 0, 0, 1200, 630);
+      URL.revokeObjectURL(url);
+    };
+    img.src = url;
+  });
+
+function downloadPng() {
+  canvas.toBlob(blob => {
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'og-image.png';
+    a.click();
+    URL.revokeObjectURL(url);
+  }, 'image/png');
+}
+</script>
+
+</body>
+</html>

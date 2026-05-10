@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="El primer tutor IA generativo para Ayudantes de Instituciones Penitenciarias. Explica tus fallos, genera preguntas nuevas y construye tu plan personal hasta el examen.">
+<meta name="theme-color" content="#0C447C">
+<meta name="robots" content="index, follow">
+<meta name="author" content="IIAPP">
+<meta name="keywords" content="ayudantes instituciones penitenciarias, oposiciones IIPP, prisiones, tests prisiones, simulacro IIPP, temario IIPP 2026, opositar prisiones, IA tutor IIPP, examen ayudantes IIPP">
+<link rel="canonical" href="https://iaiipp.com/">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="alternate icon" href="favicon.svg">
+
+<!-- Open Graph (Facebook, LinkedIn, etc.) -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://iaiipp.com/">
+<meta property="og:title" content="IIAPP — Tu tutor IA para Ayudantes de Instituciones Penitenciarias">
+<meta property="og:description" content="No filtra preguntas: explica tus fallos, genera preguntas nuevas y construye tu plan personal hasta el examen. 1.153 respuestas oficiales 2018–2025 verificadas.">
+<meta property="og:image" content="https://iaiipp.com/og-image.png">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="IIAPP">
+
+<!-- Twitter Cards -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="IIAPP — Tu tutor IA para Ayudantes de IIPP">
+<meta name="twitter:description" content="El primer tutor IA generativo para Ayudantes IIPP. Explica tus fallos y genera preguntas nuevas a tu medida.">
+<meta name="twitter:image" content="https://iaiipp.com/og-image.png">
+
+<title>IIAPP — Tu tutor IA para Ayudantes de Instituciones Penitenciarias 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+<!-- Schema.org JSON-LD -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://iaiipp.com/#website",
+      "url": "https://iaiipp.com/",
+      "name": "IIAPP",
+      "description": "Tutor IA generativo para Ayudantes de Instituciones Penitenciarias",
+      "inLanguage": "es-ES"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://iaiipp.com/#software",
+      "name": "IIAPP",
+      "operatingSystem": "Web, iOS, Android",
+      "applicationCategory": "EducationalApplication",
+      "description": "App de tests con IA generativa para preparar la oposición al Cuerpo de Ayudantes IIPP",
+      "offers": [
+        {"@type": "Offer", "name": "Plan Gratuito", "price": "0", "priceCurrency": "EUR"},
+        {"@type": "Offer", "name": "Plan Lite", "price": "49", "priceCurrency": "EUR"},
+        {"@type": "Offer", "name": "Plan Pro", "price": "89", "priceCurrency": "EUR"},
+        {"@type": "Offer", "name": "Plan Top", "price": "129", "priceCurrency": "EUR"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "¿Cuándo se lanza?", "acceptedAnswer": {"@type": "Answer", "text": "Beta privada en verano de 2026. Los primeros 200 inscritos entran a la beta dos semanas antes y reciben un código del 30% de descuento."}},
+        {"@type": "Question", "name": "¿De dónde salen las preguntas y respuestas?", "acceptedAnswer": {"@type": "Answer", "text": "El banco se compone de ~1.100 preguntas oficiales 2018-2025 verificadas con la plantilla del Tribunal IIPP, ~1.500 preguntas IA basadas en el temario oficial del BOE-A-2024-20599, y ~400 supuestos prácticos. Total ~3.000 preguntas."}},
+        {"@type": "Question", "name": "¿Funciona offline?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. PWA con service worker que cachea todo el contenido. Una vez abres la app la primera vez, todo está disponible sin conexión."}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <div class="brand">
+      <span class="brand-logo">IA</span>
+      <span class="brand-text">IIAPP</span>
+    </div>
+    <nav>
+      <a href="#diferencia">Diferencia</a>
+      <a href="#planes">Planes</a>
+      <a href="#faq">FAQ</a>
+      <a href="#email" class="btn-cta">Únete a la lista</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <span class="hero-tag">Cuerpo de Ayudantes IIPP · Convocatoria 2025 · 800 plazas</span>
+    <h1>Tu tutor particular para Penitenciarías.<br><em>Con IA generativa real.</em></h1>
+    <p class="hero-sub">
+      No es un banco de preguntas más. Detecta dónde fallas,
+      <b>te explica por qué</b>, genera contenido nuevo a tu medida y
+      construye tu plan personal hasta el examen.
+    </p>
+    <div class="hero-actions">
+      <a href="#email" class="btn btn-primary">Únete a la lista de espera</a>
+      <a href="../index.html" class="btn btn-secondary">Probar la demo →</a>
+    </div>
+    <div class="hero-trust">
+      <span>✓ 1.153 respuestas oficiales 2018–2025 verificadas</span>
+      <span>✓ 50 temas con texto íntegro del BOE</span>
+      <span>✓ 100% offline · sin servidor</span>
+    </div>
+  </div>
+</section>
+
+<section id="diferencia" class="section">
+  <div class="container">
+    <h2>Lo que hacen los demás <span class="vs">vs</span> lo que hacemos nosotros</h2>
+    <div class="comparison">
+      <div class="col">
+        <h3>Apps actuales</h3>
+        <ul class="bad">
+          <li>Filtran preguntas de su banco según fallos previos</li>
+          <li>Justificación legal genérica (la misma para todos)</li>
+          <li>Estadísticas y gráficas del progreso</li>
+          <li>Soporte por email</li>
+          <li>Banco estático con filtros</li>
+        </ul>
+      </div>
+      <div class="col col-us">
+        <h3>IIAPP</h3>
+        <ul class="good">
+          <li><b>Generamos preguntas nuevas</b> adaptadas al fallo concreto</li>
+          <li>Explicamos <b>POR QUÉ TÚ fallaste</b> esa pregunta</li>
+          <li>Plan accionable: "esta semana repasa M3, en este orden"</li>
+          <li>Chat con tutor IA + WhatsApp (Pro/Top)</li>
+          <li>Banco generativo: contenido infinito a partir del temario</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <h2>Lo que nadie más tiene</h2>
+    <div class="features">
+      <div class="feature">
+        <div class="feature-icon">🎯</div>
+        <h3>Explicación IA personalizada</h3>
+        <p>No "la respuesta correcta es C". Sino "marcaste B porque confundiste el grado de tratamiento con el régimen. La diferencia es..."</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🔄</div>
+        <h3>Generación de preguntas nuevas</h3>
+        <p>El sistema detecta tus puntos débiles y genera nuevas preguntas adaptadas. Banco infinito, no estático.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">📊</div>
+        <h3>Predicción de aprobado</h3>
+        <p>"Probabilidad actual: 47%. Mejora estimada: +5%/mes. Para llegar al 70%, faltan ~5 meses."</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">📚</div>
+        <h3>Modo Tribunal por año</h3>
+        <p>Practica los exámenes oficiales reales 2018–2025. Cronometrado. Comparativa con la nota de corte real.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🎧</div>
+        <h3>Audio temario incluido</h3>
+        <p>50 temas locutados para escuchar mientras conduces, andas o haces deporte. Funcionarioprisiones lo cobra 25€ aparte.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">📱</div>
+        <h3>Sin tiendas, sin comisiones</h3>
+        <p>PWA real. Pagas 89€/año, no 700€ como las academias online. Cancela cuando quieras.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="planes" class="section">
+  <div class="container">
+    <h2>Planes</h2>
+    <p class="section-sub">Cancela cuando quieras. Pago seguro con Stripe (Apple Pay, Google Pay, Bizum).</p>
+    <div class="plans">
+      <div class="plan">
+        <h3>Gratuito</h3>
+        <div class="plan-price">0 €</div>
+        <ul>
+          <li>25 preguntas/día</li>
+          <li>1 simulacro completo/mes</li>
+          <li>Modo Tribunal últimos 2 años</li>
+          <li>Test de diagnóstico</li>
+        </ul>
+      </div>
+      <div class="plan">
+        <h3>Lite</h3>
+        <div class="plan-price">49 €<span>/año</span></div>
+        <ul>
+          <li>Banco completo (~3.000 preguntas)</li>
+          <li>Tribunal todos los años (2018–2025)</li>
+          <li>Simulacros ilimitados</li>
+          <li>Estadísticas detalladas</li>
+        </ul>
+      </div>
+      <div class="plan plan-recommended">
+        <span class="badge">Recomendado</span>
+        <h3>Pro</h3>
+        <div class="plan-price">89 €<span>/año</span></div>
+        <ul>
+          <li>Todo lo de Lite +</li>
+          <li><b>IA explica tus fallos</b></li>
+          <li>Audio temario incluido</li>
+          <li>Predicción de aprobado</li>
+          <li>WhatsApp Business 24h</li>
+        </ul>
+      </div>
+      <div class="plan">
+        <h3>Top</h3>
+        <div class="plan-price">129 €<span>/año</span></div>
+        <ul>
+          <li>Todo lo de Pro +</li>
+          <li>Chat ilimitado tutor IA</li>
+          <li>Mapa mental temario</li>
+          <li>Garantía 14 días</li>
+        </ul>
+        <p class="plan-compare">6× más barato que Funcionarioprisiones (700€/año)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="email" class="section section-cta">
+  <div class="container">
+    <div class="cta-box">
+      <h2>Apúntate y descarga gratis el Cuaderno IIPP 2026</h2>
+      <p>Recibe ahora un <b>PDF de 12 páginas</b> con el temario oficial, plantillas 2018-2025, notas de corte y plan de estudio. Y los primeros 200 inscritos reciben:</p>
+      <ul class="cta-perks">
+        <li>✓ <b>Cuaderno IIPP 2026 en PDF</b> (al instante, gratis)</li>
+        <li>✓ <b>30% de descuento</b> en el primer año</li>
+        <li>✓ <b>Acceso anticipado</b> a la beta</li>
+        <li>✓ <b>Garantía de devolución</b> sin preguntas</li>
+      </ul>
+
+      <form id="email-form" class="email-form">
+        <div class="form-row">
+          <input type="email" id="ef-email" name="email" placeholder="tu@email.com" required>
+          <button type="submit" class="btn btn-primary">Apuntarme</button>
+        </div>
+
+        <details class="form-extra">
+          <summary>Cuéntame más sobre ti (opcional, ayuda mucho)</summary>
+          <div class="form-grid">
+            <label>
+              <span>¿Qué app usabas antes?</span>
+              <select id="ef-prev" name="previous_app">
+                <option value="">— Ninguna o prefiero no decir —</option>
+                <option value="innotest">InnoTest</option>
+                <option value="opositatest">OpositaTest</option>
+                <option value="opoprisiones">Opoprisiones</option>
+                <option value="prisionestest">PrisionesTest</option>
+                <option value="aladinoprisiones">Aladinoprisiones</option>
+                <option value="academia">Academia online</option>
+                <option value="manual">Manual en papel</option>
+                <option value="otro">Otra</option>
+              </select>
+            </label>
+            <label>
+              <span>¿Cuándo es tu próximo examen?</span>
+              <select id="ef-exam" name="exam_when">
+                <option value="">— Lo que sea —</option>
+                <option value="2026">2026</option>
+                <option value="2027">2027</option>
+                <option value="undecided">Aún sin decidir</option>
+              </select>
+            </label>
+            <label class="form-grid-full">
+              <span>¿Qué te FALTA de las apps que has probado?</span>
+              <textarea id="ef-need" name="need" rows="3" placeholder="Por ejemplo: explicación clara de los fallos, audio temario, simulacros con feedback real…"></textarea>
+            </label>
+          </div>
+        </details>
+
+        <p class="form-legal">
+          Solo te escribiremos para avisar del lanzamiento y código de descuento.
+          No spam. Puedes darte de baja con un click.
+          Datos guardados localmente en este navegador (demo).
+        </p>
+      </form>
+
+      <div id="ef-success" class="ef-success hidden">
+        <div class="ef-success-icon">✓</div>
+        <h3>¡Perfecto! Te has apuntado.</h3>
+        <p>Aquí tienes tu Cuaderno IIPP 2026:</p>
+        <p style="margin: 16px 0;">
+          <a href="recursos/cuaderno-iipp-2026.html" target="_blank" class="btn btn-primary">📄 Descargar el PDF</a>
+        </p>
+        <p class="text-muted small">Te avisaremos por email cuando abramos la beta. Mientras tanto, puedes <a href="../index.html">probar la demo →</a></p>
+        <p class="text-muted small" style="margin-top: 12px;">Quedan <span id="ef-spots-left">198</span> plazas con descuento del 30%.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="section">
+  <div class="container">
+    <h2>Preguntas frecuentes</h2>
+    <div class="faq">
+      <details>
+        <summary>¿Cuándo se lanza?</summary>
+        <p>Beta privada en verano de 2026. Los primeros 200 inscritos en esta lista entran a la beta dos semanas antes del lanzamiento público y reciben un código del 30% de descuento que pueden aplicar al plan que elijan (Lite, Pro o Top).</p>
+      </details>
+      <details>
+        <summary>¿De dónde salen las preguntas y respuestas?</summary>
+        <p>El banco se compone de tres fuentes: (1) ~1.100 preguntas oficiales de las convocatorias 2018-2025 (verificadas con la plantilla del Tribunal IIPP publicada por ACAIP); (2) ~1.500 preguntas generadas por IA a partir del temario oficial del BOE-A-2024-20599; (3) ~400 preguntas en supuestos prácticos. Total ~3.000 preguntas en el lanzamiento.</p>
+      </details>
+      <details>
+        <summary>¿Qué diferencia hay con Opoprisiones / InnoTest / OpositaTest?</summary>
+        <p>Las tres son buenas apps de tests, pero ninguna tiene IA generativa real. InnoTest dice "ML adaptativo" pero verificándolo es filtrado de preguntas, no IA. Nosotros generamos contenido nuevo y explicamos por qué fallaste cada pregunta, no solo cuál era la correcta. Además somos la única app exclusiva de IIPP — sin preguntas de Justicia o Correos coladas.</p>
+      </details>
+      <details>
+        <summary>¿Cómo se paga si no hay tienda nativa?</summary>
+        <p>Modelo Reader App como Netflix o Spotify. La compra ocurre en iaiipp.com vía Stripe (1 toque biométrico con Apple Pay/Google Pay/Bizum). La app móvil reconoce automáticamente el plan activo. Resultado: 0% comisión de Apple/Google, mejor precio para ti.</p>
+      </details>
+      <details>
+        <summary>¿Funciona offline?</summary>
+        <p>Sí. PWA con service worker que cachea todo el contenido. Una vez abres la app la primera vez, todo (preguntas, audio temario, simulacros, plantillas) está disponible sin conexión. La sincronización con la nube ocurre cuando vuelves a tener red.</p>
+      </details>
+      <details>
+        <summary>¿Quién está detrás?</summary>
+        <p>Un equipo de <b>opositores, funcionarios de Instituciones Penitenciarias y desarrolladores web</b> que nos cansamos de las apps actuales y decidimos construir lo que nos faltaba. Sabemos lo que cae en el examen, sabemos cómo funciona un módulo por dentro y sabemos hacer software. Si quieres saber más, escribe a <a href="mailto:hola@iaiipp.com">hola@iaiipp.com</a>.</p>
+      </details>
+      <details>
+        <summary>¿Y si vienen reformas legales? ¿Se actualiza?</summary>
+        <p>Sí. El temario se regenera automáticamente desde el BOE consolidado tras cada reforma. Recibirás aviso por email del cambio (qué artículos cambian, qué preguntas se reformularon).</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand">
+          <span class="brand-logo">IA</span>
+          <span class="brand-text">IIAPP</span>
+        </div>
+        <p>El primer tutor IA generativo para Ayudantes IIPP.</p>
+      </div>
+      <div>
+        <h4>Producto</h4>
+        <a href="#planes">Planes</a>
+        <a href="../index.html">Demo</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <a href="privacidad.html">Privacidad</a>
+        <a href="terminos.html">Términos</a>
+        <a href="cookies.html">Cookies</a>
+        <a href="mailto:hola@iaiipp.com">Contacto</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <small>© 2026 IIAPP · Demo de validación · No es producto comercial todavía</small>
+    </div>
+  </div>
+</footer>
+
+<script src="landing.js"></script>
+</body>
+</html>

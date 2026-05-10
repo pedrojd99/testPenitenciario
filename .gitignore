@@ -1,0 +1,103 @@
+# =============================================================
+# .gitignore para IIAPP
+# Excluye datos descargados / regenerables que pesan mucho
+# =============================================================
+
+# --- Sistema operativo ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# --- Editores ---
+.vscode/
+.idea/
+*.swp
+*~
+*.swo
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.pytest_cache/
+*.egg-info/
+
+# --- Node (cuando se migre a Next.js) ---
+node_modules/
+.npm/
+.next/
+out/
+dist/
+build/
+
+# --- Datos descargados del BOE (regenerables con pipeline_temario_*.py) ---
+oficial/boe/*.html
+oficial/boe/*.pdf
+
+# --- PDFs oficiales descargados de ACAIP (regenerables con pipeline_oficial.py descargar) ---
+oficial/OEP_*/test.pdf
+oficial/OEP_*/supuestos.pdf
+oficial/OEP_*/plantilla.pdf
+oficial/OEP_*/plantilla_supuestos.pdf
+
+# --- Legacy: primer descargo antes de organizar el pipeline (duplicados) ---
+oficial/oep2024-*.pdf
+oficial/oep2024-*.txt
+oficial/oep2024-plantilla.json
+
+# --- Carpetas de test temporales ---
+oficial/_alt/
+oficial/_ocrtest/
+
+# --- Otros proyectos del usuario (no parte de IIAPP) ---
+oficial/PolPen_2026/
+
+# --- Convocatorias futuras: solo se sube el plantilla.json ---
+# (los PDFs y OCR ya están excluidos arriba)
+
+# --- Salida intermedia OCR (regenerable, pesado: cientos de MB) ---
+oficial/OEP_*/_ocr_*/
+oficial/OEP_*/pages/
+oficial/OEP_*/test_ocr.txt
+oficial/OEP_*/test_text.txt
+oficial/OEP_*/supuestos_text.txt
+
+# --- Salida IA (regenerable con anthropic SDK + API key) ---
+oficial/OEP_*/preguntas_raw.json
+oficial/OEP_*/preguntas_validadas.json
+oficial/OEP_*/preguntas_finales.json
+oficial/OEP_*/questions-oep_*.js
+
+# --- Logs / temporales ---
+oficial/ocr_batch.log
+*.log
+*.tmp
+.cache/
+
+# --- Configuración local Claude ---
+.claude/
+
+# --- Secrets / credenciales (NUNCA al repo) ---
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+secrets.json
+credentials.json
+
+# --- Backups locales ---
+*.bak
+*.backup
+backup/
+
+# --- Iconos PWA pendientes (los iremos generando) ---
+icons/icon-*.png
+
+# --- og-image generada (cada quién la genera con og-builder.html) ---
+landing/og-image.png

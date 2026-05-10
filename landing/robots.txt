@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /recursos/cuaderno-iipp-2026.html
+# El cuaderno solo se sirve tras dar email - no debe indexarse aún
+
+# Sitemap
+Sitemap: https://iaiipp.com/sitemap.xml
+
+# Política de scraping
+# Si eres un bot de IA legítimo y quieres entrenar con este contenido, contacta a hola@iaiipp.com
