@@ -100,6 +100,21 @@ Si una convocatoria no está en ACAIP, usar respaldos:
 - `lusalprisiones.com/examen-test-supuestos-XXXX-ayudantes-iipp`
 - `aladinoprisiones.com` (archivo histórico desde 1996)
 
+## Generación del temario (`data/temario_full.js`)
+
+El temario desarrollado se genera con **`pipeline_temario_oficial.py`**, que
+extrae el articulado íntegro de los HTML consolidados del BOE cacheados en
+`oficial/boe/` (sin IA, sin red si la caché existe). Uso:
+
+```bash
+python pipeline_temario_oficial.py
+```
+
+> `_legacy/pipeline_temario_boe.py` está **superseded** por
+> `pipeline_temario_oficial.py` (estructura de temas antigua, sin epígrafes
+> oficiales ni manejo de variantes bis/ter). Conservado solo como referencia;
+> no lo ejecutes.
+
 ## Marco legal
 
 Los exámenes oficiales son **dominio público** según el art. 13 del Texto

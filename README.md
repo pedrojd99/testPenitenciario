@@ -1,66 +1,89 @@
 # IIAPP — Tutor IA para Ayudantes de Instituciones Penitenciarias
 
-App de tests con IA generativa real para preparar la oposición al Cuerpo de Ayudantes IIPP. Demo funcional en HTML/CSS/JS puro, pipelines de extracción del BOE en Python, landing pública con captura de emails.
+App de tests con IA generativa real para preparar la oposición al Cuerpo de Ayudantes IIPP.
+PWA en HTML/CSS/JS puro + funciones serverless en Vercel (tutor IA, simulador de entrevista,
+captura de emails), pipelines de extracción del BOE en Python, landing pública.
 
 ## Estado
 
-Fase de validación (Semana 0 del plan). Demo y landing funcionales en local sin costes operativos. Pendiente de despliegue público para arrancar la captación de los primeros 200 inscritos.
+**Beta pública lista para desplegar en Vercel.** Un único deploy sirve:
+
+| Ruta | Qué es |
+|---|---|
+| `/` | Landing pública (captura de emails, simulador de nota, baremo) |
+| `/app` | La PWA de estudio (tests, simulacros, SRS, temario con audio, tribunal, tutor IA) |
+| `/api/tutor` | Tutor IA con RAG sobre el articulado (SSE streaming, Claude) |
+| `/api/tribunal` | Simulador de entrevista personal (SSE streaming, Claude) |
+| `/api/subscribe` | Alta de emails de la landing (Resend) |
+
+## Despliegue (Vercel)
+
+1. `npm i -g vercel` (o usar el dashboard) y vincular el repo.
+2. Configurar variables de entorno (ver `.env.example`):
+   - `ANTHROPIC_API_KEY` — activa tutor y entrevista.
+   - `APP_TOKEN` — token compartido PWA↔API (`openssl rand -hex 24`). **El mismo valor
+     debe pegarse en `js/config.js` → `appToken` antes de desplegar.** Sin él, la app
+     funciona pero las funciones de IA aparecen como "no disponibles".
+   - `RESEND_API_KEY` (+ `RESEND_AUDIENCE_ID`, `RESEND_FROM`) — activa la captura de
+     emails real. Sin ella la landing guarda los emails en cola local del navegador.
+3. `vercel deploy --prod`.
+
+Los rewrites de `vercel.json` montan la landing en la raíz y la app en `/app`.
+`.vercelignore` excluye pipelines y material interno del deploy.
 
 ## Estructura
 
 ```
 iaiipp/
-├── index.html              · Demo PWA — punto de entrada
-├── manifest.json           · Manifest PWA
-├── service-worker.js       · Cache offline
-├── css/styles.css          · Estilos demo
-├── js/                     · Lógica demo (storage, srs, stats, data, app)
+├── app.html                · La PWA (servida en /app)
+├── manifest.json           · Manifest PWA (start_url /app)
+├── service-worker.js       · Cache offline (shell network-first, data cache-first)
+├── css/styles.css          · Estilos
+├── js/
+│   ├── config.js               · Config de despliegue (appToken) + helper SSE
+│   ├── storage.js              · IndexedDB (sesiones, respuestas, SRS, perfil)
+│   ├── srs.js                  · Repaso espaciado (SM-2)
+│   ├── stats.js                · Métricas y predicción de aprobado
+│   ├── data.js                 · Selección de preguntas por modo
+│   ├── app.js                  · UI y router de pantallas
+│   ├── tutor.js                · Chat flotante del tutor IA (streaming)
+│   └── entrevista.js           · Simulador de entrevista personal (streaming)
+├── api/
+│   ├── tutor.js                · Función Vercel — tutor RAG con prompt caching
+│   ├── tribunal.js             · Función Vercel — entrevista personal
+│   └── subscribe.js            · Función Vercel — alta de emails (Resend)
+├── prompts/                · Prompts versionados (tutor-system-v1, tribunal-v1...)
 ├── data/
 │   ├── temario.js              · Estructura oficial 50 temas (BOE-A-2024-20599)
-│   ├── temario_content.js      · Resumen pedagógico por tema
-│   ├── temario_full.js         · Articulado íntegro del BOE (regenerado por pipeline)
-│   ├── questions.js            · 45 preguntas-IA con explicación
+│   ├── temario_content.js      · Resumen pedagógico por tema (audio/PDF)
+│   ├── temario_full.js         · Articulado íntegro del BOE (global TEMARIO_FULL)
+│   ├── questions.js            · Banco de preguntas con explicación e IA-fallo
 │   ├── oficiales.js            · Bundle de las 7 plantillas oficiales
 │   └── oficiales/*.json        · Plantillas individuales por convocatoria
-├── oficial/
-│   ├── pipeline_oficial.py            · OCR + IA exámenes oficiales 2018-2025
-│   ├── pipeline_temario_boe.py        · Extracción articulado consolidado BOE
-│   ├── pipeline_temario_oficial.py    · Genera temario con estructura oficial BOE
-│   ├── sources.json                   · URLs de las leyes y exámenes en BOE/ACAIP
-│   ├── README.md                      · Documentación del pipeline
-│   └── OEP_*/plantilla.json           · Respuestas oficiales extraídas (1.153 totales)
+├── oficial/                · Pipelines Python OCR/BOE (no se despliega)
 └── landing/
-    ├── index.html              · Landing pública
-    ├── styles.css, landing.js  · Estilos + captura emails (IndexedDB)
-    ├── recursos/
-    │   └── cuaderno-iipp-2026.html   · Lead magnet PDF (12 pp)
-    ├── comunicacion/
-    │   ├── mensajes-difusion.md          · Plantillas por canal
-    │   ├── email-1-bienvenida.html       · Email transaccional
-    │   ├── email-2-recordatorio-d7.html  · Email D+7
-    │   ├── email-3-lanzamiento.html      · Email beta
-    │   └── PLAN_EMAIL.md                 · Cadencia y métricas
-    ├── privacidad.html, terminos.html, cookies.html  · Legal
-    ├── og-image.svg, favicon.svg
-    ├── admin.html              · Dashboard privado de métricas
+    ├── index.html              · Landing pública (servida en /)
+    ├── styles.css, landing.js  · Estilos + captura emails (POST /api/subscribe + cola local)
+    ├── recursos/cuaderno-iipp-2026.html   · Lead magnet
+    ├── herramientas/simulador-nota.html   · Simulador de nota neta
+    ├── privacidad.html, terminos.html, cookies.html  · Legal (servidas en /)
+    ├── admin.html              · Métricas locales privadas (noindex)
     ├── sitemap.xml, robots.txt
-    ├── SEMANA_0.md             · Playbook de validación
-    └── DESPLIEGUE.md           · Guía Cloudflare Pages
+    ├── comunicacion/           · Plantillas de email (no se despliega)
+    └── worker/                 · Alternativa Cloudflare Worker (no se despliega)
 ```
 
-## Cómo arrancar
-
-### Demo en local
+## Cómo arrancar en local
 
 ```bash
+# PWA + landing estáticas
 python -m http.server 8765
+# App:      http://localhost:8765/app.html
+# Landing:  http://localhost:8765/landing/
+
+# Con funciones API (requiere .env con las variables)
+vercel dev
 ```
-
-Abrir <http://localhost:8765>.
-
-### Landing en local
-
-<http://localhost:8765/landing/>
 
 ### Pipelines (regenerar contenido oficial)
 
@@ -68,36 +91,39 @@ Requisitos: Python 3, `tesseract` (OCR), `poppler` (`pdftoppm`, `pdftotext`).
 
 ```bash
 cd oficial
-
-# Plantillas oficiales 2018-2025 (gratis, sin IA)
 python pipeline_oficial.py descargar OEP_2024
 python pipeline_oficial.py plantilla OEP_2024
-
-# Temario completo desde BOE consolidado (gratis, sin IA)
 python pipeline_temario_oficial.py
 ```
 
-Para el pipeline IA completo (estructurar OCR, generar explicaciones) hace falta `pip install anthropic` + `ANTHROPIC_API_KEY`. Detalles en `oficial/README.md`.
+Para el pipeline IA completo (estructurar OCR, generar explicaciones) hace falta
+`pip install anthropic` + `ANTHROPIC_API_KEY`. Detalles en `oficial/README.md`.
 
 ## Datos oficiales incluidos
 
 - **Temario**: 50 temas oficiales según BOE-A-2024-20599 (Anexo II)
-- **Plantillas**: 1.153 respuestas oficiales 2018-2025 verificadas con la firma del Tribunal IIPP (publicadas por ACAIP)
+- **Plantillas**: 1.153 respuestas oficiales 2018-2025 verificadas (publicadas por ACAIP);
+  los huecos de algunas convocatorias corresponden a preguntas anuladas
 - **Articulado**: texto íntegro consolidado de 20 leyes del BOE (CE, LOGP, RP, CP, TREBEP, etc.)
 
 Marco legal: art. 13 TRLPI — leyes y disposiciones reglamentarias son dominio público.
 
+## Pendiente conocido (post-lanzamiento)
+
+- Ampliar el banco de preguntas (hoy 45; 21 temas sin pregunta propia) con el pipeline IA.
+- OCR de los enunciados oficiales para practicar exámenes completos en Modo Tribunal.
+- Pagos reales con Stripe (durante la beta la activación de planes es simulada y gratuita).
+- Voces premium MP3 para el audio-temario (hoy SpeechSynthesis del navegador).
+- Completar NIF/domicilio en `landing/privacidad.html` y `landing/terminos.html`
+  (alta de autónomo pendiente).
+
 ## Documentos clave
 
-- `app_test_oposiciones.md` (en Downloads, no en repo) — Plan completo del producto (1.900 líneas, 20 secciones)
 - `landing/SEMANA_0.md` — Cómo validar antes de gastar
-- `landing/DESPLIEGUE.md` — Despliegue gratuito en Cloudflare Pages
+- `landing/DESPLIEGUE.md` — Guía de despliegue alternativa (Cloudflare Pages, solo landing)
 - `landing/comunicacion/PLAN_EMAIL.md` — Cadencia de email + métricas
-
-## Coste operativo actual
-
-**0 €**. Todos los pipelines, demo, landing y emails funcionan sin servicios pagados. Los gastos arrancan solo después de validación con dominio (12€/año) y, tras los primeros pagos, Vercel/Supabase Pro (~45€/mes).
 
 ## Licencia y autoría
 
-Proyecto privado en validación. Contenido legal del BOE: dominio público. Resto del código y materiales: copyright IIAPP.
+Proyecto privado en beta. Contenido legal del BOE: dominio público. Resto del código y
+materiales: copyright IIAPP.

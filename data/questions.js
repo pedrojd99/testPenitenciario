@@ -10,7 +10,7 @@ window.IIAPP.QUESTIONS = [
 
   {
     id: 'q-001',
-    module: 1, topic: 2,
+    module: 3, topic: 29,
     text: 'Según el artículo 25.2 de la Constitución Española, las penas privativas de libertad y las medidas de seguridad estarán orientadas hacia:',
     options: [
       { letter: 'A', text: 'La retribución y la prevención general' },
@@ -27,13 +27,13 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'Las penas privativas de libertad y las medidas de seguridad estarán orientadas hacia la reeducación y reinserción social y no podrán consistir en trabajos forzados.',
     temarioHighlight: 'reeducación y reinserción social',
-    temarioSource: 'Art. 25.2 CE · Tema 2 · Bloque 1',
+    temarioSource: 'Art. 25.2 CE · Tema 29 · Bloque 3',
     difficulty: 1
   },
 
   {
     id: 'q-002',
-    module: 1, topic: 8,
+    module: 1, topic: 1,
     text: '¿Por quién es elegido el Defensor del Pueblo según la Constitución?',
     options: [
       { letter: 'A', text: 'El Rey, a propuesta del Gobierno' },
@@ -50,13 +50,13 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'El Defensor del Pueblo, designado por las Cortes Generales, es un alto comisionado de éstas para la defensa de los derechos fundamentales.',
     temarioHighlight: 'designado por las Cortes Generales',
-    temarioSource: 'Art. 54 CE · LO 3/1981 · Tema 8 · Bloque 1',
+    temarioSource: 'Art. 54 CE · LO 3/1981 · Tema 1 · Bloque 1',
     difficulty: 2
   },
 
   {
     id: 'q-003',
-    module: 1, topic: 4,
+    module: 1, topic: 1,
     text: 'El número mínimo de Diputados que deben formar el Congreso, según el artículo 68 CE, es:',
     options: [
       { letter: 'A', text: '250' },
@@ -73,13 +73,13 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'El Congreso se compone de un mínimo de 300 y un máximo de 400 Diputados, elegidos por sufragio universal, libre, igual, directo y secreto.',
     temarioHighlight: 'mínimo de 300 y un máximo de 400 Diputados',
-    temarioSource: 'Art. 68.1 CE · Tema 4 · Bloque 1',
+    temarioSource: 'Art. 68.1 CE · Tema 1 · Bloque 1',
     difficulty: 2
   },
 
   {
     id: 'q-004',
-    module: 1, topic: 7,
+    module: 1, topic: 2,
     text: '¿Cuántos magistrados componen el Tribunal Constitucional?',
     options: [
       { letter: 'A', text: '9 magistrados' },
@@ -96,13 +96,13 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'El Tribunal Constitucional se compone de 12 miembros nombrados por el Rey; de ellos, cuatro a propuesta del Congreso por mayoría de tres quintos de sus miembros.',
     temarioHighlight: 'compone de 12 miembros nombrados por el Rey',
-    temarioSource: 'Art. 159.1 CE · Tema 7 · Bloque 1',
+    temarioSource: 'Art. 159.1 CE · Tema 2 · Bloque 1',
     difficulty: 1
   },
 
   {
     id: 'q-005',
-    module: 1, topic: 11,
+    module: 1, topic: 8,
     text: 'Según el TREBEP, ¿cuántos grupos profesionales clasifican al personal funcionario de carrera?',
     options: [
       { letter: 'A', text: 'Tres grupos: A, B y C' },
@@ -119,13 +119,13 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'Los cuerpos y escalas se clasifican, de acuerdo con la titulación exigida para el acceso a los mismos, en los siguientes grupos: Grupo A (subgrupos A1 y A2), Grupo B, Grupo C (subgrupos C1 y C2).',
     temarioHighlight: 'Grupo A (subgrupos A1 y A2), Grupo B, Grupo C (subgrupos C1 y C2)',
-    temarioSource: 'Art. 76 TREBEP · Tema 11 · Bloque 1',
+    temarioSource: 'Art. 76 TREBEP · Tema 8 · Bloque 1',
     difficulty: 2
   },
 
   {
     id: 'q-006',
-    module: 1, topic: 5,
+    module: 1, topic: 3,
     text: 'El Presidente del Gobierno es propuesto por:',
     options: [
       { letter: 'A', text: 'El Rey, tras consultar con los representantes de los grupos políticos del Congreso' },
@@ -142,7 +142,7 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'El Rey, previa consulta con los representantes designados por los Grupos políticos con representación parlamentaria, y a través del Presidente del Congreso, propondrá un candidato a la Presidencia del Gobierno.',
     temarioHighlight: 'El Rey, previa consulta con los representantes',
-    temarioSource: 'Art. 99.1 CE · Tema 5 · Bloque 1',
+    temarioSource: 'Art. 99.1 CE · Tema 3 · Bloque 1',
     difficulty: 2
   },
 
@@ -150,7 +150,7 @@ window.IIAPP.QUESTIONS = [
 
   {
     id: 'q-007',
-    module: 2, topic: 21,
+    module: 2, topic: 20,
     text: 'Según el artículo 19 del Código Penal, los menores de dieciocho años no serán responsables criminalmente con arreglo al CP, pero podrán responder según:',
     options: [
       { letter: 'A', text: 'Las normas civiles de responsabilidad' },
@@ -167,13 +167,13 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'Los menores de dieciocho años no serán responsables criminalmente con arreglo a este Código. Cuando un menor de dicha edad cometa un hecho delictivo podrá ser responsable con arreglo a lo dispuesto en la ley que regule la responsabilidad penal del menor.',
     temarioHighlight: 'la ley que regule la responsabilidad penal del menor',
-    temarioSource: 'Art. 19 CP · LO 5/2000 · Tema 21 · Bloque 2',
+    temarioSource: 'Art. 19 CP · LO 5/2000 · Tema 20 · Bloque 2',
     difficulty: 2
   },
 
   {
     id: 'q-008',
-    module: 2, topic: 23,
+    module: 2, topic: 20,
     text: 'Las penas privativas de libertad según el Código Penal vigente son:',
     options: [
       { letter: 'A', text: 'Solo prisión y localización permanente' },
@@ -190,13 +190,13 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'Son penas privativas de libertad la prisión, la localización permanente y la responsabilidad personal subsidiaria por impago de multa.',
     temarioHighlight: 'la prisión, la localización permanente y la responsabilidad personal subsidiaria',
-    temarioSource: 'Art. 35 CP · Tema 23 · Bloque 2',
+    temarioSource: 'Art. 35 CP · Tema 20 · Bloque 2',
     difficulty: 2
   },
 
   {
     id: 'q-009',
-    module: 2, topic: 23,
+    module: 2, topic: 20,
     text: 'La duración mínima de la pena de prisión, conforme al art. 36 CP, es de:',
     options: [
       { letter: 'A', text: '1 mes' },
@@ -213,7 +213,7 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'La pena de prisión tendrá una duración mínima de tres meses y máxima de 20 años, salvo lo que excepcionalmente dispongan otros preceptos del presente Código.',
     temarioHighlight: 'duración mínima de tres meses',
-    temarioSource: 'Art. 36.1 CP · Tema 23 · Bloque 2',
+    temarioSource: 'Art. 36.1 CP · Tema 20 · Bloque 2',
     difficulty: 2
   },
 
@@ -221,8 +221,8 @@ window.IIAPP.QUESTIONS = [
 
   {
     id: 'q-010',
-    module: 3, topic: 40,
-    text: 'De acuerdo con el artículo 76 LOGP, el aislamiento en celda como sanción disciplinaria no podrá exceder de:',
+    module: 3, topic: 42,
+    text: 'De acuerdo con el artículo 42 LOGP, el aislamiento en celda como sanción disciplinaria no podrá exceder de:',
     options: [
       { letter: 'A', text: '7 días' },
       { letter: 'B', text: '10 días' },
@@ -230,21 +230,21 @@ window.IIAPP.QUESTIONS = [
       { letter: 'D', text: '21 días' }
     ],
     correct: 'C',
-    explanation: 'El art. 76.2 LOGP fija el límite máximo del aislamiento en celda en <b>14 días</b> por una única falta. Si excede de 14 días por acumulación, requiere autorización del Juez de Vigilancia.',
+    explanation: 'El art. 42.4 LOGP fija el límite máximo de la sanción de aislamiento en celda en <b>14 días</b> por una única falta. Cuando la sanción de aislamiento exceda de catorce días por acumulación, su cumplimiento requiere la previa aprobación del Juez de Vigilancia Penitenciaria conforme al art. 76.2.d) LOGP.',
     iaFallo: {
       A: 'Fallaste por confundir con otro plazo. El aislamiento en celda nunca tiene un máximo de 7 días.',
-      B: '10 días no es el plazo máximo del art. 76.2. Confusión con plazos del régimen cerrado u otros.',
+      B: '10 días no es el plazo máximo del art. 42.4 LOGP. Confusión con plazos del régimen cerrado u otros.',
       D: '21 días puede ser el resultado en supuestos de acumulación, no para una única sanción de aislamiento.'
     },
-    temarioText: 'No se podrán imponer las sanciones de aislamiento en celda por más de catorce días, salvo en los casos de acumulación de sanciones por varias faltas.',
+    temarioText: 'No se podrán imponer las sanciones de aislamiento en celda por más de catorce días. La sanción de aislamiento en celda que exceda de catorce días por acumulación de varias faltas requerirá la previa aprobación del Juez de Vigilancia.',
     temarioHighlight: 'aislamiento en celda por más de catorce días',
-    temarioSource: 'Art. 76.2 LOGP · Tema 40 · Bloque 3',
+    temarioSource: 'Art. 42.4 LOGP · Art. 76.2.d LOGP · Tema 42 · Bloque 3',
     difficulty: 1
   },
 
   {
     id: 'q-011',
-    module: 3, topic: 38,
+    module: 3, topic: 39,
     text: 'Los permisos ordinarios de salida no podrán exceder, según el Reglamento Penitenciario, de:',
     options: [
       { letter: 'A', text: '5 días por trimestre' },
@@ -261,13 +261,13 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'Los permisos ordinarios podrán ser concedidos hasta un máximo de siete días cada uno, no pudiendo exceder la suma total de los permisos al año de treinta y seis días.',
     temarioHighlight: 'siete días cada uno, no pudiendo exceder la suma total de los permisos al año de treinta y seis días',
-    temarioSource: 'Art. 154 RP · Tema 38 · Bloque 3',
+    temarioSource: 'Art. 154 RP · Tema 39 · Bloque 3',
     difficulty: 2
   },
 
   {
     id: 'q-012',
-    module: 3, topic: 33,
+    module: 3, topic: 36,
     text: 'El sistema de individualización científica establecido por la LOGP se basa en:',
     options: [
       { letter: 'A', text: 'Un sistema progresivo cerrado de cuatro grados' },
@@ -284,13 +284,13 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'Las penas privativas de libertad se ejecutarán según el sistema de individualización científica, separado en grados, el último de los cuales será el de libertad condicional.',
     temarioHighlight: 'sistema de individualización científica',
-    temarioSource: 'Art. 72.1 LOGP · Tema 33 · Bloque 3',
+    temarioSource: 'Art. 72.1 LOGP · Tema 36 · Bloque 3',
     difficulty: 2
   },
 
   {
     id: 'q-013',
-    module: 3, topic: 33,
+    module: 3, topic: 36,
     text: '¿Cuál es el grado de tratamiento que NO requiere clasificación expresa porque se aplica por defecto al ingreso?',
     options: [
       { letter: 'A', text: 'Primer grado (régimen cerrado)' },
@@ -307,13 +307,13 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'Los penados ingresarán en establecimientos preventivos siendo clasificados en segundo grado salvo que las características de su personalidad o del delito requieran otra clasificación.',
     temarioHighlight: 'clasificados en segundo grado salvo que las características',
-    temarioSource: 'Art. 100 RP · Tema 33 · Bloque 3',
+    temarioSource: 'Art. 100 RP · Tema 36 · Bloque 3',
     difficulty: 3
   },
 
   {
     id: 'q-014',
-    module: 3, topic: 42,
+    module: 3, topic: 40,
     text: 'Para acceder a la libertad condicional ordinaria, el penado debe haber cumplido, como mínimo:',
     options: [
       { letter: 'A', text: '1/2 de la condena' },
@@ -330,13 +330,13 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'El juez de vigilancia penitenciaria acordará la suspensión de la ejecución del resto de la pena de prisión y concederá la libertad condicional al penado que cumpla los siguientes requisitos: que haya extinguido las tres cuartas partes de la pena impuesta.',
     temarioHighlight: 'tres cuartas partes de la pena impuesta',
-    temarioSource: 'Art. 90.1 CP · Tema 42 · Bloque 3',
+    temarioSource: 'Art. 90.1 CP · Tema 40 · Bloque 3',
     difficulty: 2
   },
 
   {
     id: 'q-015',
-    module: 3, topic: 28,
+    module: 3, topic: 29,
     text: 'La LOGP fue aprobada en el año:',
     options: [
       { letter: 'A', text: '1976' },
@@ -353,13 +353,13 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'Ley Orgánica 1/1979, de 26 de septiembre, General Penitenciaria — primera Ley Orgánica aprobada tras la Constitución de 1978, que desarrolla el mandato constitucional del art. 25.2.',
     temarioHighlight: 'Ley Orgánica 1/1979, de 26 de septiembre',
-    temarioSource: 'LO 1/1979 · Tema 28 · Bloque 3',
+    temarioSource: 'LO 1/1979 · Tema 29 · Bloque 3',
     difficulty: 1
   },
 
   {
     id: 'q-016',
-    module: 3, topic: 39,
+    module: 3, topic: 32,
     text: 'Las comunicaciones íntimas en establecimientos penitenciarios tendrán una frecuencia mínima, según el Reglamento Penitenciario, de:',
     options: [
       { letter: 'A', text: 'Una al mes' },
@@ -376,13 +376,13 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'Las comunicaciones íntimas se concederán al menos una vez al mes, con una duración no superior a tres horas ni inferior a una.',
     temarioHighlight: 'al menos una vez al mes',
-    temarioSource: 'Art. 45.4 RP · Tema 39 · Bloque 3',
+    temarioSource: 'Art. 45.4 RP · Tema 32 · Bloque 3',
     difficulty: 2
   },
 
   {
     id: 'q-017',
-    module: 3, topic: 47,
+    module: 3, topic: 43,
     text: '¿Quién es el órgano judicial competente para resolver los recursos del interno frente a sanciones disciplinarias?',
     options: [
       { letter: 'A', text: 'El Tribunal Superior de Justicia' },
@@ -399,13 +399,13 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'El Juez de Vigilancia tendrá atribuciones para hacer cumplir la pena impuesta, resolver los recursos referentes a las modificaciones que pueda experimentar con arreglo a lo prescrito en las leyes y reglamentos, salvaguardar los derechos de los internos y corregir los abusos y desviaciones que puedan producirse.',
     temarioHighlight: 'salvaguardar los derechos de los internos',
-    temarioSource: 'Art. 76 LOGP · Tema 47 · Bloque 3',
+    temarioSource: 'Art. 76 LOGP · Tema 43 · Bloque 3',
     difficulty: 2
   },
 
   {
     id: 'q-018',
-    module: 3, topic: 30,
+    module: 1, topic: 6,
     text: 'La Secretaría General de Instituciones Penitenciarias depende orgánicamente, en la actualidad, de:',
     options: [
       { letter: 'A', text: 'El Ministerio de Justicia' },
@@ -422,7 +422,7 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'La Secretaría General de Instituciones Penitenciarias es el órgano directivo, dependiente del Ministerio del Interior, encargado de la gestión del sistema penitenciario.',
     temarioHighlight: 'dependiente del Ministerio del Interior',
-    temarioSource: 'RD estructura orgánica MIR · Tema 30 · Bloque 3',
+    temarioSource: 'RD estructura orgánica MIR · Tema 6 · Bloque 1',
     difficulty: 1
   },
 
@@ -478,24 +478,24 @@ window.IIAPP.QUESTIONS = [
 
   {
     id: 'q-021',
-    module: 1, topic: 9,
-    text: '¿Qué Comunidad Autónoma tiene transferidas las competencias en materia de ejecución penitenciaria?',
+    module: 1, topic: 4,
+    text: '¿Qué Comunidades Autónomas tienen transferidas las competencias en materia de ejecución de la legislación penitenciaria?',
     options: [
-      { letter: 'A', text: 'Cataluña' },
-      { letter: 'B', text: 'País Vasco' },
-      { letter: 'C', text: 'Andalucía' },
-      { letter: 'D', text: 'Madrid' }
+      { letter: 'A', text: 'Cataluña y País Vasco' },
+      { letter: 'B', text: 'Únicamente Cataluña' },
+      { letter: 'C', text: 'Cataluña, País Vasco y Andalucía' },
+      { letter: 'D', text: 'Ninguna: la competencia es exclusiva del Estado en todo el territorio' }
     ],
     correct: 'A',
-    explanation: 'Solo <b>Cataluña</b> tiene transferidas las competencias en ejecución penitenciaria desde 1984. El resto de CCAA no tiene esta transferencia. País Vasco está en proceso de negociación pero aún no se ha materializado.',
+    explanation: 'En la actualidad tienen transferida la ejecución de la legislación penitenciaria <b>Cataluña y el País Vasco</b>. Cataluña la asumió mediante el Real Decreto 3482/1983 y el País Vasco mediante el Real Decreto 474/2021, cuyo traspaso efectivo se materializó el 1 de octubre de 2021.',
     iaFallo: {
-      B: 'País Vasco lleva años negociando la transferencia pero a fecha actual NO la tiene materializada.',
-      C: 'Andalucía no ha solicitado esta transferencia. Confundes con otras competencias.',
-      D: 'Madrid es donde está la sede del Ministerio. La gestión penitenciaria depende del Estado en todo el territorio salvo Cataluña.'
+      B: 'Cataluña ya no es la única. El traspaso al País Vasco se hizo efectivo el 1 de octubre de 2021 (RD 474/2021), por lo que la respuesta se ha quedado desactualizada.',
+      C: 'Andalucía NO tiene transferida esta competencia. Solo Cataluña y País Vasco la ostentan.',
+      D: 'Falsa: la competencia estatal es la regla general, pero Cataluña y País Vasco la tienen transferida en sus territorios.'
     },
-    temarioText: 'Cataluña, mediante Real Decreto 3482/1983, asumió la transferencia de competencias en materia de ejecución de la legislación penitenciaria, siendo la única Comunidad Autónoma con esta competencia transferida.',
-    temarioHighlight: 'la única Comunidad Autónoma con esta competencia transferida',
-    temarioSource: 'RD 3482/1983 · Tema 9 · Bloque 1',
+    temarioText: 'La ejecución de la legislación penitenciaria está transferida a la Comunidad Autónoma de Cataluña (Real Decreto 3482/1983) y a la Comunidad Autónoma del País Vasco (Real Decreto 474/2021, con efectividad desde el 1 de octubre de 2021). En el resto del territorio la competencia corresponde a la Administración General del Estado.',
+    temarioHighlight: 'transferida a la Comunidad Autónoma de Cataluña',
+    temarioSource: 'RD 3482/1983 · RD 474/2021 · Tema 4 · Bloque 1',
     difficulty: 2
   },
 
@@ -524,7 +524,7 @@ window.IIAPP.QUESTIONS = [
 
   {
     id: 'q-023',
-    module: 3, topic: 41,
+    module: 3, topic: 40,
     text: 'La redención de penas por el trabajo, conforme al CP de 1995:',
     options: [
       { letter: 'A', text: 'Sigue plenamente vigente como en el código anterior' },
@@ -541,13 +541,13 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'El Código Penal de 1995 suprimió el beneficio de redención de penas por el trabajo, manteniéndose únicamente para los penados conforme al Código Penal anterior por aplicación retroactiva de la norma más favorable.',
     temarioHighlight: 'suprimió el beneficio de redención de penas por el trabajo',
-    temarioSource: 'DT 1ª CP 1995 · Tema 41 · Bloque 3',
+    temarioSource: 'DT 1ª CP 1995 · Tema 40 · Bloque 3',
     difficulty: 3
   },
 
   {
     id: 'q-024',
-    module: 3, topic: 31,
+    module: 3, topic: 32,
     text: 'Al ingreso de un detenido o preso en un establecimiento penitenciario, lo primero que debe realizarse es:',
     options: [
       { letter: 'A', text: 'Asignarle inmediatamente un módulo' },
@@ -564,13 +564,13 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'El ingreso conlleva el cumplimiento de las siguientes formalidades: identificación del recluso y verificación de su situación procesal, registro de pertenencias, apertura del expediente personal y protocolo de reconocimiento médico.',
     temarioHighlight: 'identificación del recluso y verificación de su situación procesal, registro',
-    temarioSource: 'Art. 18 RP · Tema 31 · Bloque 3',
+    temarioSource: 'Art. 18 RP · Tema 32 · Bloque 3',
     difficulty: 2
   },
 
   {
     id: 'q-025',
-    module: 1, topic: 17,
+    module: 1, topic: 12,
     text: 'La LOPDGDD (Ley Orgánica 3/2018) tiene por finalidad principal:',
     options: [
       { letter: 'A', text: 'Regular únicamente los derechos digitales' },
@@ -587,7 +587,7 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'La presente ley orgánica tiene por objeto adaptar el ordenamiento jurídico español al Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, completando sus disposiciones, y garantizar los derechos digitales de la ciudadanía conforme al mandato del artículo 18.4 de la Constitución.',
     temarioHighlight: 'adaptar el ordenamiento jurídico español al Reglamento (UE) 2016/679',
-    temarioSource: 'Art. 1 LO 3/2018 · Tema 17 · Bloque 1',
+    temarioSource: 'Art. 1 LO 3/2018 · Tema 12 · Bloque 1',
     difficulty: 2
   },
 
@@ -618,7 +618,7 @@ window.IIAPP.QUESTIONS = [
 
   {
     id: 'q-027',
-    module: 1, topic: 3,
+    module: 1, topic: 1,
     text: 'El derecho a la libertad ideológica y religiosa, recogido en el art. 16 CE, tiene como única limitación expresa para su manifestación:',
     options: [
       { letter: 'A', text: 'El respeto a la legalidad penal' },
@@ -635,13 +635,13 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'Se garantiza la libertad ideológica, religiosa y de culto de los individuos y las comunidades sin más limitación, en sus manifestaciones, que la necesaria para el mantenimiento del orden público protegido por la ley.',
     temarioHighlight: 'mantenimiento del orden público protegido por la ley',
-    temarioSource: 'Art. 16.1 CE · Tema 3 · Bloque 1',
+    temarioSource: 'Art. 16.1 CE · Tema 1 · Bloque 1',
     difficulty: 2
   },
 
   {
     id: 'q-028',
-    module: 1, topic: 6,
+    module: 1, topic: 1,
     text: 'En relación con la composición del Senado, ¿cuál es la regla general para la elección de senadores en cada provincia peninsular?',
     options: [
       { letter: 'A', text: 'Dos senadores por provincia' },
@@ -658,13 +658,13 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'En cada provincia se elegirán cuatro Senadores por sufragio universal, libre, igual, directo y secreto por los votantes de cada una de ellas.',
     temarioHighlight: 'cuatro Senadores por sufragio universal',
-    temarioSource: 'Art. 69.2 CE · Tema 6 · Bloque 1',
+    temarioSource: 'Art. 69.2 CE · Tema 1 · Bloque 1',
     difficulty: 2
   },
 
   {
     id: 'q-029',
-    module: 1, topic: 10,
+    module: 1, topic: 3,
     text: 'Conforme a la Ley 40/2015, de Régimen Jurídico del Sector Público, los principios generales que deben regir la actuación de la Administración Pública incluyen, entre otros:',
     options: [
       { letter: 'A', text: 'Eficacia, jerarquía, descentralización, desconcentración y coordinación' },
@@ -681,13 +681,13 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'La Administración Pública sirve con objetividad los intereses generales y actúa de acuerdo con los principios de eficacia, jerarquía, descentralización, desconcentración y coordinación, con sometimiento pleno a la ley y al Derecho.',
     temarioHighlight: 'eficacia, jerarquía, descentralización, desconcentración y coordinación',
-    temarioSource: 'Art. 103.1 CE · Ley 40/2015 · Tema 10 · Bloque 1',
+    temarioSource: 'Art. 103.1 CE · Ley 40/2015 · Tema 3 · Bloque 1',
     difficulty: 2
   },
 
   {
     id: 'q-030',
-    module: 1, topic: 14,
+    module: 1, topic: 9,
     text: 'Conforme al TREBEP, los funcionarios interinos se nombran:',
     options: [
       { letter: 'A', text: 'Por concurso-oposición indefinido' },
@@ -704,13 +704,13 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'Son funcionarios interinos los que, por razones expresamente justificadas de necesidad y urgencia, son nombrados como tales para el desempeño de funciones propias de funcionarios de carrera.',
     temarioHighlight: 'razones expresamente justificadas de necesidad y urgencia',
-    temarioSource: 'Art. 10 TREBEP · Tema 14 · Bloque 1',
+    temarioSource: 'Art. 10 TREBEP · Tema 9 · Bloque 1',
     difficulty: 2
   },
 
   {
     id: 'q-031',
-    module: 1, topic: 16,
+    module: 1, topic: 12,
     text: 'La Ley Orgánica 3/2007 para la igualdad efectiva de mujeres y hombres establece que en las pruebas de acceso a la función pública debe garantizarse:',
     options: [
       { letter: 'A', text: 'Cuotas obligatorias del 50% para mujeres en todos los cuerpos' },
@@ -727,7 +727,7 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'En el ámbito de la Administración General del Estado y de los organismos públicos vinculados o dependientes de ella, las pruebas de acceso al empleo público se garantizarán con sujeción a los principios de igualdad, mérito y capacidad, así como la presencia equilibrada de mujeres y hombres.',
     temarioHighlight: 'presencia equilibrada de mujeres y hombres',
-    temarioSource: 'Art. 53 y 55 LO 3/2007 · Tema 16 · Bloque 1',
+    temarioSource: 'Art. 53 y 55 LO 3/2007 · Tema 12 · Bloque 1',
     difficulty: 2
   },
 
@@ -735,7 +735,7 @@ window.IIAPP.QUESTIONS = [
 
   {
     id: 'q-032',
-    module: 2, topic: 19,
+    module: 2, topic: 18,
     text: 'En relación con la aplicación temporal de la ley penal, conforme al art. 2 CP:',
     options: [
       { letter: 'A', text: 'Las leyes penales son siempre irretroactivas' },
@@ -752,13 +752,13 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'No será castigado ningún delito con pena que no se halle prevista por ley anterior a su perpetración. Tendrán, no obstante, efecto retroactivo aquellas leyes penales que favorezcan al reo, aunque al entrar en vigor hubiera recaído sentencia firme.',
     temarioHighlight: 'efecto retroactivo aquellas leyes penales que favorezcan al reo',
-    temarioSource: 'Art. 2 CP · Art. 9.3 CE · Tema 19 · Bloque 2',
+    temarioSource: 'Art. 2 CP · Art. 9.3 CE · Tema 18 · Bloque 2',
     difficulty: 1
   },
 
   {
     id: 'q-033',
-    module: 2, topic: 20,
+    module: 2, topic: 19,
     text: 'Para que exista delito doloso, el sujeto debe:',
     options: [
       { letter: 'A', text: 'Conocer y querer la realización del tipo penal' },
@@ -775,13 +775,13 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'El dolo se compone de dos elementos: el elemento intelectivo (conocimiento de los elementos objetivos del tipo) y el elemento volitivo (voluntad de realizar el tipo). Sin alguno de ellos no hay dolo, sino, en su caso, imprudencia.',
     temarioHighlight: 'conocimiento de los elementos objetivos del tipo',
-    temarioSource: 'Art. 5 y 10 CP · Doctrina · Tema 20 · Bloque 2',
+    temarioSource: 'Art. 5 y 10 CP · Doctrina · Tema 19 · Bloque 2',
     difficulty: 2
   },
 
   {
     id: 'q-034',
-    module: 2, topic: 22,
+    module: 2, topic: 20,
     text: 'La pena de inhabilitación absoluta produce, conforme al art. 41 CP:',
     options: [
       { letter: 'A', text: 'Solo la pérdida del empleo público actual' },
@@ -798,13 +798,13 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'La pena de inhabilitación absoluta produce la privación definitiva de todos los honores, empleos y cargos públicos que tenga el penado, aunque sean electivos. Produce, además, la incapacidad para obtener los mismos o cualesquiera otros honores, cargos o empleos públicos, y la de ser elegido para cargo público durante el tiempo de la condena.',
     temarioHighlight: 'privación definitiva de todos los honores, empleos y cargos públicos',
-    temarioSource: 'Art. 41 CP · Tema 22 · Bloque 2',
+    temarioSource: 'Art. 41 CP · Tema 20 · Bloque 2',
     difficulty: 2
   },
 
   {
     id: 'q-035',
-    module: 2, topic: 24,
+    module: 2, topic: 21,
     text: 'La extinción de la responsabilidad criminal por prescripción del delito comienza a contar, según el art. 132 CP, desde:',
     options: [
       { letter: 'A', text: 'El día en que se inicia el procedimiento penal' },
@@ -821,13 +821,13 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'Los términos previstos en el artículo precedente se computarán desde el día en que se haya cometido la infracción punible. En los casos de delito continuado, delito permanente, así como en las infracciones que exijan habitualidad, tales términos se computarán desde el día en que se realizó la última infracción.',
     temarioHighlight: 'desde el día en que se haya cometido la infracción punible',
-    temarioSource: 'Art. 132.1 CP · Tema 24 · Bloque 2',
+    temarioSource: 'Art. 132.1 CP · Tema 21 · Bloque 2',
     difficulty: 2
   },
 
   {
     id: 'q-036',
-    module: 2, topic: 27,
+    module: 2, topic: 23,
     text: 'El delito de torturas, regulado en el art. 174 CP, exige que el sujeto activo sea:',
     options: [
       { letter: 'A', text: 'Cualquier persona, sin requisito subjetivo' },
@@ -844,7 +844,7 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'Comete tortura la autoridad o funcionario público que, abusando de su cargo y con el fin de obtener una confesión o información de cualquier persona o de castigarla por cualquier hecho que haya cometido o se sospeche que ha cometido, o por cualquier razón basada en algún tipo de discriminación, la sometiere a condiciones o procedimientos que por su naturaleza, duración u otras circunstancias, le supongan sufrimientos físicos o mentales.',
     temarioHighlight: 'la autoridad o funcionario público que, abusando de su cargo',
-    temarioSource: 'Art. 174 CP · Tema 27 · Bloque 2',
+    temarioSource: 'Art. 174 CP · Tema 23 · Bloque 2',
     difficulty: 2
   },
 
@@ -875,7 +875,7 @@ window.IIAPP.QUESTIONS = [
 
   {
     id: 'q-038',
-    module: 3, topic: 32,
+    module: 3, topic: 30,
     text: 'La relación jurídica penitenciaria entre el interno y la Administración se caracteriza por ser:',
     options: [
       { letter: 'A', text: 'Una relación contractual de carácter privado' },
@@ -892,13 +892,13 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'La relación entre el interno y la Administración Penitenciaria se configura como una relación de sujeción especial, en la que el interno conserva todos los derechos fundamentales reconocidos a los ciudadanos, salvo los expresamente limitados por el contenido del fallo condenatorio, el sentido de la pena o la ley penitenciaria.',
     temarioHighlight: 'relación de sujeción especial',
-    temarioSource: 'Art. 25.2 CE · Doctrina TC · Tema 32 · Bloque 3',
+    temarioSource: 'Art. 25.2 CE · Doctrina TC · Tema 30 · Bloque 3',
     difficulty: 2
   },
 
   {
     id: 'q-039',
-    module: 3, topic: 34,
+    module: 3, topic: 32,
     text: 'Conforme al art. 16 LOGP sobre separación interior, los internos serán separados, en todo caso:',
     options: [
       { letter: 'A', text: 'Los hombres de las mujeres' },
@@ -915,13 +915,13 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'Cualquiera que sea el centro en el que tenga lugar el ingreso, se procederá a una completa separación, teniendo en cuenta el sexo, emotividad, edad, antecedentes, estado físico y mental y las exigencias del tratamiento.',
     temarioHighlight: 'separación, teniendo en cuenta el sexo, emotividad, edad, antecedentes',
-    temarioSource: 'Art. 16 LOGP · Tema 34 · Bloque 3',
+    temarioSource: 'Art. 16 LOGP · Tema 32 · Bloque 3',
     difficulty: 2
   },
 
   {
     id: 'q-040',
-    module: 3, topic: 36,
+    module: 3, topic: 37,
     text: 'El tratamiento penitenciario, conforme al art. 59 LOGP, consiste en:',
     options: [
       { letter: 'A', text: 'Las medidas disciplinarias para mantener el orden interno' },
@@ -938,13 +938,13 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'El tratamiento penitenciario consiste en el conjunto de actividades directamente dirigidas a la consecución de la reeducación y reinserción social de los penados.',
     temarioHighlight: 'reeducación y reinserción social de los penados',
-    temarioSource: 'Art. 59.1 LOGP · Tema 36 · Bloque 3',
+    temarioSource: 'Art. 59.1 LOGP · Tema 37 · Bloque 3',
     difficulty: 1
   },
 
   {
     id: 'q-041',
-    module: 3, topic: 37,
+    module: 3, topic: 38,
     text: 'En relación con el trabajo penitenciario, conforme al art. 26 LOGP:',
     options: [
       { letter: 'A', text: 'Es un deber para todos los internos sin excepciones' },
@@ -961,13 +961,13 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'El trabajo será considerado como un derecho y como un deber del interno, siendo un elemento fundamental del tratamiento. No tendrá carácter aflictivo ni será aplicado como medida de corrección. No atentará a la dignidad del interno. Tendrá carácter formativo, creador o conservador de hábitos laborales, productivo o terapéutico.',
     temarioHighlight: 'derecho y como un deber del interno, siendo un elemento fundamental',
-    temarioSource: 'Art. 26 LOGP · Tema 37 · Bloque 3',
+    temarioSource: 'Art. 26 LOGP · Tema 38 · Bloque 3',
     difficulty: 2
   },
 
   {
     id: 'q-042',
-    module: 3, topic: 44,
+    module: 3, topic: 31,
     text: 'En los establecimientos penitenciarios, las internas embarazadas o madres con hijos menores podrán mantener consigo a sus hijos:',
     options: [
       { letter: 'A', text: 'Hasta los 6 meses de edad' },
@@ -984,13 +984,13 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'Las internas podrán tener en su compañía a los hijos que no hayan alcanzado los tres años de edad, siempre que acrediten debidamente su filiación. En aquellos centros que dispongan de las dependencias adecuadas, las internas embarazadas serán objeto de especial atención.',
     temarioHighlight: 'hijos que no hayan alcanzado los tres años de edad',
-    temarioSource: 'Art. 38.2 LOGP · Art. 17 RP · Tema 44 · Bloque 3',
+    temarioSource: 'Art. 38.2 LOGP · Art. 17 RP · Tema 31 · Bloque 3',
     difficulty: 2
   },
 
   {
     id: 'q-043',
-    module: 3, topic: 46,
+    module: 1, topic: 7,
     text: 'El Cuerpo de Ayudantes de Instituciones Penitenciarias se encuadra dentro del:',
     options: [
       { letter: 'A', text: 'Grupo A1 del TREBEP' },
@@ -1007,7 +1007,7 @@ window.IIAPP.QUESTIONS = [
     },
     temarioText: 'El Cuerpo de Ayudantes de Instituciones Penitenciarias se clasifica en el Grupo C, Subgrupo C1, conforme al artículo 76 del TREBEP, exigiéndose para el acceso el título de Bachiller o equivalente.',
     temarioHighlight: 'Grupo C, Subgrupo C1',
-    temarioSource: 'Art. 76 TREBEP · RD 2/2006 · Tema 46 · Bloque 3',
+    temarioSource: 'Art. 76 TREBEP · RD 2/2006 · Tema 7 · Bloque 1',
     difficulty: 1
   },
 

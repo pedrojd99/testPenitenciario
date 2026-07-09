@@ -9,8 +9,8 @@
 <meta name="author" content="IIAPP">
 <meta name="keywords" content="ayudantes instituciones penitenciarias, oposiciones IIPP, prisiones, tests prisiones, simulacro IIPP, temario IIPP 2026, opositar prisiones, IA tutor IIPP, examen ayudantes IIPP">
 <link rel="canonical" href="https://iaiipp.com/">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="alternate icon" href="favicon.svg">
+<link rel="icon" type="image/svg+xml" href="/landing/favicon.svg">
+<link rel="alternate icon" href="/landing/favicon.svg">
 
 <!-- Open Graph (Facebook, LinkedIn, etc.) -->
 <meta property="og:type" content="website">
@@ -29,7 +29,7 @@
 
 <title>IIAPP — Tu tutor IA para Ayudantes de Instituciones Penitenciarias 2026</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="/landing/styles.css">
 
 <!-- Schema.org JSON-LD -->
 <script type="application/ld+json">
@@ -61,7 +61,7 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type": "Question", "name": "¿Cuándo se lanza?", "acceptedAnswer": {"@type": "Answer", "text": "Beta privada en verano de 2026. Los primeros 200 inscritos entran a la beta dos semanas antes y reciben un código del 30% de descuento."}},
+        {"@type": "Question", "name": "¿Cuándo se lanza?", "acceptedAnswer": {"@type": "Answer", "text": "Beta privada en otoño de 2026. Los primeros 200 inscritos entran a la beta dos semanas antes y reciben un código del 30% de descuento."}},
         {"@type": "Question", "name": "¿De dónde salen las preguntas y respuestas?", "acceptedAnswer": {"@type": "Answer", "text": "El banco se compone de 1.153 preguntas oficiales 2018-2025 verificadas con la plantilla del Tribunal IIPP, ~1.500 preguntas IA basadas en el temario oficial del BOE-A-2024-20599, y ~400 supuestos prácticos. Total ~3.000 preguntas."}},
         {"@type": "Question", "name": "¿Funciona offline?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. PWA con service worker que cachea todo el contenido. Una vez abres la app la primera vez, todo está disponible sin conexión."}}
       ]
@@ -84,6 +84,7 @@
       <a href="#baremo">Baremo</a>
       <a href="#planes">Planes</a>
       <a href="#faq">FAQ</a>
+      <a href="/app">Probar la app</a>
       <a href="#email" class="btn-cta">Únete a la lista</a>
     </nav>
   </div>
@@ -91,7 +92,7 @@
 
 <section class="hero">
   <div class="container">
-    <span class="hero-tag">Cuerpo de Ayudantes IIPP · Convocatoria 2025 · 800 plazas</span>
+    <span class="hero-tag">Cuerpo de Ayudantes IIPP · Preparando la próxima convocatoria (OEP 2026)</span>
     <h1>Tu tutor particular para Penitenciarías.<br><em>Con IA generativa real.</em></h1>
     <p class="hero-sub">
       No es un banco de preguntas más. Detecta dónde fallas,
@@ -99,8 +100,8 @@
       construye tu plan personal hasta el examen.
     </p>
     <div class="hero-actions">
-      <a href="#email" class="btn btn-primary">Únete a la lista de espera</a>
-      <a href="#diferencia" class="btn btn-secondary">Ver qué hace diferente →</a>
+      <a href="/app" class="btn btn-primary">Probar la app (beta gratis)</a>
+      <a href="#email" class="btn btn-secondary">Únete a la lista de espera</a>
     </div>
     <div class="hero-trust">
       <span>✓ 1.153 respuestas oficiales 2018–2025 verificadas</span>
@@ -185,15 +186,15 @@
       <div class="simulador-controls">
         <div class="sim-control aciertos">
           <label>Aciertos</label>
-          <input type="number" id="sim-aciertos" min="0" value="65">
+          <input type="number" id="sim-aciertos" min="0" value="78">
         </div>
         <div class="sim-control errores">
           <label>Errores</label>
-          <input type="number" id="sim-errores" min="0" value="20">
+          <input type="number" id="sim-errores" min="0" value="24">
         </div>
         <div class="sim-control">
           <label>En blanco</label>
-          <input type="number" id="sim-blanco" min="0" value="15">
+          <input type="number" id="sim-blanco" min="0" value="18">
         </div>
       </div>
 
@@ -202,16 +203,16 @@
         <div class="seg-errores" id="sim-bar-errores"></div>
         <div class="seg-blanco" id="sim-bar-blanco"></div>
       </div>
-      <p class="sim-totalcount" id="sim-totalcount">Total: 100 / 100 preguntas</p>
+      <p class="sim-totalcount" id="sim-totalcount">Total: 120 / 120 preguntas</p>
 
       <div class="sim-resultado" id="sim-resultado">
         <div class="sim-label">Tu nota neta</div>
-        <div class="sim-nota" id="sim-nota">58,33</div>
-        <div class="sim-detalle">Sobre <span id="sim-total-display">100</span> puntos posibles</div>
+        <div class="sim-nota" id="sim-nota">70,00</div>
+        <div class="sim-detalle">Sobre <span id="sim-total-display">120</span> puntos posibles</div>
       </div>
 
       <div class="sim-mensaje" id="sim-mensaje">
-        Aprobado por encima de la nota de corte. Necesitas mantener al menos 50 puntos netos.
+        Aprobado por encima de la nota de corte. Necesitas mantener al menos 60 puntos netos.
       </div>
 
       <div class="sim-formula">
@@ -223,17 +224,17 @@
         <div class="sim-config-row">
           <div class="sim-control">
             <label>Total preguntas</label>
-            <input type="number" id="sim-total" min="1" value="100">
+            <input type="number" id="sim-total" min="1" value="120">
           </div>
           <div class="sim-control">
             <label>Nota mínima de corte</label>
-            <input type="number" id="sim-corte" min="0" value="50">
+            <input type="number" id="sim-corte" min="0" value="60">
           </div>
         </div>
       </div>
 
       <div class="sim-info">
-        📌 <strong>Recordatorio estratégico:</strong> conviene responder cuando dudas entre 2 opciones (50% de probabilidad). Si dudas entre 3 o 4, dejar en blanco es matemáticamente igual o mejor.
+        📌 <strong>Recordatorio estratégico:</strong> si descartas al menos una opción, responder tiene esperanza positiva; solo al azar puro entre las 4 es neutro. Cuando no puedes descartar ninguna, dejar en blanco es matemáticamente equivalente.
       </div>
     </div>
   </div>
@@ -390,7 +391,7 @@
   <div class="container">
     <div class="cta-box">
       <h2>Apúntate y descarga gratis el Cuaderno IIPP 2026</h2>
-      <p>Recibe ahora un <b>PDF de 12 páginas</b> con el temario oficial, plantillas 2018-2025, notas de corte y plan de estudio. Y los primeros 200 inscritos reciben:</p>
+      <p>Recibe ahora un <b>cuaderno imprimible</b> con el temario oficial, plantillas 2018-2025, notas de corte y plan de estudio. Y los primeros 200 inscritos reciben:</p>
       <ul class="cta-perks">
         <li>✓ <b>Cuaderno IIPP 2026 en PDF</b> (al instante, gratis)</li>
         <li>✓ <b>30% de descuento</b> en el primer año</li>
@@ -437,10 +438,15 @@
           </div>
         </details>
 
+        <label class="form-consent">
+          <input type="checkbox" id="ef-consent" required>
+          <span>He leído y acepto la <a href="/privacidad.html" target="_blank" rel="noopener">política de privacidad</a>.</span>
+        </label>
+
         <p class="form-legal">
           Solo te escribiremos para avisar del lanzamiento y código de descuento.
           No spam. Puedes darte de baja con un click.
-          Datos guardados localmente en este navegador (demo).
+          Tus datos se guardan de forma segura y solo se usan para avisarte del lanzamiento.
         </p>
       </form>
 
@@ -451,8 +457,8 @@
         <p style="margin: 16px 0;">
           <a href="recursos/cuaderno-iipp-2026.html" target="_blank" class="btn btn-primary">📄 Descargar el PDF</a>
         </p>
-        <p class="text-muted small">Te avisaremos por email cuando abramos la beta privada.</p>
-        <p class="text-muted small" style="margin-top: 12px;">Quedan <span id="ef-spots-left">198</span> plazas con descuento del 30%.</p>
+        <p class="text-muted small">Te avisaremos por email cuando abramos la beta privada. ¡Gracias por sumarte!</p>
+        <p class="text-muted small" style="margin-top: 12px;">Plazas limitadas para los primeros 200 inscritos con descuento del 30%.</p>
       </div>
     </div>
   </div>
@@ -464,7 +470,7 @@
     <div class="faq">
       <details>
         <summary>¿Cuándo se lanza?</summary>
-        <p>Beta privada en verano de 2026. Los primeros 200 inscritos en esta lista entran a la beta dos semanas antes del lanzamiento público y reciben un código del 30% de descuento que pueden aplicar al plan que elijan (Lite, Pro o Top).</p>
+        <p>Beta privada en otoño de 2026. Los primeros 200 inscritos en esta lista entran a la beta dos semanas antes del lanzamiento público y reciben un código del 30% de descuento que pueden aplicar al plan que elijan (Lite, Pro o Top).</p>
       </details>
       <details>
         <summary>¿De dónde salen las preguntas y respuestas?</summary>
@@ -509,6 +515,7 @@
         <a href="#planes">Planes</a>
         <a href="#diferencia">Diferencia</a>
         <a href="#faq">FAQ</a>
+        <a href="herramientas/simulador-nota.html">Simulador de nota</a>
       </div>
       <div>
         <h4>Legal</h4>
@@ -519,11 +526,11 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <small>© 2026 IIAPP · Demo de validación · No es producto comercial todavía</small>
+      <small>© 2026 IIAPP · Beta pública</small>
     </div>
   </div>
 </footer>
 
-<script src="landing.js"></script>
+<script src="/landing/landing.js"></script>
 </body>
 </html>

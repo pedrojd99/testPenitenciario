@@ -5,8 +5,12 @@ window.IIAPP = window.IIAPP || {};
 window.IIAPP.Stats = (function() {
   const Storage = window.IIAPP.Storage;
   const TEMARIO = window.IIAPP.TEMARIO;
-  const QUESTIONS = window.IIAPP.QUESTIONS;
   const QUESTION_BY_ID = window.IIAPP.QUESTION_BY_ID;
+
+  // Clave de día en hora local (no UTC) para agrupar actividad
+  function localDayKey(d) {
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  }
 
   // Métricas generales del usuario
   async function global() {
@@ -132,50 +136,25 @@ window.IIAPP.Stats = (function() {
     const answers = await Storage.getAllAnswers();
     if (answers.length === 0) return 0;
     const dayKeys = new Set(
-      answers.map(a => new Date(a.answeredAt).toISOString().slice(0, 10))
+      answers.map(a => localDayKey(new Date(a.answeredAt)))
     );
     let streak = 0;
-    let cursor = new Date();
+    let graceUsed = false;
+    const cursor = new Date();
     cursor.setHours(0, 0, 0, 0);
-    while (true) {
-      const key = cursor.toISOString().slice(0, 10);
+    while (streak <= 365) {
+      const key = localDayKey(cursor);
       if (dayKeys.has(key)) {
         streak += 1;
-        cursor.setDate(cursor.getDate() - 1);
+      } else if (!graceUsed && streak === 0) {
+        // Un único día de gracia: hoy aún sin actividad
+        graceUsed = true;
       } else {
-        // Permitir un día de gracia solo el día actual si aún no jugó
-        if (streak === 0) {
-          cursor.setDate(cursor.getDate() - 1);
-          continue;
-        }
         break;
       }
-      if (streak > 365) break; // safety
+      cursor.setDate(cursor.getDate() - 1);
     }
     return streak;
-  }
-
-  // Preguntas más falladas
-  async function topFailed(limit = 5) {
-    const answers = await Storage.getAllAnswers();
-    const byQuestion = {};
-    answers.forEach(a => {
-      if (!byQuestion[a.questionId]) byQuestion[a.questionId] = { ok: 0, ko: 0 };
-      if (a.isCorrect) byQuestion[a.questionId].ok += 1;
-      else byQuestion[a.questionId].ko += 1;
-    });
-    const ranking = Object.entries(byQuestion)
-      .filter(([id, v]) => v.ko >= 1 && QUESTION_BY_ID[id])
-      .map(([id, v]) => ({
-        questionId: id,
-        question: QUESTION_BY_ID[id],
-        failures: v.ko,
-        attempts: v.ok + v.ko,
-        failRate: v.ko / (v.ok + v.ko)
-      }))
-      .sort((a, b) => b.failRate - a.failRate || b.failures - a.failures)
-      .slice(0, limit);
-    return ranking;
   }
 
   // IDs de preguntas falladas (para modo "repaso de fallos")
@@ -199,6 +178,6 @@ window.IIAPP.Stats = (function() {
   }
 
   return {
-    global, last7Days, byModule, predictApproval, streakDays, topFailed, failedQuestionIds
+    global, last7Days, byModule, predictApproval, streakDays, failedQuestionIds
   };
 })();

@@ -2,13 +2,31 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "version": 2,
   "functions": {
-    "api/tutor.js": { "maxDuration": 30 },
-    "api/tribunal.js": { "maxDuration": 60 }
+    "api/tutor.js": { "maxDuration": 30, "includeFiles": "{prompts,data}/**" },
+    "api/tribunal.js": { "maxDuration": 60, "includeFiles": "{prompts,data}/**" },
+    "api/subscribe.js": { "maxDuration": 15 }
   },
+  "rewrites": [
+    { "source": "/", "destination": "/landing/index.html" },
+    { "source": "/app", "destination": "/app.html" },
+    { "source": "/privacidad.html", "destination": "/landing/privacidad.html" },
+    { "source": "/terminos.html", "destination": "/landing/terminos.html" },
+    { "source": "/cookies.html", "destination": "/landing/cookies.html" },
+    { "source": "/robots.txt", "destination": "/landing/robots.txt" },
+    { "source": "/sitemap.xml", "destination": "/landing/sitemap.xml" },
+    { "source": "/og-image.png", "destination": "/landing/og-image.png" },
+    { "source": "/favicon.svg", "destination": "/landing/favicon.svg" },
+    { "source": "/recursos/:path*", "destination": "/landing/recursos/:path*" },
+    { "source": "/herramientas/:path*", "destination": "/landing/herramientas/:path*" }
+  ],
   "headers": [
     {
       "source": "/api/(.*)",
       "headers": [{ "key": "Cache-Control", "value": "no-store" }]
+    },
+    {
+      "source": "/service-worker.js",
+      "headers": [{ "key": "Cache-Control", "value": "no-cache" }]
     }
   ]
 }

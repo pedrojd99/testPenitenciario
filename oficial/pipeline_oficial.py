@@ -93,8 +93,10 @@ def _parse_plantilla_test(text: str) -> tuple[dict[int, str], dict[int, dict[int
     test: dict[int, str] = {}
     for m in re.finditer(r"\b(\d{1,3})\s+([A-D])\b", test_section):
         n = int(m.group(1))
+        # first-wins: la primera aparicion de "N letra" es la valida; asi una
+        # rejilla repetida (p.ej. leyenda) no pisa la respuesta real.
         if 1 <= n <= 130:
-            test[n] = m.group(2)
+            test.setdefault(n, m.group(2))
 
     supuestos: dict[int, dict[int, str]] = {}
     current = None
@@ -230,7 +232,7 @@ def ocr_test(conv: str, dpi: int = 300) -> Path:
 
     raw = "\n\n".join(full_text)
     # limpieza basica: cabeceras repetidas, numeros de pagina sueltos
-    raw = re.sub(r"MINISTERIO\s+DEL INTERIOR.*?PENITENCIARIAS", "", raw, flags=re.S)
+    raw = re.sub(r"MINISTERIO\s+DEL INTERIOR.{0,200}?PENITENCIARIAS", "", raw, flags=re.S)
     raw = re.sub(r"\n\s*\d+\s*\n", "\n", raw)
     raw = re.sub(r"\n{3,}", "\n\n", raw)
 
@@ -286,13 +288,23 @@ def _claude_call(prompt: str, model: str = "claude-sonnet-4-6", max_tokens: int 
     return resp.content[0].text
 
 
-def estructurar(conv: str, chunk_chars: int = 12000) -> None:
+def _strip_json_fences(s: str) -> str:
+    """Quita fences markdown ```/```json que a veces envuelven la salida."""
+    s = s.strip()
+    if s.startswith("```"):
+        s = re.sub(r"^```(?:json)?\s*", "", s)
+        s = re.sub(r"\s*```$", "", s)
+    return s.strip()
+
+
+def estructurar(conv: str, chunk_chars: int = 12000, overlap: int = 500) -> None:
     txt_path = conv_dir(conv) / "test_ocr.txt"
     if not txt_path.exists():
         sys.exit(f"Falta {txt_path}. Ejecuta primero `ocr {conv}`.")
     raw = txt_path.read_text(encoding="utf-8")
 
-    # divide en bloques manejables, intentando cortar en linea en blanco
+    # divide en bloques manejables, intentando cortar en linea en blanco.
+    # Solapa 'overlap' chars entre chunks para no partir preguntas por la mitad.
     chunks: list[str] = []
     cursor = 0
     while cursor < len(raw):
@@ -302,25 +314,35 @@ def estructurar(conv: str, chunk_chars: int = 12000) -> None:
             if blank > cursor + chunk_chars // 2:
                 end = blank
         chunks.append(raw[cursor:end])
-        cursor = end
+        if end >= len(raw):
+            break
+        cursor = max(end - overlap, cursor + 1)
 
     print(f"  · {len(chunks)} chunks -> Claude Sonnet 4.6")
     all_questions: list[dict] = []
     for i, chunk in enumerate(chunks, 1):
         print(f"    chunk {i}/{len(chunks)} ({len(chunk)} chars)...")
-        out = _claude_call(PROMPT_ESTRUCTURAR.format(chunk=chunk))
-        try:
-            data = json.loads(out)
+        data = None
+        for intento in range(2):
+            out = _strip_json_fences(_claude_call(PROMPT_ESTRUCTURAR.format(chunk=chunk)))
+            try:
+                data = json.loads(out)
+                break
+            except json.JSONDecodeError as e:
+                if intento == 0:
+                    print(f"      WARN chunk {i} no es JSON valido, reintento: {e}")
+                else:
+                    print(f"      WARN chunk {i} descartado tras reintento: {e}")
+        if data:
             all_questions.extend(data.get("preguntas", []))
-        except json.JSONDecodeError as e:
-            print(f"      WARN chunk {i} no es JSON valido: {e}")
 
-    # dedup por num
+    # dedup por num (el solape de chunks puede repetir preguntas)
     seen, dedup = set(), []
     for q in all_questions:
-        if q["num"] in seen:
+        num = q.get("num")
+        if num is None or num in seen:
             continue
-        seen.add(q["num"])
+        seen.add(num)
         dedup.append(q)
 
     out_path = conv_dir(conv) / "preguntas_raw.json"
@@ -438,7 +460,40 @@ PROMPT_EXPLICAR = textwrap.dedent("""
 """).strip()
 
 
+# Claves que el modelo puede aportar en `explicar`. NUNCA se sobrescriben
+# num/text/options/correct/source/exam_year (vienen validados de la plantilla).
+EXTRA_KEYS = {
+    "explanation", "temarioText", "temarioHighlight", "temarioSource",
+    "iaFallo", "module", "topic", "difficulty",
+}
+
+
+def _validar_extra(q: dict, extra: dict) -> tuple[dict | None, str]:
+    """Filtra a claves permitidas y valida invariantes. Devuelve (extra_ok, motivo)."""
+    filtered = {k: v for k, v in extra.items() if k in EXTRA_KEYS}
+    module = filtered.get("module")
+    if not isinstance(module, int) or not (1 <= module <= 4):
+        return None, f"module invalido: {module!r}"
+    topic = filtered.get("topic")
+    if not isinstance(topic, int) or not (1 <= topic <= 50):
+        return None, f"topic invalido: {topic!r}"
+    difficulty = filtered.get("difficulty")
+    if not isinstance(difficulty, int) or not (1 <= difficulty <= 3):
+        return None, f"difficulty invalido: {difficulty!r}"
+    ia = filtered.get("iaFallo")
+    incorrectas = {o["letter"] for o in q["options"]} - {q["correct"]}
+    if not isinstance(ia, dict) or set(ia.keys()) != incorrectas:
+        return None, f"iaFallo debe cubrir exactamente {sorted(incorrectas)}, trae {sorted(ia) if isinstance(ia, dict) else ia!r}"
+    return filtered, ""
+
+
 def explicar(conv: str, limit: int | None = None) -> None:
+    import time
+    try:
+        from anthropic import APIStatusError
+    except ImportError:
+        APIStatusError = None
+
     val_path = conv_dir(conv) / "preguntas_validadas.json"
     if not val_path.exists():
         sys.exit("Falta preguntas_validadas.json. Ejecuta `cruzar` antes.")
@@ -447,6 +502,14 @@ def explicar(conv: str, limit: int | None = None) -> None:
     if limit:
         preguntas = preguntas[:limit]
 
+    out_path = conv_dir(conv) / "preguntas_finales.json"
+
+    def guardar(items: list) -> None:
+        out_path.write_text(
+            json.dumps({"preguntas": items}, indent=2, ensure_ascii=False),
+            encoding="utf-8",
+        )
+
     print(f"  · {len(preguntas)} preguntas -> generando explicacion con Claude")
     enriched = []
     for i, q in enumerate(preguntas, 1):
@@ -454,20 +517,36 @@ def explicar(conv: str, limit: int | None = None) -> None:
         prompt = PROMPT_EXPLICAR.format(
             num=q["num"], text=q["text"], opts=opts_str, correct=q["correct"]
         )
+        out = None
+        for intento in range(4):
+            try:
+                out = _claude_call(prompt, max_tokens=2000)
+                break
+            except Exception as e:  # noqa: BLE001 - boundary con la API
+                if APIStatusError is not None and isinstance(e, APIStatusError) and intento < 3:
+                    espera = 2 ** intento
+                    print(f"      APIStatusError pregunta {q['num']}, backoff {espera}s")
+                    time.sleep(espera)
+                    continue
+                print(f"      WARN pregunta {q['num']}: llamada fallida: {e}")
+                break
+        if out is None:
+            continue
         try:
-            out = _claude_call(prompt, max_tokens=2000)
-            extra = json.loads(out)
-            enriched.append({**q, **extra, "id": f"q-of-{conv}-{q['num']:03d}"})
-        except (json.JSONDecodeError, KeyError) as e:
-            print(f"      WARN pregunta {q['num']}: {e}")
-        if i % 10 == 0:
-            print(f"    {i}/{len(preguntas)} hechas")
+            extra = json.loads(_strip_json_fences(out))
+        except json.JSONDecodeError as e:
+            print(f"      WARN pregunta {q['num']}: JSON invalido: {e}")
+            continue
+        extra_ok, motivo = _validar_extra(q, extra)
+        if extra_ok is None:
+            print(f"      WARN pregunta {q['num']} descartada: {motivo}")
+            continue
+        enriched.append({**q, **extra_ok, "id": f"q-of-{conv}-{q['num']:03d}"})
+        if i % 20 == 0:
+            guardar(enriched)
+            print(f"    {i}/{len(preguntas)} hechas (guardado incremental)")
 
-    out_path = conv_dir(conv) / "preguntas_finales.json"
-    out_path.write_text(
-        json.dumps({"preguntas": enriched}, indent=2, ensure_ascii=False),
-        encoding="utf-8",
-    )
+    guardar(enriched)
     print(f"OK explicar -> {out_path.name}: {len(enriched)} listas para insertar")
 
 

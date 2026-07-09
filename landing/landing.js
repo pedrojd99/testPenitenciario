@@ -1,33 +1,27 @@
 // IIAPP Landing - captura de emails para validacion (Semana 0)
-// Sin backend ni servicios pagados: guarda en IndexedDB local.
-// Cuando esten ≥100 emails recogidos, exportar y migrar a Resend/Tally.
+// Envio real al Worker (CONFIG.HOOK_URL) + copia local en IndexedDB como respaldo.
+// Si el envio falla, el registro queda en cola local y se reintenta en el proximo pageview.
 
 (function() {
   'use strict';
 
+  // ====== CONFIG ======
+  // Endpoint de captura: /api/subscribe (funcion Vercel del mismo dominio, ver
+  // api/subscribe.js — requiere RESEND_API_KEY en las env del deploy).
+  // Si el endpoint responde 503 (Resend sin configurar) o no hay red, el
+  // registro queda en la cola local de IndexedDB y se reintenta en cada pageview.
+  // Alternativa Cloudflare Worker: landing/worker/README.md (pega aqui su URL).
+  const CONFIG = {
+    HOOK_URL: '/api/subscribe',
+  };
+
   // ====== STORAGE ======
-  // IndexedDB simple para guardar suscriptores
+  // IndexedDB: respaldo local + cola de reintento si el Worker no responde
   const DB_NAME = 'iiapp-landing';
   const STORE = 'subscribers';
   let db = null;
 
-  function openDb() {
-    return new Promise((resolve, reject) => {
-      const req = indexedDB.open(DB_NAME, 1);
-      req.onupgradeneeded = (e) => {
-        const d = e.target.result;
-        if (!d.objectStoreNames.contains(STORE)) {
-          const store = d.createObjectStore(STORE, { keyPath: 'id', autoIncrement: true });
-          store.createIndex('email', 'email', { unique: true });
-          store.createIndex('createdAt', 'createdAt');
-        }
-      };
-      req.onsuccess = (e) => { db = e.target.result; resolve(db); };
-      req.onerror = (e) => reject(e.target.error);
-    });
-  }
-
-  function saveSubscriber(data) {
+  function saveSubscriberLocal(data) {
     return new Promise((resolve, reject) => {
       const tx = db.transaction(STORE, 'readwrite');
       const store = tx.objectStore(STORE);
@@ -35,11 +29,68 @@
         ...data,
         createdAt: new Date().toISOString(),
         userAgent: navigator.userAgent.substring(0, 100),
+        synced: false,
       };
       const req = store.add(record);
-      req.onsuccess = () => resolve(req.result);
+      req.onsuccess = () => resolve({ id: req.result, record });
       req.onerror = (e) => reject(e.target.error);
     });
+  }
+
+  function markSynced(id) {
+    return new Promise((resolve) => {
+      const tx = db.transaction(STORE, 'readwrite');
+      const store = tx.objectStore(STORE);
+      const getReq = store.get(id);
+      getReq.onsuccess = () => {
+        const rec = getReq.result;
+        if (!rec) return resolve();
+        rec.synced = true;
+        const putReq = store.put(rec);
+        putReq.onsuccess = () => resolve();
+        putReq.onerror = () => resolve();
+      };
+      getReq.onerror = () => resolve();
+    });
+  }
+
+  async function sendToHook(record) {
+    if (!CONFIG.HOOK_URL) return false;
+    const res = await fetch(CONFIG.HOOK_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        email: record.email,
+        source: record.source || 'landing',
+        ts: record.createdAt || new Date().toISOString(),
+        previous_app: record.previous_app || null,
+        exam_when: record.exam_when || null,
+        need: record.need || null,
+      }),
+    });
+    if (!res.ok) throw new Error('Hook respondio ' + res.status);
+    return true;
+  }
+
+  // Reintenta el envio de los registros locales pendientes (cola de reintento)
+  async function flushPendingQueue() {
+    if (!CONFIG.HOOK_URL) return;
+    let pending = [];
+    try {
+      const all = await getAllSubscribers();
+      pending = all.filter(s => !s.synced);
+    } catch (err) {
+      return;
+    }
+    for (const rec of pending) {
+      try {
+        await sendToHook(rec);
+        await markSynced(rec.id);
+      } catch (err) {
+        // Sin red o Worker caido: se reintentara en el proximo pageview
+        break;
+      }
+    }
   }
 
   function getAllSubscribers() {
@@ -53,11 +104,18 @@
   }
 
   // ====== FORM HANDLER ======
+  const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
   async function handleSubmit(e) {
     e.preventDefault();
-    const email = document.getElementById('ef-email').value.trim();
-    if (!email || !email.includes('@')) {
+    const email = document.getElementById('ef-email').value.trim().toLowerCase();
+    if (!EMAIL_RE.test(email)) {
       alert('Por favor introduce un email válido.');
+      return;
+    }
+    const consent = document.getElementById('ef-consent');
+    if (consent && !consent.checked) {
+      alert('Debes aceptar la política de privacidad para continuar.');
       return;
     }
 
@@ -68,25 +126,24 @@
 
     const data = {
       email,
+      source: 'landing',
       previous_app: document.getElementById('ef-prev').value || null,
       exam_when: document.getElementById('ef-exam').value || null,
       need: document.getElementById('ef-need').value.trim() || null,
     };
 
     try {
-      await saveSubscriber(data);
-      const all = await getAllSubscribers();
-      const total = all.length;
-      const remaining = Math.max(0, 200 - total);
+      // Respaldo local primero (nunca se pierde el dato aunque falle la red)
+      const { id, record } = await saveSubscriberLocal(data);
+      // Envio al Worker; si falla queda en la cola local para reintento
+      try {
+        if (await sendToHook(record)) await markSynced(id);
+      } catch (hookErr) {
+        console.warn('[IIAPP Landing] Envio diferido (sin red o Worker caido):', hookErr);
+      }
 
-      // Hide form, show success
       document.getElementById('email-form').style.display = 'none';
-      const success = document.getElementById('ef-success');
-      success.classList.remove('hidden');
-      const spotsEl = document.getElementById('ef-spots-left');
-      if (spotsEl) spotsEl.textContent = remaining;
-
-      console.log('[IIAPP Landing] Suscriptor guardado. Total:', total);
+      document.getElementById('ef-success').classList.remove('hidden');
     } catch (err) {
       btn.disabled = false;
       btn.textContent = originalText;
@@ -159,9 +216,8 @@
       });
     },
 
-    // Para reemplazar IndexedDB por servicio externo (Resend/Tally) cuando llegue el momento:
-    // Pega aquí tu endpoint y descomenta el fetch en saveSubscriber.
-    HOOK_URL: null,
+    // Fuerza el reintento de envío de la cola local al Worker
+    flush: flushPendingQueue,
   };
 
   // ====== ANALÍTICA COOKIELESS LOCAL ======
@@ -230,9 +286,8 @@
       const form = document.getElementById('email-form');
       if (form) form.addEventListener('submit', handleSubmit);
 
-      const count = await getAllSubscribers().then(s => s.length);
-      const spotsEl = document.getElementById('ef-spots-left');
-      if (spotsEl) spotsEl.textContent = Math.max(0, 200 - count);
+      // Reintenta enviar al Worker cualquier suscripcion que quedara en cola local
+      flushPendingQueue();
 
       // Page view (privacidad-respetuosa)
       trackPageView();
@@ -240,7 +295,8 @@
       // Helpers en consola
       window.IIAPP_LANDING.stats = getStats;
 
-      console.log(`[IIAPP Landing] Listo. ${count} suscriptores · IIAPP_LANDING.stats() para analytics.`);
+      const count = await getAllSubscribers().then(s => s.length).catch(() => 0);
+      console.log(`[IIAPP Landing] Listo. ${count} suscriptores locales · IIAPP_LANDING.stats() para analytics.`);
     } catch (err) {
       console.error('[IIAPP Landing] Error inicializando:', err);
     }

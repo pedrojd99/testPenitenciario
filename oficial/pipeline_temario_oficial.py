@@ -108,9 +108,19 @@ TEMAS = {
     25: ("Delitos contra la Administración de Justicia. Quebrantamiento de condena. Delitos contra Instituciones del Estado. Delitos por funcionarios contra garantías constitucionales en penitenciaria.",
         [("CP", list(range(446, 545)))]),
     26: ("La jurisdicción penal. El proceso penal: concepto, objeto y tipos. Las partes. Actos procesales. Medidas cautelares.",
-        []),  # LECrim no tiene art numerados estándar; placeholder
+        # LECrim: competencia y jurisdiccion (1-51), partes (100-109, 118-125,
+        # acciones penal/civil), medidas cautelares (detencion 489-501, prision
+        # provisional 502-519, fianzas y embargo 589-614).
+        [("LECRIM", list(range(1, 52)) + list(range(100, 110)) + list(range(118, 126))
+                    + list(range(299, 302)) + list(range(489, 520)) + list(range(589, 615)))]),
     27: ("Procedimiento ordinario y abreviado. Habeas Corpus. Recursos: reforma, apelación, súplica, queja, casación, revisión y amparo.",
-        []),
+        # LECrim: sumario/procedimiento ordinario (299-324), recursos contra
+        # resoluciones (216-238), procedimiento abreviado (757-803), casacion
+        # (847-906) y revision (954-961). El Habeas Corpus se regula en la LO
+        # 6/1984 (no cacheada en oficial/boe/); se cubre el amparo procesal de
+        # la detencion via LECrim 489-501 y 520.
+        [("LECRIM", list(range(216, 239)) + list(range(299, 325)) + [520, 521, 522]
+                    + list(range(757, 804)) + list(range(847, 907)) + list(range(954, 962)))]),
 
     # === SEGUNDA PARTE II — DERECHO PENITENCIARIO ===
     28: ("Regulación supranacional: Convenios, Tratados, Pactos, Declaraciones, Recomendaciones. Traslados de personas condenadas. ONU y Consejo de Europa. Ley 23/2014 reconocimiento mutuo.",
@@ -187,9 +197,19 @@ RE_ARTICULO = re.compile(
     r'<h5 class="articulo"[^>]*>([^<]+)</h5>(.*?)(?=<h[2-6][^>]*>|<p class="firma_ind"|$)',
     re.S,
 )
-RE_PARRAFO = re.compile(r'<p class="(?:parrafo|parrafo_2)[^"]*"[^>]*>(.*?)</p>', re.S)
+# El BOE marca el cuerpo de los articulos con clases parrafo* y sangrado*.
+# Excluimos notas al pie, enlaces "subir" y separadores de bloque.
+RE_PARRAFO = re.compile(
+    r'<p class="((?:parrafo|sangrado)[^"]*)"[^>]*>(.*?)</p>', re.S
+)
+RE_EXCLUIR_CLASE = re.compile(r"nota_pie|linkSubir|bloque")
 RE_TAGS = re.compile(r"<[^>]+>")
 RE_WS = re.compile(r"\s+")
+RE_ARTNUM = re.compile(
+    r"Artículo\s+(\d+)"
+    r"(?:\s+(bis|ter|quáter|quater|quinquies|sexies|septies|octies|nonies|decies)\b)?",
+    re.I,
+)
 
 ORD = {"primero": 1, "segundo": 2, "tercero": 3, "cuarto": 4, "quinto": 5,
        "sexto": 6, "séptimo": 7, "septimo": 7, "octavo": 8, "noveno": 9,
@@ -213,10 +233,8 @@ def parse_es_num(s: str) -> int | None:
     if s in SP10: return SP10[s]
     if s in TENS: return TENS[s]
     if s in UNIT: return UNIT[s]
+    # El re.split ya consume las "y"; los tokens restantes son solo numerales.
     parts = re.split(r"\s+y\s+|\s+", s)
-    if len(parts) == 3 and parts[1] == "y":
-        a = TENS.get(parts[0]); b = UNIT.get(parts[2])
-        if a and b: return a + b
     if len(parts) == 2:
         if parts[0] in TENS:
             b = UNIT.get(parts[1]) or SP10.get(parts[1])
@@ -224,6 +242,10 @@ def parse_es_num(s: str) -> int | None:
         if parts[0] == "ciento":
             b = UNIT.get(parts[1]) or SP10.get(parts[1]) or TENS.get(parts[1])
             if b: return 100 + b
+    # "ciento treinta y cinco" -> ["ciento", "treinta", "cinco"]
+    if len(parts) == 3 and parts[0] == "ciento":
+        tens = TENS.get(parts[1]); unit = UNIT.get(parts[2])
+        if tens and unit: return 100 + tens + unit
     return None
 
 
@@ -236,21 +258,143 @@ def parse_articles(html: str) -> dict:
     for m in RE_ARTICULO.finditer(html):
         header = m.group(1).strip()
         body = m.group(2)
-        num = None
-        m_num = re.match(r"Artículo\s+(\d+)", header)
+        # Clave: los articulos base son int; las variantes (bis, ter, octies...)
+        # se almacenan con clave string compuesta ("127 octies") para no pisar
+        # al articulo base (art. 127 CP tiene 8 variantes bis..octies).
+        key = None
+        m_num = RE_ARTNUM.match(header)
         if m_num:
-            num = int(m_num.group(1))
+            base = int(m_num.group(1))
+            suffix = m_num.group(2)
+            if suffix:
+                key = f"{base} {suffix.lower()}"
+            else:
+                key = base
         else:
             m_word = re.match(r"Artículo\s+(.+?)(?:\.|$)", header.split(".")[0])
             if m_word:
                 w = re.sub(r"\s+bis\s*$", "", m_word.group(1).strip(), flags=re.I)
-                num = parse_es_num(w)
-        if num is None:
+                base = parse_es_num(w)
+                if base is not None:
+                    key = base
+        if key is None:
             continue
-        paragraphs = [clean(pm.group(1)) for pm in RE_PARRAFO.finditer(body) if clean(pm.group(1))]
+        paragraphs = []
+        for pm in RE_PARRAFO.finditer(body):
+            if RE_EXCLUIR_CLASE.search(pm.group(1)):
+                continue
+            txt = clean(pm.group(2))
+            if txt:
+                paragraphs.append(txt)
         if paragraphs:
-            arts[num] = {"header": header, "text": "\n\n".join(paragraphs)}
+            arts[key] = {"header": header, "text": "\n\n".join(paragraphs)}
     return arts
+
+
+# Orden canonico de los sufijos latinos de articulos "bis/ter/...".
+SUFFIX_ORDER = {
+    "bis": 1, "ter": 2, "quater": 3, "quáter": 3, "quinquies": 4,
+    "sexies": 5, "septies": 6, "octies": 7, "nonies": 8, "decies": 9,
+}
+
+
+def art_sort_key(key):
+    """Ordena claves mixtas: el articulo base antes que sus variantes.
+
+    Claves int (127) van antes que las str compuestas ("127 bis", "127 ter").
+    """
+    if isinstance(key, int):
+        return (key, 0, "")
+    parts = str(key).split(" ", 1)
+    base = int(parts[0]) if parts[0].isdigit() else 0
+    suffix = parts[1] if len(parts) > 1 else ""
+    return (base, SUFFIX_ORDER.get(suffix.split(" ")[0], 99), suffix)
+
+
+def expand_with_variants(articulos: list, arts: dict) -> list:
+    """Para cada articulo base citado, incluye tambien sus variantes bis/ter/...
+
+    Asi un rango numerico de TEMAS que cite el art. 127 arrastra 127 bis..octies
+    que existen como entradas separadas con clave string.
+    """
+    variant_index: dict[int, list] = {}
+    for k in arts:
+        if isinstance(k, str):
+            head = k.split(" ", 1)[0]
+            if head.isdigit():
+                variant_index.setdefault(int(head), []).append(k)
+    result = []
+    seen = set()
+    for n in articulos:
+        if n not in seen:
+            result.append(n)
+            seen.add(n)
+        if isinstance(n, int):
+            for vk in sorted(variant_index.get(n, []), key=art_sort_key):
+                if vk not in seen:
+                    result.append(vk)
+                    seen.add(vk)
+    return result
+
+
+# Desarrollo pedagógico para temas cuyo articulado no está en el BOE consolidado
+# (p.ej. Tema 5: los Tratados de la UE se publican en el DOUE, no en el BOE).
+# Se añade al final del tema para que la regeneración lo conserve.
+NOTAS_TEMA = {
+    5: """DESARROLLO DEL TEMA — LA UNIÓN EUROPEA
+(Los Tratados de la UE se publican en el DOUE, no en el BOE consolidado; este
+desarrollo es un resumen pedagógico sobre el articulado citado de la CE.)
+
+1. TRATADOS ORIGINARIOS (constitutivos)
+- Tratado de París (1951): crea la Comunidad Europea del Carbón y del Acero
+  (CECA); entra en vigor en 1952 y expira en 2002.
+- Tratados de Roma (1957): crean la Comunidad Económica Europea (CEE) y la
+  Comunidad Europea de la Energía Atómica (EURATOM). En vigor desde 1958.
+
+2. TRATADOS MODIFICATIVOS
+- Acta Única Europea (1986, en vigor 1987): impulsa el mercado interior.
+- Tratado de Maastricht o Tratado de la Unión Europea (TUE) (1992, en vigor
+  1993): crea la Unión Europea y la estructura de tres pilares; ciudadanía
+  europea; unión económica y monetaria (base del euro).
+- Tratado de Ámsterdam (1997, en vigor 1999): refuerza derechos y el espacio de
+  libertad, seguridad y justicia.
+- Tratado de Niza (2001, en vigor 2003): reforma institucional para la
+  ampliación al Este.
+- Tratado de Lisboa (2007, en vigor 1 de diciembre de 2009): sustituye la
+  fallida Constitución Europea. Reorganiza los tratados en dos: el Tratado de la
+  Unión Europea (TUE) y el Tratado de Funcionamiento de la UE (TFUE). Otorga
+  valor jurídico vinculante a la Carta de los Derechos Fundamentales, atribuye
+  personalidad jurídica única a la UE y crea la figura del Presidente permanente
+  del Consejo Europeo y del Alto Representante para Asuntos Exteriores.
+
+3. LAS INSTITUCIONES COMUNITARIAS (art. 13 TUE)
+- Parlamento Europeo: representa a los ciudadanos; elegido por sufragio
+  universal directo cada 5 años. Funciones legislativa (codecisión con el
+  Consejo), presupuestaria y de control político. Sede en Estrasburgo.
+- Consejo Europeo: reúne a los Jefes de Estado o de Gobierno; define las
+  orientaciones y prioridades políticas generales. No ejerce función
+  legislativa. Presidido por un Presidente permanente.
+- Consejo (de la Unión Europea o Consejo de Ministros): reúne a los ministros
+  de cada Estado por materias; ejerce, junto al Parlamento, las funciones
+  legislativa y presupuestaria. Presidencia rotatoria semestral.
+- Comisión Europea: órgano ejecutivo que representa el interés general de la UE;
+  tiene el monopolio de la iniciativa legislativa, vela por el cumplimiento de
+  los Tratados («guardiana de los Tratados») y ejecuta el presupuesto. Un
+  Comisario por Estado; mandato de 5 años.
+- Tribunal de Justicia de la Unión Europea (TJUE): garantiza el respeto del
+  Derecho en la interpretación y aplicación de los Tratados. Sede en Luxemburgo.
+- Banco Central Europeo (BCE): dirige la política monetaria de la zona euro y
+  vela por la estabilidad de precios. Sede en Fráncfort.
+- Tribunal de Cuentas: fiscaliza la legalidad y regularidad de los ingresos y
+  gastos de la UE. Sede en Luxemburgo.
+
+4. RELACIÓN CON LA CONSTITUCIÓN ESPAÑOLA
+El art. 93 CE es la cláusula que permitió, mediante ley orgánica, autorizar la
+adhesión de España a las Comunidades Europeas (1985, efectiva el 1 de enero de
+1986) atribuyendo a la organización el ejercicio de competencias derivadas de la
+Constitución. El art. 96 CE integra los tratados válidamente celebrados en el
+ordenamiento interno.""",
+}
 
 
 # -------- composición de cada tema --------
@@ -273,6 +417,9 @@ def build_tema(num: int, titulo_oficial: str, bloques: list) -> str:
         parts.append("Este tema no tiene una norma legal directa asociada en el temario oficial.")
         parts.append("Material recomendado: bibliografía de psicología (DSM-5, manuales de psicología social), ")
         parts.append("apuntes de preparadora especializada, o búsqueda en repositorios académicos.")
+        if num in NOTAS_TEMA:
+            parts.append("")
+            parts.append(NOTAS_TEMA[num])
         return "\n".join(parts)
 
     for ley_key, articulos in bloques:
@@ -294,10 +441,12 @@ def build_tema(num: int, titulo_oficial: str, bloques: list) -> str:
         parts.append("═" * 60)
 
         if articulos == "all":
-            articulos = sorted(arts.keys())
+            keys = sorted(arts.keys(), key=art_sort_key)
+        else:
+            keys = expand_with_variants(articulos, arts)
 
         cited = 0
-        for n in articulos:
+        for n in keys:
             if n in arts:
                 parts.append("")
                 parts.append(arts[n]["header"])
@@ -306,6 +455,11 @@ def build_tema(num: int, titulo_oficial: str, bloques: list) -> str:
                 cited += 1
         if cited == 0:
             parts.append(f"  [Ningún artículo encontrado para los rangos indicados]")
+    if num in NOTAS_TEMA:
+        parts.append("")
+        parts.append("─" * 60)
+        parts.append("")
+        parts.append(NOTAS_TEMA[num])
     return "\n".join(parts)
 
 

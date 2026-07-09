@@ -1,0 +1,16 @@
+name = "iiapp-subscribe"
+main = "subscribe-worker.js"
+compatibility_date = "2024-11-01"
+
+# Restringe CORS al dominio real de la landing antes de difundir.
+[vars]
+ALLOWED_ORIGIN = "https://iaiipp.com"
+
+# Crea el namespace con:  wrangler kv namespace create SUBSCRIBERS
+# y pega el id resultante aqui.
+[[kv_namespaces]]
+binding = "SUBSCRIBERS"
+id = "PENDIENTE_pega_el_id_del_kv_namespace"
+
+# RESEND_KEY (opcional) se anade como secret, no aqui:
+#   wrangler secret put RESEND_KEY

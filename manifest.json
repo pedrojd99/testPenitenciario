@@ -1,9 +1,9 @@
 {
   "name": "IIAPP — Tests Ayudantes IIPP",
   "short_name": "IIAPP",
-  "description": "App local de tests para Ayudantes de Instituciones Penitenciarias",
-  "start_url": "./index.html",
-  "scope": "./",
+  "description": "App de tests para la oposición de Ayudantes de Instituciones Penitenciarias",
+  "start_url": "/app",
+  "scope": "/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#f8fafc",

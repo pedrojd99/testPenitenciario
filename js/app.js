@@ -19,10 +19,24 @@ window.IIAPP = window.IIAPP || {};
 
   // ========== UTILIDADES ==========
 
-  function el(html) {
-    const div = document.createElement('div');
-    div.innerHTML = html.trim();
-    return div.firstChild;
+  // Escapa datos controlados por el usuario (alias, email de un backup importado)
+  // antes de interpolarlos en innerHTML/atributos
+  function escapeHtml(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  // Escapa un valor que va como literal de string JS DENTRO de un atributo HTML
+  // (p.ej. onclick="fn('...')"): primero para el string JS, luego para el atributo
+  function jsInAttr(s) {
+    return String(s == null ? '' : s)
+      .replace(/\\/g, '\\\\').replace(/'/g, "\\'")
+      .replace(/&/g, '&amp;').replace(/"/g, '&quot;')
+      .replace(/</g, '&lt;').replace(/>/g, '&gt;');
   }
 
   function $(sel) { return document.querySelector(sel); }
@@ -52,6 +66,15 @@ window.IIAPP = window.IIAPP || {};
   // ========== ROUTER ==========
 
   async function show(screen, params = {}) {
+    // Evitar abandonar en silencio un test activo al navegar por el header.
+    // confirmExit() y finishTest() ponen App.test = null antes de navegar, así
+    // que este guard solo salta en la navegación directa del usuario.
+    if (screen !== 'test' && App.currentScreen === 'test' &&
+        App.test && !App.test.finished && App.test.answers.length > 0) {
+      if (!confirm('¿Salir del test? Se perderá el progreso de esta sesión.')) return;
+      App.test = null;
+    }
+
     App.currentScreen = screen;
     $$('.screen').forEach(s => s.classList.add('hidden'));
 
@@ -98,7 +121,7 @@ window.IIAPP = window.IIAPP || {};
     const dueCount = await SRS.countDue();
     const profile = await Storage.getAllProfile();
 
-    const greeting = profile.alias ? `Hola, ${profile.alias}` : 'Hola, opositor';
+    const greeting = profile.alias ? `Hola, ${escapeHtml(profile.alias)}` : 'Hola, opositor';
 
     target.innerHTML = `
       <div class="container">
@@ -112,9 +135,9 @@ window.IIAPP = window.IIAPP || {};
 
         <div class="cards-grid">
           <div class="metric-card">
-            <div class="metric-label">Hoy</div>
+            <div class="metric-label">Últimos 7 días</div>
             <div class="metric-value">${last7.count}</div>
-            <div class="metric-sub">preguntas (7d)</div>
+            <div class="metric-sub">preguntas</div>
           </div>
           <div class="metric-card">
             <div class="metric-label">% acierto</div>
@@ -233,10 +256,14 @@ window.IIAPP = window.IIAPP || {};
 
   async function renderStudy() {
     const target = $('#screen-study');
+    const profile = await Storage.getAllProfile();
+    const penaltyDefault = profile.defaultPenalty !== false;
+    const shuffleDefault = profile.defaultShuffle !== false;
+    const simCount = Math.min(120, (QUESTIONS && QUESTIONS.length) || 120);
     target.innerHTML = `
       <div class="container">
         <h1 class="page-title">Configurar test</h1>
-        <p class="page-subtitle">Elige modo y opciones. La configuración se recuerda para próximas sesiones.</p>
+        <p class="page-subtitle">Elige modo y opciones. Se aplican tus preferencias guardadas.</p>
 
         <div class="card">
           <h3>Modo</h3>
@@ -273,7 +300,7 @@ window.IIAPP = window.IIAPP || {};
               <input type="radio" name="mode" value="simulacro">
               <div>
                 <div class="mode-title">Simulacro completo</div>
-                <div class="mode-desc">Formato real: 120 preguntas, 1h 45min, con penalización</div>
+                <div class="mode-desc">Formato real: ${simCount} preguntas, cronometrado, con penalización</div>
               </div>
             </label>
           </div>
@@ -304,14 +331,14 @@ window.IIAPP = window.IIAPP || {};
         <div class="card">
           <h3>Opciones</h3>
           <label class="check-row">
-            <input type="checkbox" id="opt-penalty" checked>
+            <input type="checkbox" id="opt-penalty" ${penaltyDefault ? 'checked' : ''}>
             <div>
               <div>Penalización por error</div>
               <div class="text-muted small">Resta 1/3 por fallo, como en el examen real</div>
             </div>
           </label>
           <label class="check-row">
-            <input type="checkbox" id="opt-shuffle" checked>
+            <input type="checkbox" id="opt-shuffle" ${shuffleDefault ? 'checked' : ''}>
             <div>
               <div>Mezclar opciones A/B/C/D</div>
               <div class="text-muted small">Evita memorizar la posición</div>
@@ -357,7 +384,8 @@ window.IIAPP = window.IIAPP || {};
       case 'weighted': pool = Data.weighted(num); break;
       case 'module': pool = Data.fromModules([config.moduleNum], num); break;
       case 'failed': pool = await Data.fromFailed(num); break;
-      case 'srs': pool = await Data.fromSrsDue(num); break;
+      // Sin default: el repaso trae TODAS las pendientes, no solo 10
+      case 'srs': pool = await Data.fromSrsDue(config.num); break;
       case 'simulacro': pool = Data.simulacro(); break;
       default: pool = Data.weighted(num);
     }
@@ -429,7 +457,10 @@ window.IIAPP = window.IIAPP || {};
         <div class="test-header">
           <button class="btn-link" onclick="IIAPP.UI.confirmExit()">◀ Salir</button>
           <div class="test-progress-text">Pregunta ${t.currentIndex + 1} / ${total}</div>
-          <div id="test-timer" class="test-timer">00:00</div>
+          <div id="test-timer" class="test-timer">${(() => {
+            const elapsed = Math.floor((Date.now() - t.startedAt) / 1000);
+            return fmtTime(t.timeLimit ? Math.max(0, t.timeLimit - elapsed) : elapsed);
+          })()}</div>
         </div>
 
         <div class="progress-bar"><div class="progress-fill" style="width:${((t.currentIndex + 1) / total) * 100}%"></div></div>
@@ -444,13 +475,14 @@ window.IIAPP = window.IIAPP || {};
           <div id="options" class="options-list"></div>
         </div>
 
-        <div id="feedback" class="feedback-area hidden"></div>
+        <div id="feedback" class="feedback-area hidden" aria-live="polite"></div>
 
         <div class="test-footer">
+          ${t.instant ? `
           <div class="counters">
             <span class="counter-ok">✓ <span id="cnt-ok">${t.answers.filter(a => a.isCorrect).length}</span></span>
             <span class="counter-err">✗ <span id="cnt-err">${t.answers.filter(a => !a.isCorrect && a.given).length}</span></span>
-          </div>
+          </div>` : ''}
           <button id="next-btn" class="btn btn-primary hidden" onclick="IIAPP.UI.nextQuestion()">${isLast ? 'Ver resultado →' : 'Siguiente →'}</button>
           ${!t.instant ? `<button id="skip-btn" class="btn btn-primary" onclick="IIAPP.UI.skipNoFeedback()">${isLast ? 'Finalizar →' : 'Siguiente →'}</button>` : ''}
         </div>
@@ -476,6 +508,12 @@ window.IIAPP = window.IIAPP || {};
   async function answerQuestion(letter) {
     const t = App.test;
     if (!t) return;
+    // Guard anti doble-tap: si ya hay respuesta para esta pregunta, ignorar
+    if (t.answers.length > t.currentIndex) return;
+    // Deshabilitar los botones de forma síncrona en ambos modos para que un
+    // segundo tap no registre otra respuesta ni programe otro avance
+    $$('.option-btn').forEach(btn => { btn.disabled = true; });
+
     const q = t.questions[t.currentIndex];
     const isCorrect = letter === q.correct;
     const timeSpent = Math.floor((Date.now() - t.questionStartedAt) / 1000);
@@ -485,13 +523,13 @@ window.IIAPP = window.IIAPP || {};
       given: letter,
       correct: q.correct,
       isCorrect,
-      timeSpentSeconds: timeSpent
+      timeSpentSeconds: timeSpent,
+      answeredAt: nowIso()
     });
 
     if (t.instant) {
       // Marcar opciones visualmente
       $$('.option-btn').forEach(btn => {
-        btn.disabled = true;
         const l = btn.dataset.letter;
         if (l === q.correct) btn.classList.add('option-correct');
         else if (l === letter) btn.classList.add('option-wrong');
@@ -524,10 +562,19 @@ window.IIAPP = window.IIAPP || {};
       `;
     }
 
-    const highlightedTemario = q.temarioText.replace(
-      q.temarioHighlight,
-      `<span class="highlight">${q.temarioHighlight}</span>`
-    );
+    let temarioBlock = '';
+    if (q.temarioText) {
+      const highlightedTemario = q.temarioHighlight && q.temarioText.includes(q.temarioHighlight)
+        ? q.temarioText.replace(q.temarioHighlight, `<span class="highlight">${q.temarioHighlight}</span>`)
+        : q.temarioText;
+      temarioBlock = `
+        <div class="fb-card fb-temario">
+          <div class="fb-tag">📖 Del temario</div>
+          <blockquote>"${highlightedTemario}"</blockquote>
+          <div class="fb-source">${q.temarioSource || ''}</div>
+        </div>
+      `;
+    }
 
     fb.classList.remove('hidden');
     fb.innerHTML = `
@@ -536,11 +583,12 @@ window.IIAPP = window.IIAPP || {};
         <p>${q.explanation}</p>
       </div>
       ${iaBlock}
-      <div class="fb-card fb-temario">
-        <div class="fb-tag">📖 Del temario</div>
-        <blockquote>"${highlightedTemario}"</blockquote>
-        <div class="fb-source">${q.temarioSource}</div>
-      </div>
+      ${temarioBlock}
+      ${!isCorrect ? `
+        <button class="btn-link fb-tutor-link" onclick="IIAPP.Tutor.askAboutCurrent()">
+          💬 Preguntar al tutor IA sobre esta pregunta
+        </button>
+      ` : ''}
     `;
 
     $('#next-btn').classList.remove('hidden');
@@ -604,13 +652,15 @@ window.IIAPP = window.IIAPP || {};
           correct: a.correct,
           isCorrect: a.isCorrect,
           timeSpentSeconds: a.timeSpentSeconds,
-          answeredAt: nowIso()
+          answeredAt: a.answeredAt || nowIso()
         });
       } catch (err) {
         console.error('Error guardando respuesta', a.questionId, err);
       }
       try {
-        const quickness = a.timeSpentSeconds < 15 ? 'fast' : 'normal';
+        // La calidad 5 (respuesta rápida) se reserva al repaso SRS explícito;
+        // en un test normal una respuesta rápida no debe inflar el ease factor
+        const quickness = (t.mode === 'srs' && a.timeSpentSeconds < 15) ? 'fast' : 'normal';
         await SRS.record(a.questionId, a.isCorrect, quickness);
       } catch (err) {
         console.error('Error actualizando SRS', a.questionId, err);
@@ -934,7 +984,7 @@ window.IIAPP = window.IIAPP || {};
           <div class="card info-card">
             <h3>🔒 Función disponible en Pro</h3>
             <p>El audio temario está incluido en los planes <b>Pro (89 €/año)</b> y <b>Top (129 €/año)</b>. Tu plan actual es <b>${userPlan === 'free' ? 'Gratuito' : 'Lite'}</b>.</p>
-            <p class="text-muted small">Mientras Funcionarioprisiones cobra el pack de audio aparte por 25 €, en IIAPP está incluido. En esta demo, las voces son las nativas del navegador (calidad media). En producción serían voces premium Google Wavenet servidas como MP3 desde Cloudflare R2.</p>
+            <p class="text-muted small">Mientras otras academias cobran el pack de audio aparte, en IIAPP está incluido. Durante la beta las voces son las nativas del navegador; las voces premium en MP3 llegarán en una actualización.</p>
             <button class="btn btn-primary" onclick="IIAPP.UI.show('planes')">Ver planes</button>
           </div>
         ` : `
@@ -964,7 +1014,10 @@ window.IIAPP = window.IIAPP || {};
 
         <div class="card">
           <h3>Sobre el audio temario</h3>
-          <p class="text-muted small">En esta demo se usa la <b>API SpeechSynthesis</b> nativa del navegador (gratis, sin servidor). En producción cada tema se generaría una vez con <b>Google Cloud TTS Wavenet</b> (voz <code>es-ES-Wavenet-C</code>) y se serviría como MP3 estático desde Cloudflare R2 — calidad muy superior a la voz local. Coste único de generación de los 50 temas: ~24 €.</p>
+          <p class="text-muted small">El audio usa la síntesis de voz nativa de tu navegador o móvil
+          (funciona sin conexión y sin coste). La calidad depende del dispositivo: en Chrome, Edge y
+          Safari las voces en español son buenas. Las voces premium pregrabadas en MP3 llegarán en
+          una próxima actualización.</p>
         </div>
       </div>
     `;
@@ -1023,10 +1076,22 @@ window.IIAPP = window.IIAPP || {};
         <h1 class="page-title">Modo Tribunal</h1>
         <p class="page-subtitle">Convocatorias oficiales del Cuerpo de Ayudantes IIPP — ${total} respuestas oficiales verificadas</p>
 
+        <div class="card entrevista-card">
+          <div class="card-header">
+            <h3>🎙 Simulador de entrevista personal</h3>
+            <span class="badge badge-warn">IA · Beta</span>
+          </div>
+          <p>La entrevista personal es una prueba real del proceso selectivo. Practica con un
+          tribunal simulado por IA: te preguntará sobre <b>motivación, experiencia, casos
+          hipotéticos y gestión de conflictos</b>, y al final te dará una evaluación con
+          fortalezas y áreas a reforzar.</p>
+          <button class="btn btn-primary" onclick="IIAPP.Entrevista.start()">Comenzar entrevista</button>
+        </div>
+
         <div class="card info-card">
           <h3>¿Qué es esto?</h3>
           <p>Plantillas correctoras oficiales del Tribunal Cuerpo Ayudantes IIPP (Ministerio del Interior · Secretaría General IIPP), publicadas a través de ACAIP (sindicato mayoritario). Son <b>dominio público</b> según el art. 13 del TRLPI.</p>
-          <p class="text-muted small">Cuando se procesen los PDFs de enunciados con OCR podrás practicar cada examen completo. Por ahora puedes consultar la respuesta oficial de cualquier pregunta y hacer simulacros con tu banco actual.</p>
+          <p class="text-muted small">Cuando se procesen los PDFs de enunciados con OCR podrás practicar cada examen completo. Por ahora puedes consultar la respuesta oficial de cualquier pregunta y hacer simulacros con tu banco actual. Las preguntas que faltan en algunas plantillas corresponden a preguntas anuladas por el Tribunal.</p>
         </div>
 
         <div class="cards-grid tribunal-grid">${cards}</div>
@@ -1137,6 +1202,13 @@ window.IIAPP = window.IIAPP || {};
         <h1 class="page-title">Planes</h1>
         <p class="page-subtitle">Tu tutor particular para Penitenciarías. Cancela cuando quieras.</p>
 
+        <div class="card info-card">
+          <h3>🎉 Beta pública</h3>
+          <p>Durante la beta la activación de planes es <b>gratuita y simulada</b> (no se cobra nada):
+          pulsa "Activar" y prueba todas las funciones del plan. Los precios mostrados son los
+          previstos para el lanzamiento — los primeros usuarios de la beta tendrán descuento.</p>
+        </div>
+
         <div class="plans-grid">${cards}</div>
 
         <div class="card info-card">
@@ -1204,15 +1276,15 @@ window.IIAPP = window.IIAPP || {};
           <h3>Datos personales</h3>
           <label class="form-row">
             <span>Nombre</span>
-            <input type="text" id="cuenta-name" value="${profile.name || ''}" placeholder="Tu nombre" maxlength="60">
+            <input type="text" id="cuenta-name" value="${escapeHtml(profile.name || '')}" placeholder="Tu nombre" maxlength="60">
           </label>
           <label class="form-row">
             <span>Email</span>
-            <input type="email" id="cuenta-email" value="${profile.email || ''}" placeholder="tu@email.com" maxlength="120">
+            <input type="email" id="cuenta-email" value="${escapeHtml(profile.email || '')}" placeholder="tu@email.com" maxlength="120">
           </label>
           <label class="form-row">
             <span>Alias en ranking</span>
-            <input type="text" id="cuenta-alias" value="${profile.alias || ''}" placeholder="Sin alias" maxlength="20">
+            <input type="text" id="cuenta-alias" value="${escapeHtml(profile.alias || '')}" placeholder="Sin alias" maxlength="20">
           </label>
           <button class="btn btn-primary" onclick="IIAPP.UI.saveCuenta()">Guardar datos</button>
         </div>
@@ -1301,17 +1373,6 @@ window.IIAPP = window.IIAPP || {};
               <div class="text-muted small">Cambia el orden de A/B/C/D para evitar memorización posicional</div>
             </div>
           </label>
-          <label class="check-row">
-            <input type="checkbox" id="pref-notif" ${profile.notifications ? 'checked' : ''} onchange="IIAPP.UI.setPref('notifications', this.checked)">
-            <div>
-              <div>Recordatorios diarios</div>
-              <div class="text-muted small">Notificación a tu hora habitual de estudio</div>
-            </div>
-          </label>
-          <label class="form-row">
-            <span>Hora del recordatorio</span>
-            <input type="time" id="pref-notif-hour" value="${profile.notificationHour || '19:00'}" onchange="IIAPP.UI.setPref('notificationHour', this.value)">
-          </label>
           <label class="form-row">
             <span>Idioma de la interfaz</span>
             <select id="pref-lang" disabled>
@@ -1339,7 +1400,7 @@ window.IIAPP = window.IIAPP || {};
           <h3>Perfil</h3>
           <label class="form-row">
             <span>Alias para el ranking</span>
-            <input type="text" id="alias-input" value="${profile.alias || ''}" placeholder="Sin alias" maxlength="20">
+            <input type="text" id="alias-input" value="${escapeHtml(profile.alias || '')}" placeholder="Sin alias" maxlength="20">
           </label>
           <label class="form-row">
             <span>Fecha del examen</span>
@@ -1375,9 +1436,11 @@ window.IIAPP = window.IIAPP || {};
 
         <div class="card">
           <h3>Sobre la app</h3>
-          <p class="text-muted small">IIAPP — versión local v0.1</p>
-          <p class="text-muted small">App de tests para Ayudantes de Instituciones Penitenciarias. Funciona 100% local sin servidores.</p>
-          <p class="text-muted small">${QUESTIONS.length} preguntas en el banco actual.</p>
+          <p class="text-muted small">IIAPP — beta pública v1.0</p>
+          <p class="text-muted small">App de tests para Ayudantes de Instituciones Penitenciarias.
+          Tus tests, progreso y racha se guardan 100% en tu dispositivo; el tutor IA y el simulador
+          de entrevista usan un servidor mínimo y no almacenan tus conversaciones.</p>
+          <p class="text-muted small">${QUESTIONS.length} preguntas en el banco actual (en crecimiento) · 7 convocatorias oficiales.</p>
         </div>
       </div>
     `;
@@ -1432,16 +1495,16 @@ window.IIAPP = window.IIAPP || {};
                   <span>Renovación anual · Cancela cuando quieras</span>
                 </div>
                 <div class="up-pay-buttons">
-                  <button class="up-paybtn up-applepay" onclick="IIAPP.UI._payStep('${planId}', '${email}', 'Apple Pay')">
+                  <button class="up-paybtn up-applepay" onclick="IIAPP.UI._payStep('${planId}', '${jsInAttr(email)}', 'Apple Pay')">
                      Pay
                   </button>
-                  <button class="up-paybtn up-googlepay" onclick="IIAPP.UI._payStep('${planId}', '${email}', 'Google Pay')">
+                  <button class="up-paybtn up-googlepay" onclick="IIAPP.UI._payStep('${planId}', '${jsInAttr(email)}', 'Google Pay')">
                     G Pay
                   </button>
-                  <button class="up-paybtn up-bizum" onclick="IIAPP.UI._payStep('${planId}', '${email}', 'Bizum')">
+                  <button class="up-paybtn up-bizum" onclick="IIAPP.UI._payStep('${planId}', '${jsInAttr(email)}', 'Bizum')">
                     Bizum
                   </button>
-                  <button class="up-paybtn up-card" onclick="IIAPP.UI._payStep('${planId}', '${email}', 'Tarjeta')">
+                  <button class="up-paybtn up-card" onclick="IIAPP.UI._payStep('${planId}', '${jsInAttr(email)}', 'Tarjeta')">
                     💳 Tarjeta
                   </button>
                 </div>
@@ -2010,7 +2073,28 @@ window.IIAPP = window.IIAPP || {};
   // ========== INICIALIZACIÓN ==========
 
   async function init() {
-    await Storage.open();
+    try {
+      await Storage.open();
+    } catch (err) {
+      console.error('No se pudo abrir el almacenamiento local', err);
+      const home = $('#screen-home');
+      if (home) {
+        home.classList.remove('hidden');
+        home.innerHTML = `
+          <div class="container">
+            <div class="card">
+              <h1 class="page-title">No se pudo iniciar la app</h1>
+              <p>El almacenamiento local del navegador no está disponible. Suele
+              deberse al modo de navegación privada o a que el almacenamiento
+              está lleno o bloqueado.</p>
+              <p class="text-muted small">Prueba en una ventana normal (no privada)
+              o libera espacio y recarga la página.</p>
+              <button class="btn btn-primary" onclick="location.reload()">Reintentar</button>
+            </div>
+          </div>`;
+      }
+      return;
+    }
     const profile = await Storage.getAllProfile();
     if (profile.darkMode) document.body.classList.add('dark');
 

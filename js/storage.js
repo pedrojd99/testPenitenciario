@@ -20,7 +20,10 @@ window.IIAPP.Storage = (function() {
     if (dbPromise) return dbPromise;
     dbPromise = new Promise((resolve, reject) => {
       const req = indexedDB.open(DB_NAME, DB_VERSION);
-      req.onerror = () => reject(req.error);
+      req.onerror = () => {
+        dbPromise = null;
+        reject(req.error);
+      };
       req.onsuccess = () => resolve(req.result);
       req.onupgradeneeded = (e) => {
         const db = e.target.result;
@@ -93,12 +96,6 @@ window.IIAPP.Storage = (function() {
     return promisify(store.getAll());
   }
 
-  async function getAnswersByQuestion(questionId) {
-    const store = await tx(STORES.answers);
-    const idx = store.index('questionId');
-    return promisify(idx.getAll(questionId));
-  }
-
   // ----- SRS -----
   async function saveSrsState(state) {
     const store = await tx(STORES.srs, 'readwrite');
@@ -141,18 +138,6 @@ window.IIAPP.Storage = (function() {
     }, {});
   }
 
-  // ----- CACHE (genérico) -----
-  async function setCache(key, value) {
-    const store = await tx(STORES.cache, 'readwrite');
-    return promisify(store.put({ key, value, timestamp: Date.now() }));
-  }
-
-  async function getCache(key) {
-    const store = await tx(STORES.cache);
-    const result = await promisify(store.get(key));
-    return result ? result.value : null;
-  }
-
   // ----- EXPORTACIÓN / IMPORTACIÓN -----
   async function exportAll() {
     const data = {
@@ -175,9 +160,37 @@ window.IIAPP.Storage = (function() {
     return data;
   }
 
-  async function importAll(data) {
-    if (!data.sessions || !data.answers) throw new Error('Backup inválido');
-    await clearAll(false);
+  function validateImport(data) {
+    if (!data || typeof data !== 'object' || Array.isArray(data)) {
+      throw new Error('Backup inválido: formato no reconocido');
+    }
+    if (!Array.isArray(data.sessions) || !Array.isArray(data.answers)) {
+      throw new Error('Backup inválido: faltan sesiones o respuestas');
+    }
+    for (const s of data.sessions) {
+      if (!s || typeof s !== 'object' || typeof s.id !== 'string' || !s.id) {
+        throw new Error('Backup inválido: hay una sesión sin id');
+      }
+    }
+    for (const a of data.answers) {
+      if (!a || typeof a !== 'object' || a.questionId == null || a.sessionId == null) {
+        throw new Error('Backup inválido: hay una respuesta sin questionId o sessionId');
+      }
+    }
+    if (data.srs != null) {
+      if (!Array.isArray(data.srs)) throw new Error('Backup inválido: el bloque SRS no es una lista');
+      for (const r of data.srs) {
+        if (!r || typeof r !== 'object' || r.questionId == null) {
+          throw new Error('Backup inválido: hay un estado SRS sin questionId');
+        }
+      }
+    }
+    if (data.profile != null && (typeof data.profile !== 'object' || Array.isArray(data.profile))) {
+      throw new Error('Backup inválido: el perfil no es un objeto');
+    }
+  }
+
+  async function writeAllData(data) {
     for (const s of data.sessions) await saveSession(s);
     for (const a of data.answers) {
       const { id, ...rest } = a;
@@ -186,6 +199,25 @@ window.IIAPP.Storage = (function() {
     for (const r of (data.srs || [])) await saveSrsState(r);
     if (data.profile) {
       for (const [k, v] of Object.entries(data.profile)) await setProfile(k, v);
+    }
+  }
+
+  async function importAll(data) {
+    validateImport(data);
+    // Snapshot en memoria para poder restaurar si la escritura falla
+    const previous = {
+      sessions: await getAllSessions(),
+      answers: await getAllAnswers(),
+      srs: await getAllSrsStates(),
+      profile: await getAllProfile()
+    };
+    await clearAll(false);
+    try {
+      await writeAllData(data);
+    } catch (err) {
+      await clearAll(false);
+      await writeAllData(previous);
+      throw err;
     }
   }
 
@@ -207,10 +239,9 @@ window.IIAPP.Storage = (function() {
   return {
     open,
     saveSession, getAllSessions, getSession,
-    saveAnswer, getAnswersBySession, getAllAnswers, getAnswersByQuestion,
+    saveAnswer, getAnswersBySession, getAllAnswers,
     saveSrsState, getSrsState, getAllSrsStates, getSrsDue,
     setProfile, getProfile, getAllProfile,
-    setCache, getCache,
     exportAll, importAll, clearAll
   };
 })();

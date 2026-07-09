@@ -7,7 +7,7 @@
   "scripts": {
     "dev": "vercel dev",
     "deploy": "vercel deploy --prod",
-    "syntax-check": "node --check api/tutor.js && node --check api/tribunal.js"
+    "syntax-check": "node --check api/tutor.js && node --check api/tribunal.js && node --check api/subscribe.js"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.39.0"

@@ -51,8 +51,13 @@ window.IIAPP.SRS = (function() {
       else intervalDays = Math.round(intervalDays * easeFactor);
     }
 
-    // Ajuste del factor de facilidad
-    easeFactor = easeFactor + (0.1 - (5 - quality) * (0.08 + (5 - quality) * 0.02));
+    // Ajuste del factor de facilidad: la fórmula SM-2 solo en acierto;
+    // en fallo, lapse fijo para evitar el "ease hell"
+    if (quality >= 3) {
+      easeFactor = easeFactor + (0.1 - (5 - quality) * (0.08 + (5 - quality) * 0.02));
+    } else {
+      easeFactor = easeFactor - 0.2;
+    }
     if (easeFactor < 1.3) easeFactor = 1.3;
 
     const nextReviewAt = now + intervalDays * 24 * 60 * 60 * 1000;

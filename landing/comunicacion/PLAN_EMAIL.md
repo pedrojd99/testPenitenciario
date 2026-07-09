@@ -16,10 +16,13 @@ Las plantillas usan placeholders estilo Handlebars. Resend (y casi todos los pro
 
 | Variable | Dónde aparece | Ejemplo |
 |---|---|---|
-| `{{nombre}}` | Email 2 y 3 (saludo personal) | "Carlos" |
 | `{{codigo}}` | Email 3 | "K7M2X9" — generado random alfanumérico 6 chars |
 | `{{fecha_caducidad}}` | Email 3 | "17 de mayo de 2026" |
-| `{{unsubscribe_token}}` | Footer de los 3 | JWT firmado o UUID único por user |
+| `{{{RESEND_UNSUBSCRIBE_URL}}}` | Footer de los 3 | Placeholder nativo de Resend para el enlace de baja (triple llave = sin escapar). Resend lo sustituye por la URL de unsubscribe gestionada por el proveedor. No hace falta generar token propio. |
+
+> **Nota:** el formulario de la landing **no pide nombre**, así que los emails usan el saludo genérico «Hola,». No uses `{{nombre}}`.
+>
+> **Baja / unsubscribe:** se usa el placeholder `{{{RESEND_UNSUBSCRIBE_URL}}}` de Resend en el footer de los tres emails, en lugar de una ruta propia `/baja?token=...` (que requeriría backend). Resend gestiona la baja de forma conforme al RGPD/LOPDGDD.
 
 ## Cadencia recomendada
 
@@ -77,7 +80,7 @@ Emails → Templates → Create
 - Nombre: "lead-magnet-bienvenida"
 - Subject: "📄 Tu Cuaderno IIPP 2026 está listo"
 - HTML: pegar email-1-bienvenida.html
-- Variables: {{nombre}}, {{unsubscribe_token}}
+- Variables: ninguna propia (el enlace de baja usa el placeholder nativo {{{RESEND_UNSUBSCRIBE_URL}}})
 ```
 
 Repite con las otras dos.
@@ -86,7 +89,7 @@ Repite con las otras dos.
 
 ```javascript
 // En tu Worker de captura de emails
-async function enviarBienvenida(email, token) {
+async function enviarBienvenida(email) {
   await fetch('https://api.resend.com/emails', {
     method: 'POST',
     headers: {
@@ -98,9 +101,8 @@ async function enviarBienvenida(email, token) {
       to: email,
       subject: '📄 Tu Cuaderno IIPP 2026 está listo',
       template: 'lead-magnet-bienvenida',  // o html: pegado directo
-      variables: {
-        unsubscribe_token: token
-      }
+      // El enlace de baja lo resuelve Resend con {{{RESEND_UNSUBSCRIBE_URL}}}
+      // Activa "Managed unsubscribe" en el dashboard de Resend.
     })
   });
 }
@@ -123,7 +125,7 @@ async scheduled(event, env, ctx) {
   for (const s of subs.keys) {
     const data = JSON.parse(await env.SUBSCRIBERS.get(s.name));
     if (!data.email_d7_sent) {
-      await enviarRecordatorioD7(data.email, data.nombre, data.token);
+      await enviarRecordatorioD7(data.email);
       data.email_d7_sent = true;
       await env.SUBSCRIBERS.put(s.name, JSON.stringify(data));
     }

@@ -1095,3 +1095,199 @@ h3 {
   .quick-actions { grid-template-columns: 1fr 1fr; }
   .num-buttons { grid-template-columns: 1fr 1fr; }
 }
+
+/* ========== TUTOR IA (chat flotante) ========== */
+.tutor-fab {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 60;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: none;
+  background: var(--brand);
+  color: #fff;
+  font-size: 22px;
+  box-shadow: var(--shadow-lg);
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+.tutor-fab:hover { background: var(--brand-hover); transform: scale(1.06); }
+.tutor-fab-open { background: var(--brand-hover); }
+
+.tutor-panel {
+  position: fixed;
+  right: 18px;
+  bottom: 82px;
+  z-index: 60;
+  width: min(380px, calc(100vw - 24px));
+  height: min(520px, calc(100vh - 120px));
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+.tutor-panel.hidden { display: none; }
+
+.tutor-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-subtle);
+}
+.tutor-title { font-weight: 600; }
+.tutor-sub { font-size: 12px; color: var(--text-muted); }
+
+.tutor-msgs {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.tutor-msg {
+  max-width: 88%;
+  padding: 8px 12px;
+  border-radius: var(--radius);
+  font-size: 14px;
+  line-height: 1.45;
+  white-space: normal;
+  word-wrap: break-word;
+}
+.tutor-user {
+  align-self: flex-end;
+  background: var(--brand);
+  color: #fff;
+  border-bottom-right-radius: 4px;
+}
+.tutor-assistant {
+  align-self: flex-start;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-bottom-left-radius: 4px;
+}
+.tutor-note {
+  align-self: center;
+  background: var(--warn-bg);
+  color: var(--text);
+  font-size: 13px;
+  text-align: center;
+}
+body.dark .tutor-note { background: var(--bg-muted); }
+
+.tutor-inputrow {
+  display: flex;
+  gap: 8px;
+  padding: 10px;
+  border-top: 1px solid var(--border);
+  background: var(--bg-card);
+}
+.tutor-inputrow input {
+  flex: 1;
+  padding: 9px 12px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+}
+.tutor-inputrow input:focus { outline: 2px solid var(--brand-light); border-color: transparent; }
+
+.fb-tutor-link {
+  display: inline-block;
+  margin-top: 8px;
+  border: none;
+  background: none;
+  color: var(--brand);
+  font-size: 14px;
+  padding: 4px 0;
+}
+.fb-tutor-link:hover { text-decoration: underline; }
+
+/* ========== ENTREVISTA PERSONAL (simulador) ========== */
+.entrevista-card { border-left: 4px solid var(--brand); }
+
+.ent-modal {
+  width: min(680px, calc(100vw - 24px));
+  max-height: calc(100vh - 60px);
+  display: flex;
+  flex-direction: column;
+}
+.ent-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+}
+.ent-intro { margin: 0 0 10px; }
+.ent-msgs {
+  flex: 1;
+  min-height: 240px;
+  max-height: 46vh;
+  overflow-y: auto;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.ent-msg {
+  max-width: 88%;
+  padding: 8px 12px;
+  border-radius: var(--radius);
+  font-size: 14px;
+  line-height: 1.45;
+  word-wrap: break-word;
+}
+.ent-assistant {
+  align-self: flex-start;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-bottom-left-radius: 4px;
+}
+.ent-user {
+  align-self: flex-end;
+  background: var(--brand);
+  color: #fff;
+  border-bottom-right-radius: 4px;
+}
+.ent-note {
+  align-self: center;
+  background: var(--warn-bg);
+  font-size: 13px;
+  text-align: center;
+}
+body.dark .ent-note { background: var(--bg-muted); }
+
+.ent-inputrow {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  align-items: flex-end;
+}
+.ent-inputrow textarea {
+  flex: 1;
+  resize: none;
+  padding: 9px 12px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.4;
+}
+.ent-inputrow textarea:focus { outline: 2px solid var(--brand-light); border-color: transparent; }
+
+@media (max-width: 560px) {
+  .tutor-panel { right: 8px; bottom: 76px; }
+  .tutor-fab { right: 12px; bottom: 12px; }
+}

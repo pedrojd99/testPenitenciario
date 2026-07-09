@@ -19,9 +19,9 @@ Hola a todos 👋
 
 Llevo 8 meses preparando IIPP y me he cansado de pagar 80€ a una academia que solo me da PDFs y de las apps que filtran preguntas pero no explican por qué fallé.
 
-Me he juntado con un colega que es funcionario en activo y un amigo developer y estamos construyendo IIAPP: una app que sí explica POR QUÉ TÚ fallaste cada pregunta, genera nuevas adaptadas a tus puntos débiles, y trae 1.153 respuestas oficiales 2018-2025 verificadas.
+Así que me he liado a construirla yo mismo, en solitario y apoyándome en IA: IIAPP, una app que sí explica POR QUÉ TÚ fallaste cada pregunta, genera nuevas adaptadas a tus puntos débiles, y trae 1.153 respuestas oficiales 2018-2025 verificadas contra las plantillas oficiales del BOE.
 
-Estamos en lista de espera. Os dejamos un PDF gratis con el temario completo del BOE + plantillas oficiales de los últimos 7 años. Los primeros 200 inscritos tienen 30% descuento al lanzar:
+Estoy en lista de espera. Os dejo un PDF gratis con el temario completo del BOE + plantillas oficiales de los últimos 7 años. Los primeros 200 inscritos tienen 30% descuento al lanzar:
 
 🔗 [URL]
 

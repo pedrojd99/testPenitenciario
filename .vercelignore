@@ -1,0 +1,17 @@
+# Pipelines y material fuente que no deben servirse en público.
+# OJO: prompts/ y data/ NO se ignoran — los usan las funciones de api/ (includeFiles).
+oficial/
+scripts/
+recursos/
+__pycache__/
+*.py
+requirements.txt
+.claude/
+
+# Material interno de la landing (plantillas de email, guias, tooling)
+landing/comunicacion/
+landing/worker/
+landing/DESPLIEGUE.md
+landing/SEMANA_0.md
+landing/og-builder.html
+landing/og-image.svg

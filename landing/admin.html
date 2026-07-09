@@ -68,7 +68,7 @@ th { background: #f8fafc; font-weight: 600; }
 <p class="muted">Dashboard privado de la fase de validación. Datos en local, no se envían a ningún servidor.</p>
 
 <div class="warning">
-  <b>⚠ Solo tú ves esto.</b> Esta página no está enlazada desde ningún sitio público y tiene <code>noindex</code>. Asegúrate de NO compartir esta URL.
+  <b>⚠ Métricas locales / demo.</b> Los suscriptores y las visitas que ves aquí se guardan solo en <b>este navegador</b> (IndexedDB/localStorage): cuentan únicamente las visitas hechas desde este equipo, no el tráfico real de todos los visitantes. Para métricas reales de tráfico usa la <b>analítica de Cloudflare Pages</b> (pestaña Analytics del proyecto) una vez desplegada la landing. Esta página tiene <code>noindex</code> y no está enlazada públicamente: no la compartas.
 </div>
 
 <div class="metrics">
@@ -134,7 +134,7 @@ th { background: #f8fafc; font-weight: 600; }
   <div id="needs-list"></div>
 </div>
 
-<script src="landing.js"></script>
+<script src="/landing/landing.js"></script>
 <script>
 async function refresh() {
   // Esperar a que landing.js inicialice
@@ -182,9 +182,9 @@ async function refresh() {
 
 function renderBars(elId, data, isDay = false) {
   const el = document.getElementById(elId);
-  const entries = Object.entries(data || {})
-    .sort((a, b) => isDay ? a[0].localeCompare(b[0]) : b[1] - a[1])
-    .slice(0, isDay ? -30 : 10);
+  const sorted = Object.entries(data || {})
+    .sort((a, b) => isDay ? a[0].localeCompare(b[0]) : b[1] - a[1]);
+  const entries = isDay ? sorted.slice(-30) : sorted.slice(0, 10);
   if (entries.length === 0) {
     el.innerHTML = '<div class="empty">Sin datos todavía</div>';
     return;

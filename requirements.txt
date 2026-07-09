@@ -1,0 +1,11 @@
+# Dependencias Python de los pipelines en oficial/
+# Instalar con: pip install -r requirements.txt
+
+# Cliente de la API de Claude (estructurar/explicar en pipeline_oficial.py)
+anthropic>=0.40,<1.0
+
+# Extraccion de texto de PDFs oficiales
+pdfplumber>=0.11,<1.0
+
+# Lectura de fuentes .docx (temario/apuntes en Word)
+python-docx>=1.1,<2.0
