@@ -110,7 +110,8 @@ Marco legal: art. 13 TRLPI — leyes y disposiciones reglamentarias son dominio 
 
 ## Pendiente conocido (post-lanzamiento)
 
-- Ampliar el banco de preguntas (hoy 45; 21 temas sin pregunta propia) con el pipeline IA.
+- Seguir ampliando el banco de preguntas (hoy 108, los 50 temas cubiertos; objetivo ~500
+  antes de salir de beta) con el pipeline IA.
 - OCR de los enunciados oficiales para practicar exámenes completos en Modo Tribunal.
 - Pagos reales con Stripe (durante la beta la activación de planes es simulada y gratuita).
 - Voces premium MP3 para el audio-temario (hoy SpeechSynthesis del navegador).
