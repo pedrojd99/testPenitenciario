@@ -1,5 +1,7 @@
 # Semana 0 — Validación sin gastar un euro
 
+> **Actualizado el 26 de diciembre de 2026.** Se mantiene como registro del plan de validación. Para desplegar, sigue el `README.md` de la raíz; para difundir, usa los textos de `comunicacion/mensajes-difusion.md`. Las altas llegan a Resend a través de `/api/subscribe`; el navegador solo guarda una copia de las hechas desde ese equipo.
+
 Plan de validación basado en la sección 16 del plan principal (`app_test_oposiciones.md`). Objetivo: **≥200 emails con respuestas concretas antes de invertir nada**. Si <100 → pivotar mensaje, no construir.
 
 ## Lo que ya tienes listo (sin desplegar)

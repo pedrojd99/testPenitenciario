@@ -1,0 +1,66 @@
+[
+ {
+  "anio": "2018",
+  "nombre": "OEP 2018",
+  "fecha": "2019-01-27",
+  "completo": false,
+  "test": 133,
+  "supuestos": 6
+ },
+ {
+  "anio": "2019",
+  "nombre": "OEP 2019",
+  "fecha": "2020-02-02",
+  "completo": false,
+  "test": 144,
+  "supuestos": 9
+ },
+ {
+  "anio": "2020",
+  "nombre": "OEP 2020",
+  "fecha": "2021-11-14",
+  "completo": false,
+  "test": 74,
+  "supuestos": 1
+ },
+ {
+  "anio": "2021",
+  "nombre": "OEP 2021-2022",
+  "fecha": "2022-11-27",
+  "completo": false,
+  "test": 65,
+  "supuestos": 0
+ },
+ {
+  "anio": "2023",
+  "nombre": "OEP 2023",
+  "fecha": "2024-02-04",
+  "completo": false,
+  "test": 43,
+  "supuestos": 3
+ },
+ {
+  "anio": "2024",
+  "nombre": "OEP 2024",
+  "fecha": "2025-02-02",
+  "completo": true,
+  "test": 123,
+  "supuestos": 8
+ },
+ {
+  "anio": "2025",
+  "nombre": "OEP 2025",
+  "fecha": "2026-01-18",
+  "completo": true,
+  "test": 123,
+  "supuestos": 8
+ },
+ {
+  "anio": "2026",
+  "nombre": "OEP 2026",
+  "fecha": "2026-10-25",
+  "completo": true,
+  "test": 123,
+  "supuestos": 8
+ }
+]

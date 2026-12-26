@@ -1,253 +1,103 @@
-// Tutor IA — chat flotante con streaming SSE contra /api/tutor.
-// Cita el articulado (LOGP/RP/CE) usando el temario_full que carga el servidor.
-// Cuota diaria en cliente (localStorage) además del rate-limit del servidor.
+// Tutor: panel de conversación contra /api/tutor. Solo aparece si el
+// despliegue tiene token configurado (js/config.js).
+import { CONFIG } from './config.js';
+import { banco } from './banco.js';
+import { h, rico, $ } from './base.js';
+import * as db from './db.js';
+import { claveDia, porClave } from './nucleo.js';
 
-window.IIAPP = window.IIAPP || {};
+const CUOTA = 'iiapp_tutor_quota';
+const mensajes = [];
+let pregunta = null;
+let ocupado = false;
 
-window.IIAPP.Tutor = (function() {
-  const QUOTA_KEY = 'iiapp_tutor_quota';
+export const tutorActivo = () => Boolean(CONFIG.appToken);
 
-  const state = {
-    built: false,
-    open: false,
-    busy: false,
-    messages: []            // { role: 'user'|'assistant', content }
-  };
+function quedan() {
+  let q = null;
+  try { q = JSON.parse(localStorage.getItem(CUOTA)); } catch { /* dato ilegible: se reinicia */ }
+  const usadas = q?.day === claveDia(new Date()) ? q.used : 0;
+  return Math.max(0, CONFIG.tutorDailyLimit - usadas);
+}
+const gasta = () => localStorage.setItem(CUOTA, JSON.stringify({ day: claveDia(new Date()), used: CONFIG.tutorDailyLimit - quedan() + 1 }));
 
-  function esc(s) {
-    return String(s == null ? '' : s)
-      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
-      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
-  }
+const ERRORES = {
+  rate_limited: 'Has hecho muchas consultas seguidas. Espera unos minutos.',
+  refused: 'El tutor no puede responder a eso. Prueba a plantearlo de otra forma.',
+  sin_cuota: 'Has usado las consultas de hoy. Mañana tendrás más.',
+};
 
-  function enabled() {
-    const cfg = window.IIAPP.CONFIG || {};
-    return !!cfg.appToken;
-  }
+function pinta(parcial) {
+  const lista = parcial === undefined ? mensajes : [...mensajes, { role: 'assistant', content: parcial || 'Buscando en la ley…' }];
+  $('#tutor-charla').innerHTML = h`${lista.length ? '' : h`<p class="suave">Pregunta por un artículo, un plazo o una duda del programa. El tutor responde con los textos del BOE y cita de dónde lo saca. Puede equivocarse: comprueba la cita.</p>`}
+    ${lista.map((m) => (m.error ? h`<p class="nota-aviso">${m.error}</p>` : h`<div class="mensaje ${m.role === 'user' ? 'mio' : ''}">${rico(m.content)}</div>`))}`;
+  $('#tutor-cuota').textContent = `Quedan ${quedan()} consultas hoy`;
+  $('#tutor-charla').scrollTop = 1e6;
+}
 
-  function todayKey() {
-    const d = new Date();
-    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-  }
+export function abreTutor(p, dada) {
+  pregunta = p ? { id: p.id, dada } : null;
+  $('#tutor').hidden = false;
+  pinta();
+  const c = $('#tutor-texto');
+  if (p) c.value = dada === p.correcta ? 'Explícame por qué es correcta.' : 'Explícame por qué mi respuesta no es correcta.';
+  c.focus();
+}
 
-  function quota() {
-    const limit = (window.IIAPP.CONFIG && window.IIAPP.CONFIG.tutorDailyLimit) || 10;
-    let q = null;
-    try { q = JSON.parse(localStorage.getItem(QUOTA_KEY)); } catch (e) { /* corrupto */ }
-    if (!q || q.day !== todayKey()) q = { day: todayKey(), used: 0 };
-    return { ...q, limit, left: Math.max(0, limit - q.used) };
-  }
+export function cierraTutor() {
+  $('#tutor').hidden = true;
+  $('#abre-tutor').focus();
+}
 
-  function useQuota() {
-    const q = quota();
-    q.used += 1;
-    try { localStorage.setItem(QUOTA_KEY, JSON.stringify({ day: q.day, used: q.used })); } catch (e) { /* lleno */ }
-    updateQuotaBadge();
-  }
-
-  function updateQuotaBadge() {
-    const el = document.getElementById('tutor-quota');
-    if (el) el.textContent = enabled() ? `${quota().left}/${quota().limit} hoy` : 'no disponible';
-  }
-
-  // ----- DOM -----
-
-  function build() {
-    if (state.built) return;
-    state.built = true;
-
-    const fab = document.createElement('button');
-    fab.id = 'tutor-fab';
-    fab.className = 'tutor-fab';
-    fab.title = 'Tutor IA';
-    fab.innerHTML = '💬';
-    fab.onclick = () => toggle();
-    document.body.appendChild(fab);
-
-    const panel = document.createElement('div');
-    panel.id = 'tutor-panel';
-    panel.className = 'tutor-panel hidden';
-    panel.innerHTML = `
-      <div class="tutor-head">
-        <div>
-          <div class="tutor-title">Tutor IA</div>
-          <div class="tutor-sub">Responde con cita del articulado · <span id="tutor-quota"></span></div>
-        </div>
-        <button class="btn-link" onclick="IIAPP.Tutor.close()">✕</button>
-      </div>
-      <div id="tutor-msgs" class="tutor-msgs"></div>
-      <form id="tutor-form" class="tutor-inputrow">
-        <input id="tutor-input" type="text" maxlength="500" autocomplete="off"
-               placeholder="Pregunta sobre el temario (LOGP, RP, CE...)">
-        <button id="tutor-send" class="btn btn-primary" type="submit">Enviar</button>
-      </form>
-    `;
-    document.body.appendChild(panel);
-
-    panel.querySelector('#tutor-form').addEventListener('submit', (e) => {
-      e.preventDefault();
-      send();
+export async function consulta(texto) {
+  if (ocupado || !texto.trim()) return;
+  if (!quedan()) { mensajes.push({ error: ERRORES.sin_cuota }); pinta(); return; }
+  ocupado = true;
+  mensajes.push({ role: 'user', content: texto.trim() });
+  let acumulado = '';
+  pinta('');
+  try {
+    const temas = porClave(await db.todos('answers'), banco.indice, 'tema');
+    await sse('/api/tutor', {
+      messages: mensajes.filter((m) => m.role).slice(-9).map(({ role, content }) => ({ role, content })),
+      context: {
+        question: pregunta,
+        weakTopics: Object.entries(temas).filter(([, s]) => s.total >= 5 && s.aciertos / s.total < 0.6).map(([n]) => Number(n)).slice(0, 5),
+      },
+    }, {
+      token: (t) => { acumulado += t; pinta(acumulado); },
+      error: (e) => { throw new Error(e.error); },
     });
-
-    if (!enabled()) {
-      addSystemNote('El tutor IA no está disponible en este despliegue (falta configurar el token de la app). El resto de la app funciona con normalidad.');
-    } else {
-      addSystemNote('Hola. Pregúntame cualquier duda del temario oficial: respondo citando el artículo concreto (p. ej. "LOGP art. 25"). Durante la beta tienes ' + quota().limit + ' consultas al día.');
-    }
-    updateQuotaBadge();
+    if (!acumulado) throw new Error('vacio');
+    mensajes.push({ role: 'assistant', content: acumulado });
+    gasta();
+  } catch (e) {
+    mensajes.pop();
+    mensajes.push({ error: ERRORES[e.message] || 'No hemos podido conectar con el tutor. Inténtalo de nuevo en un momento.' });
+    $('#tutor-texto').value = texto;
   }
+  ocupado = false;
+  pinta();
+}
 
-  function addSystemNote(text) {
-    const wrap = document.getElementById('tutor-msgs');
-    if (!wrap) return;
-    const div = document.createElement('div');
-    div.className = 'tutor-msg tutor-note';
-    div.textContent = text;
-    wrap.appendChild(div);
-    wrap.scrollTop = wrap.scrollHeight;
-  }
-
-  function addMsg(role, text) {
-    const wrap = document.getElementById('tutor-msgs');
-    const div = document.createElement('div');
-    div.className = 'tutor-msg tutor-' + role;
-    div.innerHTML = esc(text).replace(/\n/g, '<br>');
-    wrap.appendChild(div);
-    wrap.scrollTop = wrap.scrollHeight;
-    return div;
-  }
-
-  // ----- Contexto del opositor -----
-
-  async function buildContext() {
-    const ctx = {};
-    try {
-      const profile = await window.IIAPP.Storage.getAllProfile();
-      if (profile.alias) ctx.alias = profile.alias;
-    } catch (e) { /* sin perfil */ }
-    try {
-      const mods = await window.IIAPP.Stats.byModule();
-      const stats = {};
-      Object.values(mods).forEach(m => {
-        if (m.accuracy != null) stats[m.moduleNumber] = Math.round(m.accuracy);
-      });
-      if (Object.keys(stats).length) ctx.moduleStats = stats;
-    } catch (e) { /* sin datos */ }
-    const test = window.IIAPP.App && window.IIAPP.App.test;
-    if (test && !test.finished) {
-      const q = test.questions[test.currentIndex];
-      // Solo se manda la pregunta actual si ya está respondida (feedback),
-      // para que el tutor no dé la respuesta antes de intentarla.
-      if (q && test.answers.length > test.currentIndex) {
-        ctx.currentQuestionId = q.id;
-        ctx.currentTopicId = 'T' + q.topic;
-      }
-    }
-    return ctx;
-  }
-
-  // ----- Envío -----
-
-  async function send(prefill) {
-    if (state.busy) return;
-    build();
-    const input = document.getElementById('tutor-input');
-    const text = (prefill != null ? prefill : input.value).trim();
-    if (!text) return;
-
-    if (!enabled()) {
-      addSystemNote('El tutor IA no está disponible en este despliegue.');
-      return;
-    }
-    if (quota().left <= 0) {
-      addSystemNote('Has agotado las consultas de hoy. Vuelve mañana — el límite se reinicia a medianoche.');
-      return;
-    }
-
-    input.value = '';
-    state.busy = true;
-    document.getElementById('tutor-send').disabled = true;
-
-    addMsg('user', text);
-    state.messages.push({ role: 'user', content: text });
-
-    const target = addMsg('assistant', '…');
-    let acc = '';
-
-    try {
-      const ctx = await buildContext();
-      await window.IIAPP.streamSSE('/api/tutor', {
-        messages: state.messages.slice(-12),
-        context: ctx
-      }, {
-        token: (t) => {
-          acc += (typeof t === 'string' ? t : '');
-          target.innerHTML = esc(acc).replace(/\n/g, '<br>');
-          const wrap = document.getElementById('tutor-msgs');
-          wrap.scrollTop = wrap.scrollHeight;
-        },
-        error: () => { throw new Error('internal_error'); }
-      });
-      if (!acc) acc = '(sin respuesta)';
-      state.messages.push({ role: 'assistant', content: acc });
-      useQuota();
-    } catch (err) {
-      const code = err && err.message;
-      target.className = 'tutor-msg tutor-note';
-      target.textContent = code === 'rate_limited'
-        ? 'Demasiadas consultas seguidas. Espera unos minutos e inténtalo de nuevo.'
-        : code === 'unauthorized' || code === 'service_disabled'
-          ? 'El tutor IA no está disponible en este despliegue.'
-          : 'No se pudo conectar con el tutor. Comprueba tu conexión e inténtalo de nuevo.';
-      // No consumir cuota ni guardar el turno fallido
-      state.messages.pop();
-    } finally {
-      state.busy = false;
-      const btn = document.getElementById('tutor-send');
-      if (btn) btn.disabled = false;
+async function sse(ruta, cuerpo, maneja) {
+  const r = await fetch(CONFIG.apiBase + ruta, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'X-App-Token': CONFIG.appToken },
+    body: JSON.stringify(cuerpo),
+  });
+  if (!r.ok || !r.body) throw new Error((await r.json().catch(() => ({}))).error || 'red');
+  const lector = r.body.pipeThrough(new TextDecoderStream()).getReader();
+  let resto = '';
+  for (;;) {
+    const { done, value } = await lector.read();
+    if (done) return;
+    const trozos = (resto + value).split('\n\n');
+    resto = trozos.pop();
+    for (const t of trozos) {
+      const evento = /^event: (.+)$/m.exec(t)?.[1];
+      const datos = /^data: (.+)$/m.exec(t)?.[1];
+      if (evento && datos) maneja[evento]?.(JSON.parse(datos));
     }
   }
-
-  // ----- API pública -----
-
-  function open() {
-    build();
-    state.open = true;
-    document.getElementById('tutor-panel').classList.remove('hidden');
-    document.getElementById('tutor-fab').classList.add('tutor-fab-open');
-    updateQuotaBadge();
-    const input = document.getElementById('tutor-input');
-    if (input) input.focus();
-  }
-
-  function close() {
-    if (!state.built) return;
-    state.open = false;
-    document.getElementById('tutor-panel').classList.add('hidden');
-    document.getElementById('tutor-fab').classList.remove('tutor-fab-open');
-  }
-
-  function toggle() { state.open ? close() : open(); }
-
-  // Desde el feedback de una pregunta fallada: abre el chat con la duda prellenada
-  function askAboutCurrent() {
-    open();
-    const test = window.IIAPP.App && window.IIAPP.App.test;
-    const q = test && test.questions[test.currentIndex];
-    const input = document.getElementById('tutor-input');
-    if (input && q) {
-      input.value = '¿Puedes explicarme por qué la respuesta correcta es la ' + q.correct + ' en esta pregunta?';
-      input.focus();
-    }
-  }
-
-  function init() { build(); }
-
-  return { init, open, close, toggle, send, askAboutCurrent };
-})();
-
-if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', () => window.IIAPP.Tutor.init());
-} else {
-  window.IIAPP.Tutor.init();
 }

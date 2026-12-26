@@ -1,100 +1,55 @@
-// Service Worker offline-first
-// Solo se activa cuando la app se sirve por http(s) — no funciona desde file://
+// Funciona sin conexión: la aplicación y las preguntas se guardan al instalar;
+// cada ley, la primera vez que se abre.
+const CACHE = 'iiapp-v14';
 
-const CACHE_NAME = 'iiapp-v11-ia';
-
-// Shell de la app: se sirve con network-first para que un despliegue nuevo
-// llegue a los usuarios sin depender de subir CACHE_NAME.
-// La app vive en /app (rewrite de Vercel a /app.html); la landing en / no se precachea.
-const SHELL_URLS = [
-  './app',
-  './app.html',
-  './manifest.json',
-  './css/styles.css',
-  './js/config.js',
-  './js/storage.js',
-  './js/srs.js',
-  './js/stats.js',
-  './js/data.js',
-  './js/app.js',
-  './js/tutor.js',
-  './js/entrevista.js',
-  './icons/icon-192.png',
-  './icons/icon-512.png'
+const ESENCIAL = [
+  '/app', '/manifest.json', '/favicon.svg', '/css/app.css', '/fuentes/archivo.woff2', '/fuentes/literata.woff2',
+  ...['app', 'banco', 'base', 'config', 'db', 'nucleo', 'sesion', 'tutor', 'voz', 'fiesta', 'instala', 'cuenta', 'sincro',
+    'vistas/ajustes', 'vistas/estudiar', 'vistas/examenes', 'vistas/inicio', 'vistas/piezas', 'vistas/progreso', 'vistas/reto', 'vistas/resultado', 'vistas/sesion',
+  ].map((m) => `/js/${m}.js`),
+  '/data/propias.json', '/data/temas.json', '/data/apuntes.json', '/data/oficial/indice.json',
+  ...[2018, 2019, 2020, 2021, 2023, 2024, 2025, 2026].map((a) => `/data/oficial/${a}.json`),
 ];
 
-// Datos pesados y estables: cache-first (rara vez cambian, evitan descargas).
-const DATA_URLS = [
-  './data/temario.js',
-  './data/temario_content.js',
-  './data/temario_full.js',
-  './data/questions.js',
-  './data/oficiales.js'
-];
-
-const PRECACHE = [...SHELL_URLS, ...DATA_URLS];
-
-self.addEventListener('install', event => {
-  event.waitUntil(
-    caches.open(CACHE_NAME).then(cache =>
-      // Individual (no addAll atómico): un 404 puntual no rompe la instalación
-      Promise.allSettled(PRECACHE.map(url => cache.add(url)))
-    ).then(() => self.skipWaiting())
-  );
+self.addEventListener('install', (e) => {
+  e.waitUntil(caches.open(CACHE)
+    .then((c) => c.addAll(ESENCIAL.map((u) => new Request(u, { cache: 'reload' }))))
+    .then(() => self.skipWaiting()));
 });
 
-self.addEventListener('activate', event => {
-  event.waitUntil(
-    caches.keys().then(names =>
-      Promise.all(names.filter(n => n !== CACHE_NAME).map(n => caches.delete(n)))
-    ).then(() => self.clients.claim())
-  );
+self.addEventListener('activate', (e) => {
+  e.waitUntil(caches.keys()
+    .then((n) => Promise.all(n.filter((x) => x !== CACHE).map((x) => caches.delete(x))))
+    .then(() => self.clients.claim()));
 });
 
-function isDataRequest(url) {
-  return url.pathname.includes('/data/');
-}
-
-async function networkFirst(request) {
-  const cache = await caches.open(CACHE_NAME);
+async function redPrimero(pet) {
+  const cache = await caches.open(CACHE);
   try {
-    const fresh = await fetch(request);
-    if (fresh && fresh.status === 200 && fresh.type === 'basic') {
-      cache.put(request, fresh.clone());
-    }
-    return fresh;
-  } catch (err) {
-    const cached = await cache.match(request);
-    if (cached) return cached;
-    if (request.mode === 'navigate') {
-      const shell = (await cache.match('./app.html')) || (await cache.match('./app'));
-      if (shell) return shell;
-    }
-    return Response.error();
+    const r = await fetch(pet);
+    if (r.ok && r.type === 'basic') await cache.put(pet, r.clone());
+    return r;
+  } catch {
+    return (await cache.match(pet, { ignoreSearch: pet.mode === 'navigate' })) || Response.error();
   }
 }
 
-async function cacheFirst(request) {
-  const cache = await caches.open(CACHE_NAME);
-  const cached = await cache.match(request);
-  if (cached) return cached;
-  try {
-    const fresh = await fetch(request);
-    if (fresh && fresh.status === 200 && fresh.type === 'basic') {
-      cache.put(request, fresh.clone());
-    }
-    return fresh;
-  } catch (err) {
-    return Response.error();
-  }
+// Datos: responde lo guardado y actualiza por detrás, para que una reforma
+// legal publicada llegue en la siguiente visita.
+async function guardadoYActualiza(e) {
+  const cache = await caches.open(CACHE);
+  const previo = await cache.match(e.request);
+  const nuevo = fetch(e.request).then(async (r) => {
+    if (r.ok) await cache.put(e.request, r.clone());
+    return r;
+  });
+  if (!previo) return nuevo.catch(() => Response.error());
+  e.waitUntil(nuevo.catch(() => {}));
+  return previo;
 }
 
-self.addEventListener('fetch', event => {
-  if (event.request.method !== 'GET') return;
-  const url = new URL(event.request.url);
-  if (isDataRequest(url)) {
-    event.respondWith(cacheFirst(event.request));
-  } else {
-    event.respondWith(networkFirst(event.request));
-  }
+self.addEventListener('fetch', (e) => {
+  const url = new URL(e.request.url);
+  if (e.request.method !== 'GET' || url.origin !== location.origin || url.pathname.startsWith('/api/')) return;
+  e.respondWith(url.pathname.startsWith('/data/') ? guardadoYActualiza(e) : redPrimero(e.request));
 });

@@ -106,23 +106,30 @@
   // ====== FORM HANDLER ======
   const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
+  function avisa(texto) {
+    const el = document.getElementById('ef-error');
+    el.textContent = texto;
+    el.hidden = !texto;
+  }
+
   async function handleSubmit(e) {
     e.preventDefault();
     const email = document.getElementById('ef-email').value.trim().toLowerCase();
     if (!EMAIL_RE.test(email)) {
-      alert('Por favor introduce un email válido.');
+      avisa('Revisa el correo: parece incompleto.');
       return;
     }
     const consent = document.getElementById('ef-consent');
     if (consent && !consent.checked) {
-      alert('Debes aceptar la política de privacidad para continuar.');
+      avisa('Para apuntarte necesitamos que aceptes la política de privacidad.');
       return;
     }
 
     const btn = e.target.querySelector('button[type="submit"]');
     const originalText = btn.textContent;
     btn.disabled = true;
-    btn.textContent = 'Guardando...';
+    btn.textContent = 'Enviando…';
+    avisa('');
 
     const data = {
       email,
@@ -135,22 +142,25 @@
     try {
       // Respaldo local primero (nunca se pierde el dato aunque falle la red)
       const { id, record } = await saveSubscriberLocal(data);
-      // Envio al Worker; si falla queda en la cola local para reintento
+      // Si el envio falla queda en la cola local, y se dice: el alta aun no existe
       try {
         if (await sendToHook(record)) await markSynced(id);
       } catch (hookErr) {
-        console.warn('[IIAPP Landing] Envio diferido (sin red o Worker caido):', hookErr);
+        document.getElementById('ef-titulo').textContent = 'Aún no hemos podido apuntarte';
+        document.getElementById('ef-texto').textContent = 'El servidor no responde. Lo volveremos a intentar cuando abras otra vez esta página desde este navegador. El cuaderno ya puedes usarlo.';
       }
 
-      document.getElementById('email-form').style.display = 'none';
-      document.getElementById('ef-success').classList.remove('hidden');
+      document.getElementById('email-form').hidden = true;
+      const hecho = document.getElementById('ef-success');
+      hecho.hidden = false;
+      hecho.focus();
     } catch (err) {
       btn.disabled = false;
       btn.textContent = originalText;
       if (err && err.name === 'ConstraintError') {
-        alert('Este email ya está registrado. ¡Te avisaremos al lanzamiento!');
+        avisa('Ese correo ya se apuntó desde este navegador.');
       } else {
-        alert('Hubo un error al guardar. Intenta de nuevo.');
+        avisa('No se ha podido guardar. Inténtalo de nuevo.');
         console.error(err);
       }
     }
@@ -295,139 +305,9 @@
       // Helpers en consola
       window.IIAPP_LANDING.stats = getStats;
 
-      const count = await getAllSubscribers().then(s => s.length).catch(() => 0);
-      console.log(`[IIAPP Landing] Listo. ${count} suscriptores locales · IIAPP_LANDING.stats() para analytics.`);
     } catch (err) {
       console.error('[IIAPP Landing] Error inicializando:', err);
     }
-  }
-
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init);
-  } else {
-    init();
-  }
-})();
-
-/* === Simulador de nota neta IIPP === */
-(function() {
-  const $ = id => document.getElementById(id);
-
-  function calcular() {
-    const aciertosEl = $('sim-aciertos');
-    if (!aciertosEl) return; // No estamos en una página con el simulador
-
-    const a = parseInt(aciertosEl.value) || 0;
-    const e = parseInt($('sim-errores').value) || 0;
-    const b = parseInt($('sim-blanco').value) || 0;
-    const total = parseInt($('sim-total').value) || 100;
-    const corte = parseFloat($('sim-corte').value) || 50;
-
-    const suma = a + e + b;
-
-    const tc = $('sim-totalcount');
-    let txt = 'Total: ' + suma + ' / ' + total + ' preguntas';
-    if (suma !== total && suma > 0) {
-      txt += suma > total ? ' (te pasas en ' + (suma - total) + ')' : ' (te faltan ' + (total - suma) + ')';
-    }
-    tc.textContent = txt;
-    tc.className = suma === total ? 'sim-totalcount' : 'sim-totalcount error';
-
-    const denom = Math.max(suma, total);
-    const pct = n => denom === 0 ? 0 : (n / denom) * 100;
-    $('sim-bar-aciertos').style.width = pct(a) + '%';
-    $('sim-bar-errores').style.width = pct(e) + '%';
-    $('sim-bar-blanco').style.width = pct(b) + '%';
-
-    const neta = a - (e / 3);
-    $('sim-nota').textContent = neta.toFixed(2).replace('.', ',');
-    $('sim-total-display').textContent = total;
-
-    const resBox = $('sim-resultado');
-    const msg = $('sim-mensaje');
-
-    if (neta >= corte) {
-      resBox.classList.add('aprobado');
-      resBox.classList.remove('suspenso');
-      msg.classList.add('aprobado');
-      msg.classList.remove('suspenso');
-      const diff = (neta - corte).toFixed(2).replace('.', ',');
-      msg.textContent = '✓ Aprobado. Por encima de la nota de corte (margen de ' + diff + ' puntos).';
-    } else {
-      resBox.classList.add('suspenso');
-      resBox.classList.remove('aprobado');
-      msg.classList.add('suspenso');
-      msg.classList.remove('aprobado');
-      const falta = (corte - neta).toFixed(2).replace('.', ',');
-      msg.textContent = '✗ Por debajo del corte. Te faltan ' + falta + ' puntos netos para aprobar.';
-    }
-  }
-
-  function init() {
-    ['sim-aciertos','sim-errores','sim-blanco','sim-total','sim-corte'].forEach(id => {
-      const el = document.getElementById(id);
-      if (el) el.addEventListener('input', calcular);
-    });
-    if (document.getElementById('sim-aciertos')) calcular();
-  }
-
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init);
-  } else {
-    init();
-  }
-})();
-
-/* === Calculadora de baremo de méritos IIPP === */
-(function() {
-  const $ = id => document.getElementById(id);
-
-  function num(id) { return parseFloat($(id).value) || 0; }
-  function check(id) { return $(id).checked ? 1 : 0; }
-  function fmt(n) { return n.toFixed(2).replace('.', ','); }
-
-  function calcular() {
-    if (!$('bar-exp-iipp-grupo')) return;
-
-    // Experiencia (con topes individuales por mérito)
-    const expGrupo = Math.min(num('bar-exp-iipp-grupo') * 0.10, 10);
-    const expOtros = Math.min(num('bar-exp-iipp-otros') * 0.05, 5);
-    const expOtras = Math.min(num('bar-exp-otras') * 0.03, 3);
-    const exp = expGrupo + expOtros + expOtras;
-
-    // Titulaciones
-    const tit = check('bar-grado') * 1 + check('bar-master') * 1 + check('bar-doctorado') * 2;
-
-    // Idiomas
-    const idiB2 = Math.min(num('bar-idiomas-b2') * 0.5, 1);
-    const idiC1 = Math.min(num('bar-idiomas-c1') * 1, 2);
-    const idi = idiB2 + idiC1;
-
-    // Formación + bolsa
-    const formacion = Math.min(num('bar-formacion') * 0.01, 2);
-    const bolsa = check('bar-bolsa') * 1;
-    const formTotal = formacion + bolsa;
-
-    const total = exp + tit + idi + formTotal;
-
-    $('bar-r-exp').textContent = fmt(exp) + ' pts';
-    $('bar-r-tit').textContent = fmt(tit) + ' pts';
-    $('bar-r-idi').textContent = fmt(idi) + ' pts';
-    $('bar-r-for').textContent = fmt(formTotal) + ' pts';
-    $('bar-r-total').textContent = fmt(total) + ' pts';
-  }
-
-  function init() {
-    const ids = ['bar-exp-iipp-grupo','bar-exp-iipp-otros','bar-exp-otras',
-                 'bar-grado','bar-master','bar-doctorado',
-                 'bar-idiomas-b2','bar-idiomas-c1',
-                 'bar-formacion','bar-bolsa'];
-    ids.forEach(id => {
-      const el = document.getElementById(id);
-      if (el) el.addEventListener('input', calcular);
-      if (el && el.type === 'checkbox') el.addEventListener('change', calcular);
-    });
-    if ($('bar-exp-iipp-grupo')) calcular();
   }
 
   if (document.readyState === 'loading') {

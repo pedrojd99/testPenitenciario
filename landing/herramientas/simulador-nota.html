@@ -1,358 +1,48 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Simulador de nota neta — Oposición Ayudantes IIPP</title>
-<meta name="description" content="Calcula tu nota neta en el examen de Ayudantes de Instituciones Penitenciarias con la penalización oficial de 1/3 por error. Estima si superarías la nota de corte.">
-<style>
-  :root {
-    --negro: #0f1419;
-    --gris-oscuro: #2d3540;
-    --gris-medio: #6b7785;
-    --gris-claro: #e6e9ef;
-    --crema: #f7f8fa;
-    --azul: #1e5fb5;
-    --azul-suave: #eef5fd;
-    --verde: #15833f;
-    --amarillo: #c98a16;
-    --rojo: #c43e3e;
-  }
-
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-    color: var(--negro);
-    background: var(--crema);
-    line-height: 1.5;
-    -webkit-font-smoothing: antialiased;
-    padding: 20px;
-  }
-
-  .container {
-    max-width: 720px;
-    margin: 0 auto;
-    background: white;
-    border-radius: 16px;
-    padding: 32px 40px;
-    box-shadow: 0 1px 3px rgba(0,0,0,0.06), 0 8px 24px rgba(0,0,0,0.04);
-  }
-
-  .eyebrow {
-    display: inline-block;
-    background: var(--azul-suave);
-    color: var(--azul);
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.8px;
-    text-transform: uppercase;
-    padding: 4px 10px;
-    border-radius: 4px;
-    margin-bottom: 16px;
-  }
-
-  h1 {
-    font-size: 28px;
-    line-height: 1.2;
-    font-weight: 700;
-    letter-spacing: -0.5px;
-    margin-bottom: 10px;
-  }
-
-  .lead {
-    color: var(--gris-medio);
-    font-size: 15px;
-    margin-bottom: 32px;
-  }
-
-  .controls {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 16px;
-    margin-bottom: 28px;
-  }
-
-  .control {
-    background: var(--crema);
-    border: 1px solid var(--gris-claro);
-    border-radius: 10px;
-    padding: 16px;
-  }
-
-  .control label {
-    display: block;
-    font-size: 12px;
-    font-weight: 600;
-    color: var(--gris-medio);
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-    margin-bottom: 8px;
-  }
-
-  .control input[type="number"] {
-    width: 100%;
-    border: none;
-    background: transparent;
-    font-size: 28px;
-    font-weight: 700;
-    font-family: inherit;
-    color: var(--negro);
-    -moz-appearance: textfield;
-  }
-  .control input::-webkit-outer-spin-button,
-  .control input::-webkit-inner-spin-button {
-    -webkit-appearance: none;
-    margin: 0;
-  }
-
-  .control input:focus { outline: none; }
-
-  .control.errores input { color: var(--rojo); }
-  .control.aciertos input { color: var(--verde); }
-
-  .totalbar {
-    display: flex;
-    height: 8px;
-    border-radius: 4px;
-    overflow: hidden;
-    margin-bottom: 8px;
-    background: var(--gris-claro);
-  }
-  .totalbar .seg-aciertos { background: var(--verde); }
-  .totalbar .seg-errores { background: var(--rojo); }
-  .totalbar .seg-blanco { background: var(--gris-claro); }
-  .totalbar > div { transition: width 0.3s; }
-
-  .totalcount {
-    font-size: 13px;
-    color: var(--gris-medio);
-    text-align: center;
-    margin-bottom: 28px;
-  }
-  .totalcount.error { color: var(--rojo); font-weight: 600; }
-
-  .resultado {
-    background: var(--crema);
-    border-radius: 12px;
-    padding: 28px;
-    text-align: center;
-    margin-bottom: 16px;
-    border: 1px solid var(--gris-claro);
-    transition: background 0.3s, border-color 0.3s;
-  }
-
-  .resultado.aprobado { background: #f0faf4; border-color: var(--verde); }
-  .resultado.suspenso { background: #fdf3f3; border-color: var(--rojo); }
-
-  .resultado .label {
-    font-size: 12px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    color: var(--gris-medio);
-    margin-bottom: 8px;
-  }
-  .resultado .nota {
-    font-size: 64px;
-    font-weight: 800;
-    letter-spacing: -2px;
-    line-height: 1;
-    color: var(--negro);
-  }
-  .resultado.aprobado .nota { color: var(--verde); }
-  .resultado.suspenso .nota { color: var(--rojo); }
-
-  .resultado .detalle {
-    font-size: 14px;
-    color: var(--gris-medio);
-    margin-top: 8px;
-  }
-
-  .mensaje {
-    text-align: center;
-    font-size: 15px;
-    color: var(--gris-oscuro);
-    padding: 16px;
-    border-radius: 8px;
-    background: var(--azul-suave);
-    margin-bottom: 24px;
-  }
-  .mensaje.aprobado { background: #f0faf4; color: var(--verde); font-weight: 600; }
-  .mensaje.suspenso { background: #fdf3f3; color: var(--rojo); font-weight: 600; }
-
-  .formula {
-    background: var(--gris-claro);
-    border-radius: 8px;
-    padding: 16px 20px;
-    font-family: ui-monospace, Menlo, Consolas, monospace;
-    font-size: 13px;
-    text-align: center;
-    color: var(--gris-oscuro);
-    margin-bottom: 24px;
-  }
-  .formula strong { color: var(--negro); }
-
-  .config {
-    border-top: 1px solid var(--gris-claro);
-    padding-top: 24px;
-    margin-top: 24px;
-  }
-  .config h3 {
-    font-size: 14px;
-    text-transform: uppercase;
-    letter-spacing: 0.8px;
-    color: var(--gris-medio);
-    margin-bottom: 16px;
-  }
-  .config-row {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 16px;
-  }
-  .config-row .control { padding: 12px 16px; }
-  .config-row .control input { font-size: 20px; }
-
-  .info {
-    margin-top: 24px;
-    padding: 16px;
-    border-left: 3px solid var(--azul);
-    background: var(--azul-suave);
-    font-size: 13px;
-    color: var(--gris-oscuro);
-    border-radius: 0 8px 8px 0;
-  }
-
-  @media (max-width: 600px) {
-    body { padding: 12px; }
-    .container { padding: 24px 20px; }
-    h1 { font-size: 24px; }
-    .controls { grid-template-columns: 1fr; }
-    .config-row { grid-template-columns: 1fr; }
-    .resultado .nota { font-size: 48px; }
-  }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de nota de Ayudantes de Instituciones Penitenciarias</title>
+<meta name="description" content="Calcula tu nota del test o de los supuestos con la penalización de un tercio y compárala con las notas de corte de 2023 a 2026.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#f4f6f8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#11151d" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://iaiipp.com/herramientas/simulador-nota.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preload" href="/fuentes/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/app.css">
+<link rel="stylesheet" href="/landing/styles.css">
 </head>
 <body>
-
-<div class="container">
-  <div class="eyebrow">Herramienta gratuita</div>
-  <h1>Simulador de nota neta — Ayudantes IIPP</h1>
-  <p class="lead">Calcula tu nota neta con la penalización oficial de 1/3 por error. Comprueba si superarías la nota de corte sin necesidad de hacerlo a mano cada simulacro.</p>
-
-  <div class="controls">
-    <div class="control aciertos">
-      <label>Aciertos</label>
-      <input type="number" id="aciertos" min="0" value="65">
-    </div>
-    <div class="control errores">
-      <label>Errores</label>
-      <input type="number" id="errores" min="0" value="20">
-    </div>
-    <div class="control">
-      <label>En blanco</label>
-      <input type="number" id="blanco" min="0" value="15">
-    </div>
-  </div>
-
-  <div class="totalbar">
-    <div class="seg-aciertos" id="bar-aciertos"></div>
-    <div class="seg-errores" id="bar-errores"></div>
-    <div class="seg-blanco" id="bar-blanco"></div>
-  </div>
-  <p class="totalcount" id="totalcount">Total: 100 / 100 preguntas</p>
-
-  <div class="resultado" id="resultado">
-    <div class="label">Tu nota neta</div>
-    <div class="nota" id="nota-neta">58,33</div>
-    <div class="detalle" id="detalle">Sobre <span id="total-display">100</span> puntos posibles</div>
-  </div>
-
-  <div class="mensaje" id="mensaje">
-    Aprobado por encima de la nota de corte. Necesitas mantener al menos 50 puntos netos.
-  </div>
-
-  <div class="formula">
-    <strong>Fórmula:</strong> Nota neta = Aciertos − (Errores ÷ 3)
-  </div>
-
-  <div class="config">
-    <h3>Configuración del examen</h3>
-    <div class="config-row">
-      <div class="control">
-        <label>Total preguntas</label>
-        <input type="number" id="total" min="1" value="100">
-      </div>
-      <div class="control">
-        <label>Nota mínima de corte</label>
-        <input type="number" id="corte" min="0" value="50">
-      </div>
-    </div>
-  </div>
-
-  <div class="info">
-    📌 <strong>Recordatorio estratégico:</strong> conviene responder cuando dudas entre 2 opciones (50% de probabilidad). Si dudas entre 3 o 4, dejar en blanco es matemáticamente igual o mejor.
-  </div>
-</div>
-
-<script>
-function $(id) { return document.getElementById(id); }
-
-function calcular() {
-  let a = parseInt($('aciertos').value) || 0;
-  let e = parseInt($('errores').value) || 0;
-  let b = parseInt($('blanco').value) || 0;
-  let total = parseInt($('total').value) || 100;
-  let corte = parseFloat($('corte').value) || 50;
-
-  const suma = a + e + b;
-
-  // Avisar si la suma no coincide con el total
-  const tc = $('totalcount');
-  tc.textContent = `Total: ${suma} / ${total} preguntas`;
-  tc.className = suma === total ? 'totalcount' : 'totalcount error';
-  if (suma !== total && suma > 0) {
-    tc.textContent += suma > total ? ` (te pasas en ${suma - total})` : ` (te faltan ${total - suma})`;
-  }
-
-  // Barra de proporciones
-  const pct = (n) => suma === 0 ? 0 : (n / Math.max(suma, total)) * 100;
-  $('bar-aciertos').style.width = pct(a) + '%';
-  $('bar-errores').style.width = pct(e) + '%';
-  $('bar-blanco').style.width = pct(b) + '%';
-
-  // Nota neta
-  const neta = a - (e / 3);
-  $('nota-neta').textContent = neta.toFixed(2).replace('.', ',');
-  $('total-display').textContent = total;
-
-  // Estado aprobado/suspenso
-  const resBox = $('resultado');
-  const msg = $('mensaje');
-
-  if (neta >= corte) {
-    resBox.classList.add('aprobado');
-    resBox.classList.remove('suspenso');
-    msg.classList.add('aprobado');
-    msg.classList.remove('suspenso');
-    const diff = (neta - corte).toFixed(2).replace('.', ',');
-    msg.textContent = `✓ Aprobado. Por encima de la nota de corte (margen de ${diff} puntos).`;
-  } else {
-    resBox.classList.add('suspenso');
-    resBox.classList.remove('aprobado');
-    msg.classList.add('suspenso');
-    msg.classList.remove('aprobado');
-    const falta = (corte - neta).toFixed(2).replace('.', ',');
-    msg.textContent = `✗ Por debajo del corte. Te faltan ${falta} puntos netos para aprobar.`;
-  }
-}
-
-['aciertos','errores','blanco','total','corte'].forEach(id => {
-  $(id).addEventListener('input', calcular);
-});
-
-calcular();
-</script>
-
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="barra-sup">
+  <a class="marca" href="/"><span class="marca-burbujas" aria-hidden="true"><i></i><i></i><i class="llena"></i><i></i></span>IIAPP</a>
+  <nav class="web-nav" aria-label="Principal">
+    <a href="/#nota">Calcula tu nota</a>
+    <a href="/#examen">El examen</a>
+    <a href="/#dudas">Dudas</a>
+    <a class="fijo" href="/app">Abrir la app</a>
+  </nav>
+</header>
+<main id="contenido" class="web">
+  <section class="portada" style="grid-template-columns:minmax(0,1fr)"><h1 style="font-size:clamp(2rem,1.4rem + 3vw,3.25rem)">Calculadora de nota</h1>
+    <p class="entradilla">Aciertos menos un tercio de los errores. Los blancos no restan. La regla muestra los cortes reales de las cuatro últimas convocatorias.</p>
+    <form id="calculadora" class="calculadora">
+      <fieldset><legend>Tu resultado</legend>
+        <label class="ancha">Parte del examen<select id="parte" name="parte"><option value="test">Test, 120 preguntas</option><option value="supuestos">Supuestos, 40 preguntas</option></select></label>
+        <label>Aciertos<input name="aciertos" type="number" inputmode="numeric" min="0" max="120" value="75"></label>
+        <label>Errores<input name="errores" type="number" inputmode="numeric" min="0" max="120" value="27"></label>
+      </fieldset>
+      <output id="calc-res" aria-live="polite"></output>
+    </form></section>
+  <section><h2>Cómo se calcula</h2>
+    <p>La puntuación directa es <strong>aciertos − errores ÷ 3</strong>. El tribunal da después un 10 a la nota de corte y un 20 al máximo posible, y reparte el resto en proporción. Por eso el mismo resultado puede valer más o menos según el año.</p>
+    <p>Contestar al azar entre cuatro opciones ni suma ni resta de media. Si descartas una, contestar ya compensa: ganas de media 0,11 puntos por pregunta. Si descartas dos, 0,33.</p>
+    <p class="fila"><a class="boton lleno" href="/app#/examenes">Hacer un simulacro</a></p></section>
+</main>
+<footer class="pie"><span>IIAPP. Sin relación con Instituciones Penitenciarias.</span>
+<nav aria-label="Legal"><a href="/herramientas/simulador-nota.html">Calculadora</a><a href="/privacidad.html">Privacidad</a><a href="/terminos.html">Términos</a><a href="/cookies.html">Cookies</a><a href="mailto:hola@iaiipp.com">Contacto</a></nav></footer>
+<script type="module" src="/landing/pagina.js"></script>
 </body>
 </html>

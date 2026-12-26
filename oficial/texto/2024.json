@@ -1,0 +1,1973 @@
+{
+ "anio": "2024",
+ "nombre": "OEP 2024",
+ "fecha": "2025-02-02",
+ "test": [
+  {
+   "n": 1,
+   "reserva": false,
+   "enunciado": "Señale la respuesta INCORRECTA. El artículo 22 de la Ley 45/2015, de 14 de octubre, de Voluntariado, relativo a la promoción del voluntariado desde las universidades, dispone que:",
+   "opciones": {
+    "A": "Las universidades, responsables de la formación universitaria de personas jóvenes y adultas, podrán promover el voluntariado dentro de sus ámbitos de actuación propios como son la formación, la investigación y la sensibilización, de acuerdo con la normativa sectorial de aplicación.",
+    "B": "Las actuaciones de voluntariado de las universidades tendrán como objetivo la formación y sensibilización de la comunidad universitaria en el mismo.",
+    "C": "La intervención en los programas de voluntariado de los integrantes de la comunidad universitaria será libre y voluntaria y podrá suponer la sustitución de la Administración en las funciones o servicios públicos que esté obligada a prestar por Ley.",
+    "D": "Las universidades podrán establecer fórmulas de reconocimiento académico de las acciones de voluntariado realizadas por sus estudiantes, siempre y cuando cumplan los requisitos académicos establecidos."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 2,
+   "reserva": false,
+   "enunciado": "Conforme establece el artículo 272 del Real Decreto 190/1996, de 9 de febrero, por el que se aprueba el Reglamento Penitenciario (en adelante, Reglamento Penitenciario), la Junta de Tratamiento estará compuesta, entre otros/as, por un/a Jefe/a de Servicios, que será preferentemente:",
+   "opciones": {
+    "A": "El/la más antiguo/a en el centro.",
+    "B": "El/la más antiguo/a en el cuerpo.",
+    "C": "El/la más antiguo/a en el puesto.",
+    "D": "El/la que haya intervenido en las propuestas."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 3,
+   "reserva": false,
+   "enunciado": "Según la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno (en adelante, Ley de Transparencia), las sanciones por la comisión de infracciones graves prescribirán:",
+   "opciones": {
+    "A": "A los cuatro años.",
+    "B": "A los dos años.",
+    "C": "A los tres años.",
+    "D": "A los cinco años."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 4,
+   "reserva": false,
+   "enunciado": "El Tribunal Europeo de Derechos Humanos, encargado de enjuiciar, bajo determinadas circunstancias, las posibles violaciones de los derechos reconocidos en el Convenio Europeo de Protección de los Derechos Humanos y de las Libertades Fundamentales y en sus Protocolos por parte de los Estados parte de dicho Convenio, es también conocido como:",
+   "opciones": {
+    "A": "Tribunal de La Haya.",
+    "B": "Corte Penal Internacional.",
+    "C": "Tribunal de Luxemburgo.",
+    "D": "Tribunal de Estrasburgo."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 5,
+   "reserva": false,
+   "enunciado": "La reforma del año 1992 de la Constitución Española de 1978, modificó:",
+   "opciones": {
+    "A": "Su artículo 13.1, posibilitando el ejercicio del derecho de sufragio pasivo de los/as extranjeros/as en las elecciones municipales.",
+    "B": "Su artículo 13.3, posibilitando el ejercicio del derecho de sufragio activo y pasivo de los/as extranjeros/as en las elecciones municipales.",
+    "C": "Su artículo 13.1, posibilitando el ejercicio del derecho de sufragio activo y pasivo de los/as extranjeros/as en las elecciones municipales.",
+    "D": "Su artículo 13.2, posibilitando el ejercicio del derecho de sufragio pasivo de los/as extranjeros/as en las elecciones municipales."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 6,
+   "reserva": false,
+   "enunciado": "Se dice que una huella dactilar es «sinistrodelta» cuando:",
+   "opciones": {
+    "A": "Existen dos o más deltas.",
+    "B": "El delta se encuentra a la izquierda.",
+    "C": "El delta se encuentra a la derecha.",
+    "D": "Carece de deltas."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 7,
+   "reserva": false,
+   "enunciado": "El Título Preliminar de la Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal (en adelante, Código Penal), se denomina:",
+   "opciones": {
+    "A": "Disposiciones generales sobre los delitos, las personas responsables, las penas, medidas de seguridad y demás consecuencias de la infracción penal.",
+    "B": "De las garantías penales y de la aplicación de la Ley penal.",
+    "C": "De la infracción penal.",
+    "D": "Disposiciones generales sobre los delitos y las consecuencias de la infracción penal."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 8,
+   "reserva": false,
+   "enunciado": "De acuerdo con lo establecido en el artículo 5 de la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera, la elaboración de los Presupuestos de las Administraciones Públicas y demás sujetos comprendidos en su ámbito de aplicación, se encuadrará en un marco presupuestario:",
+   "opciones": {
+    "A": "A medio plazo, compatible con el principio de anualidad.",
+    "B": "A corto plazo, compatible con el principio de anualidad.",
+    "C": "A largo plazo, compatible con el principio de plurianualidad.",
+    "D": "A medio o largo plazo, compatible con el principio de plurianualidad."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 9,
+   "reserva": false,
+   "enunciado": "En virtud del artículo 834 de la Ley de Enjuiciamiento Criminal, será declarado rebelde:",
+   "opciones": {
+    "A": "El procesado que no fuese habido y presentado ante el Juez o Tribunal que conozca de la causa.",
+    "B": "El que se hubiere fugado del establecimiento en que se hallase detenido o preso.",
+    "C": "El que, hallándose en libertad provisional, dejare de concurrir a la presencia judicial el día que le esté señalado o cuando sea llamado.",
+    "D": "El detenido que es puesto en libertad con obligación de presentarse y no acude ante el Juez o Tribunal que conozca de la causa."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 10,
+   "reserva": false,
+   "enunciado": "Conforme a la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial (en adelante, LOPJ), la designación de los/as dos Magistrados/as del Tribunal Constitucional que corresponde al Consejo General del Poder Judicial deberá realizarse:",
+   "opciones": {
+    "A": "En el plazo máximo de un mes a contar desde el día siguiente al vencimiento del mandato anterior y precisará de la mayoría de 3/5 del Pleno.",
+    "B": "En el plazo máximo de un mes a contar desde el día siguiente al vencimiento del mandato anterior y precisará de la mayoría de 2/3 del Pleno.",
+    "C": "En el plazo máximo de tres meses a contar desde el día siguiente al vencimiento del mandato anterior y precisará de la mayoría de 3/5 del Pleno.",
+    "D": "En el plazo máximo de tres meses a contar desde el día siguiente al vencimiento del mandato anterior y precisará de la mayoría de 2/3 del Pleno."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 11,
+   "reserva": false,
+   "enunciado": "A tenor de lo dispuesto en el artículo 336 del Real Decreto 1201/1981, de 8 de mayo, por el que se aprueba el Reglamento Penitenciario (en adelante, Reglamento Penitenciario de 1981), la Estadística general clasificada de los/as internos/as existentes a las veinticuatro horas del día último de cada mes deberá ir acompañada de:",
+   "opciones": {
+    "A": "Movimiento de la población reclusa por sexo y tiempo restante de cumplimiento de condena, con expresión de altas y bajas habidas en el mes.",
+    "B": "Movimiento de altas y bajas de libertades condicionales.",
+    "C": "Resumen de la situación penal y penitenciaria de cada interno/a con expresión de altas y bajas habidas en los últimos tres meses.",
+    "D": "Relación nominal de los/las internos/as por edades, cuando así lo solicite el Centro Directivo."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 12,
+   "reserva": false,
+   "enunciado": "Según el artículo 11 del Código Penal, los delitos que consistan en la producción de un resultado se entenderán cometidos por omisión:",
+   "opciones": {
+    "A": "Cuando la evitación del resultado, al infringir un especial deber jurídico del autor, equivalga, según el sentido del texto de la ley, a su causación.",
+    "B": "Cuando la no evitación del resultado, al infringir un especial deber jurídico del autor, equivalga, según el sentido del texto de la ley, a su causación.",
+    "C": "Cuando exista una obligación natural de actuar.",
+    "D": "Cuando el omitente haya evitado una ocasión de riesgo para el bien jurídicamente protegido mediante una acción u omisión precedente."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 13,
+   "reserva": false,
+   "enunciado": "La Ley Orgánica 1/1979, de 26 de septiembre, General Penitenciaria (en adelante, LOGP) y el Reglamento Penitenciario aprobado por Real Decreto 190/1996, de 9 de febrero, constan de:",
+   "opciones": {
+    "A": "82 y 325 artículos, respectivamente.",
+    "B": "79 y 417 artículos, respectivamente.",
+    "C": "76 y 350 artículos, respectivamente.",
+    "D": "80 y 325 artículos, respectivamente."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 14,
+   "reserva": false,
+   "enunciado": "De acuerdo con el artículo 4 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (en adelante, LRJSP), es un principio de intervención de las Administraciones Públicas para el desarrollo de una actividad:",
+   "opciones": {
+    "A": "El servicio efectivo a los/as ciudadanos/as.",
+    "B": "La responsabilidad por la gestión pública.",
+    "C": "La motivación de su necesidad para la protección del interés público.",
+    "D": "La eficacia en el cumplimiento de los objetivos fijados."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 15,
+   "reserva": false,
+   "enunciado": "En relación a los actos administrativos, son nulos de pleno derecho:",
+   "opciones": {
+    "A": "Los actos que se separen del criterio seguido en las actuaciones precedentes o del dictamen de los órganos consultivos.",
+    "B": "Las actuaciones administrativas realizadas de forma extemporánea.",
+    "C": "Los actos que tengan un contenido improbable.",
+    "D": "Los actos, expresos o presuntos, contrarios al ordenamiento jurídico por los que se adquieren facultades o derechos cuando se carezca de los requisitos esenciales para su adquisición."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 16,
+   "reserva": false,
+   "enunciado": "Conforme al Código Penal, es una pena grave:",
+   "opciones": {
+    "A": "La privación de la patria potestad.",
+    "B": "La privación del derecho a la tenencia y porte de armas por tiempo de ocho años.",
+    "C": "Las inhabilitaciones especiales por tiempo de cinco años.",
+    "D": "La privación del derecho a conducir vehículos a motor y ciclomotores por tiempo de ocho años."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 17,
+   "reserva": false,
+   "enunciado": "Según el artículo 37 de la LOGP, para la prestación de la asistencia sanitaria todos los establecimientos estarán dotados de:",
+   "opciones": {
+    "A": "Una Unidad de rehabilitación.",
+    "B": "Una farmacia.",
+    "C": "Un paritorio.",
+    "D": "Una Unidad para enfermos/as contagiosos/as."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 18,
+   "reserva": false,
+   "enunciado": "De conformidad con el artículo 3 del Real Decreto 890/2023, de 27 de noviembre, por el que se aprueba la estructura de la Presidencia de Gobierno, la persona titular de la Dirección del Gabinete de la Presidencia de Gobierno tendrá rango de:",
+   "opciones": {
+    "A": "Director/a General.",
+    "B": "Subsecretario/a.",
+    "C": "Secretario/a de Estado.",
+    "D": "Director/a General, con rango de Subsecretario/a."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 19,
+   "reserva": false,
+   "enunciado": "La pena de inhabilitación especial para empleo o cargo público:",
+   "opciones": {
+    "A": "Produce la privación definitiva del empleo o cargo sobre el que recayere, salvo que sea electivo, y de los honores que le sean anejos.",
+    "B": "Produce la privación definitiva del empleo o cargo sobre el que recayere, aunque sea electivo, manteniendo el condenado los honores que le sean anejos.",
+    "C": "Produce la incapacidad para obtener empleo o cargo público análogo durante el tiempo de la condena.",
+    "D": "Produce la privación definitiva de todos los honores, empleos y cargos públicos que tenga el penado, aunque sean electivos."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 20,
+   "reserva": false,
+   "enunciado": "De acuerdo al artículo 17.3 de la LOGP, para proceder a la excarcelación de los/as condenados/as, será precisa la:",
+   "opciones": {
+    "A": "Aprobación de la libertad definitiva por el Tribunal Sentenciador o de la propuesta de libertad condicional por el/la Juez/a de Vigilancia Penitenciaria.",
+    "B": "Aprobación de la libertad condicional por el Tribunal Sentenciador o de la propuesta de libertad definitiva por el/la Juez/a de Vigilancia Penitenciaria.",
+    "C": "Propuesta de la libertad definitiva por el Tribunal Sentenciador o de la aprobación de la libertad condicional por el/la Juez/a de Vigilancia Penitenciaria.",
+    "D": "Propuesta de libertad condicional por el Tribunal Sentenciador o de la aprobación de la libertad definitiva por el/la Juez/a de Vigilancia Penitenciaria."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 21,
+   "reserva": false,
+   "enunciado": "Señale la respuesta INCORRECTA. Según el artículo 30 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (en adelante, LPACAP), respecto al cómputo de plazos:",
+   "opciones": {
+    "A": "Siempre que por Ley o en el Derecho de la Unión Europea no se exprese otro cómputo, cuando los plazos se señalen por días, se entiende que éstos son hábiles, excluyéndose del cómputo los sábados, los domingos y los declarados festivos.",
+    "B": "Los plazos expresados por horas se contarán de hora en hora y de minuto en minuto, desde la hora y minuto en que tenga lugar la notificación o publicación del acto de que se trate y podrán tener una duración superior a veinticuatro horas.",
+    "C": "Salvo que por Ley o en el Derecho de la Unión Europea se disponga otro cómputo, cuando los plazos se señalen por horas, se entiende que éstas son hábiles. Son hábiles todas las horas del día que formen parte de un día hábil.",
+    "D": "Si el plazo se fija en meses o años, éstos se computarán a partir del día siguiente a aquel en que tenga lugar la notificación o publicación del acto de que se trate o desde el siguiente a aquel en que se produzca la estimación o desestimación por silencio administrativo."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 22,
+   "reserva": false,
+   "enunciado": "Señale la respuesta INCORRECTA. La Ley de Enjuiciamiento Criminal regula en su Libro IV, entre otros, los siguientes procedimientos especiales:",
+   "opciones": {
+    "A": "Contra Diputados y Senadores.",
+    "B": "Del decomiso autónomo.",
+    "C": "Para el enjuiciamiento rápido de determinados delitos.",
+    "D": "Contra los miembros del Gobierno."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 23,
+   "reserva": false,
+   "enunciado": "Conforme establece el artículo 280 del Reglamento Penitenciario, señale las atribuciones que NO corresponden al/la Director/a:",
+   "opciones": {
+    "A": "Dirigir, coordinar y supervisar la ejecución de las directrices del Consejo de Dirección, relativas a la organización de los diferentes servicios de tratamiento, régimen, sanidad, personal y gestión económico-administrativa, así como inspeccionarlos y corregir cualquier falta que observare en los mismos.",
+    "B": "Representar al centro penitenciario en sus relaciones con autoridades.",
+    "C": "Adoptar las medidas regimentales urgentes necesarias para prevenir y, en su caso resolver, cualquier alteración individual o colectiva del orden en el centro, dando cuenta inmediatamente al Centro Directivo.",
+    "D": "Adoptar, ante hechos o actuaciones de los/as internos/as que se presuman faltas disciplinarias, las medidas cautelares que procedan hasta que recaiga acuerdo definitivo."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 24,
+   "reserva": false,
+   "enunciado": "El Convenio del Consejo de Europa sobre prevención y lucha contra ulo 3, d) la «violencia contra la mujer por doméstica, hecho en Estambul el 11 de mayo de 2011, define en su artíc razones de género» como:",
+   "opciones": {
+    "A": "Todos los actos de violencia física, sexual, psicológica y econó contra la cónyuge o pareja de hecho antigua o actual.",
+    "B": "Toda violencia contra una mujer porque es una mujer o que afecte a las mujeres de manera desproporcionada.",
+    "C": "Toda violencia contra una mujer porque es una mujer o que afecte a las mujeres de manera desproporcionada, salvo que sea menor de 18 años.",
+    "D": "Todos los actos de violencia física, sexual, psico cualquier miembro de sexo femenino, mayor de 18 años."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 25,
+   "reserva": false,
+   "enunciado": "Conforme establece el artículo 76 de la LOGP, corresponde especialmente al/la Juez/a de Vigilancia Penitenciaria:",
+   "opciones": {
+    "A": "Aprobar las propuestas que formule la Autoridad Judicial, sobre beneficios penitenciarios que puedan suponer acortamiento de la condena.",
+    "B": "Aprobar las sanciones de aislamiento en celda de duración inferior a catorce días.",
+    "C": "Resolver en base a los estudios de los Equipos de Observación y de Tratamiento y, en su caso, de la Central de Observación, los recursos referentes a la clasificación inicial y a progresiones y regresiones de grado.",
+    "D": "Acordar lo que proceda sobre las peticiones o quejas que los/as internos/as formulen en relación con los traslados y el tratamiento penitenciario si no afectan a los derechos fundamentales."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 26,
+   "reserva": false,
+   "enunciado": "De acuerdo con lo establecido en el Capítulo Id ble de retardo malicioso en la Administración de Justicia, (actual Letrado de la Administración de Justicia) culpa comete un delito de:",
+   "opciones": {
+    "A": "Prevaricación.",
+    "B": "Deslealtad profesional.",
+    "C": "Abuso en el ejercicio de su función.",
+    "D": "Obstrucción a la Justicia."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 27,
+   "reserva": false,
+   "enunciado": "Señale la opción INCORRECTA. Según el artículo 149 de la Constitución Española, el Estado tiene competencia exclusiva sobre las siguientes materias:",
+   "opciones": {
+    "A": "Administración de Justicia.",
+    "B": "La gestión en materia de protección del medio ambiente.",
+    "C": "Bases de régimen minero y energético.",
+    "D": "Autorización para la convocatoria de consultas populares por vía de referéndum."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 28,
+   "reserva": false,
+   "enunciado": "Conforme al artículo 98 del Reglamento Penitenciario, en el caso de la permanencia de presos/as en régimen cerrado, la revisión del acuerdo de la Junta de Tratamiento no podrá demorarse:",
+   "opciones": {
+    "A": "Más de seis meses.",
+    "B": "Más de tres meses.",
+    "C": "Más de un año.",
+    "D": "Más de un mes."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 29,
+   "reserva": false,
+   "enunciado": "Es un elemento del tipo básico del artículo 164 del Código Penal, que tipifica el delito de secuestro:",
+   "opciones": {
+    "A": "Exigir alguna condición para poner en libertad a la persona secuestrada.",
+    "B": "Que el culpable no diere libertad al secuestrado en los primeros tres días.",
+    "C": "Que el secuestro dure más de diez días.",
+    "D": "Que el secuestro se haya ejecutado con simulación de la autoridad o función pública."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 30,
+   "reserva": false,
+   "enunciado": "Las disposiciones sobre los principios democráticos referidos en el artículo 10 del Tratado de la Unión Europea, establecen que:",
+   "opciones": {
+    "A": "El funcionamiento de la Unión se basa en la democracia participativa.",
+    "B": "Todo/a ciudadano/a tiene derecho a participar en la vida democrática de la Unión.",
+    "C": "Los/as ciudadanos/as estarán directamente representados/as en la Unión a través del Comité Europeo de las Regiones.",
+    "D": "Los Estados miembros estarán representados en el Consejo Europeo por diputados/as elegidos/as democráticamente."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 31,
+   "reserva": false,
+   "enunciado": "En relación con la concesión de la libertad condicional, el Código Penal contiene una previsión especial para el supuesto de los/as penados/as que hubiesen cumplido los 70 años o los cumplan durante la condena:",
+   "opciones": {
+    "A": "Estar clasificado/a en tercer grado, observar buena conducta y haber extinguido las tres cuartas partes de la pena.",
+    "B": "Estar clasificado/a en tercer grado, no observar mala conducta y haber extinguido las dos terceras partes de la pena.",
+    "C": "Estar clasificado/a en tercer grado, no observar mala conducta y haber extinguido la mitad de la condena.",
+    "D": "Estar clasificado/a en tercer grado y observar buena conducta."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 32,
+   "reserva": false,
+   "enunciado": "Señale la respuesta INCORRECTA. Depende orgánicamente de la Dirección General de Protección Internacional, la Subdirección General de:",
+   "opciones": {
+    "A": "Relaciones Institucionales e Información de Protección Internacional.",
+    "B": "Asuntos Generales y Jurídicos de Protección Internacional.",
+    "C": "Instrucción de Protección Internacional y Apatridia.",
+    "D": "Relaciones Internacionales y Extranjería."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 33,
+   "reserva": false,
+   "enunciado": "El artículo 184.1 del Código Penal define el tipo básico de acoso sexual como la solicitud de favores de naturaleza sexual:",
+   "opciones": {
+    "A": "Para sí mismo, en el ámbito de una relación laboral, docente, de prestación de servicios o análoga, continuada o habitual, y con tal comportamiento provocare a la víctima una situación subjetiva e intimidatoria, hostil o humillante.",
+    "B": "Para sí o para un tercero, en el ámbito de una relación laboral, docente, de prestación de servicios o análoga, continuada o habitual, y con tal comportamiento provocare a la víctima una situación subjetiva y gravemente intimidatoria, hostil o humillante.",
+    "C": "Para sí o para un tercero, en el ámbito de una relación laboral, docente, de prestación de servicios o análoga, discontinua o esporádica, y con tal comportamiento provocare a la víctima una situación objetiva y gravemente intimidatoria, hostil o humillante.",
+    "D": "Para sí o para un tercero, en el ámbito de una relación laboral, docente, de prestación de servicios o análoga, continuada o habitual, y con tal comportamiento provocare a la víctima una situación objetiva y gravemente intimidatoria, hostil o humillante."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 34,
+   "reserva": false,
+   "enunciado": "Conforme establece el artículo 232 del Reglamento Penitenciario, aquellos hechos que pudiesen ser constitutivos de delito:",
+   "opciones": {
+    "A": "Serán sancionados disciplinariamente, al ser el tratamiento o el buen orden regimental el fundamento de la sanción.",
+    "B": "Podrán ser puestos en conocimiento de la Autoridad judicial competente, para que ésta realice las diligencias de prevención que se consideren necesarias.",
+    "C": "Podrán ser también sancionados disciplinariamente cuando el fundamento de la sanción sea la seguridad y el buen orden regimental y serán puestos en conocimiento del Ministerio Fiscal y de la Autoridad judicial competente.",
+    "D": "Serán puestos en conocimiento del Ministerio Fiscal y de la Autoridad judicial competente, previa realización, en su caso, de las diligencias de prevención que se consideren necesarias y no podrán ser sancionados disciplinariamente."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 35,
+   "reserva": false,
+   "enunciado": "Según los artículos 62 y 63 del Código Penal:",
+   "opciones": {
+    "A": "A los autores de tentativa de delito se les impondrá la pena inferior en uno o dos grados a la prevista para el delito consumado, en la extensión adecuada, atendiendo al peligro inherente al intento y al grado de ejecución alcanzado.",
+    "B": "A los autores de tentativa de delito se les impondrá la pena prevista para el delito consumado en su mitad inferior, atendiendo al peligro inherente al intento, al grado de ejecución alcanzado y al resultado producido.",
+    "C": "A los cómplices de un delito consumado se les impondrá la pena prevista para los autores del delito en su mitad inferior, atendiendo al peligro inherente al intento y al resultado producido.",
+    "D": "A los cómplices de un delito intentado se les impondrá la pena superior en grado a la fijada por la Ley para los autores del mismo delito, en la extensión adecuada, atendiendo al peligro inherente al intento y al grado de ejecución alcanzado."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 36,
+   "reserva": false,
+   "enunciado": "El Reglamento Penitenciario prevé que el Centro Directivo pueda acordar el traslado de un/a interno/a penado/a a un establecimiento de régimen cerrado, aunque no se haya producido todavía la resolución clasificatoria en primer grado:",
+   "opciones": {
+    "A": "Conforme indica el artículo 91, en el supuesto de internos/as protagonistas o inductores/as de alteraciones regimentales muy graves, que hayan puesto en peligro la vida o integridad de los/as funcionarios/as, autoridades, otros/as internos/as o personas ajenas a la Institución, tanto dentro como fuera de los establecimientos.",
+    "B": "Conforme indica el artículo 95.3, mediando motín, agresión física con arma u objeto peligroso, toma de rehenes o intento violento de evasión.",
+    "C": "Conforme indica el artículo 91, en el supuesto de internos/as en los/as que se evidencie una peligrosidad extrema.",
+    "D": "Conforme indica el artículo 95.3, debiendo producirse resolución clasificatoria en primer grado dentro de los quince días siguientes, dando cuenta inmediatamente del traslado al Juez/a de Vigilancia Penitenciaria."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 37,
+   "reserva": false,
+   "enunciado": "Según el Real Decreto-Ley 6/2023, de 19 de diciembre, por el que se aprueban medidas urgentes para la ejecución del Plan de Recuperación, Transformación y Resiliencia en materia de servicio público de justicia, función pública, régimen local y mecenazgo, en la carrera profesional horizontal, los ascensos de tramo se producirán de forma consecutiva y exigirán, para poder ascender al tramo superior:",
+   "opciones": {
+    "A": "Un periodo mínimo de cuatro años de servicios efectivos en el caso del primer tramo y de cinco años en los siguientes.",
+    "B": "Un periodo mínimo de tres años de servicios efectivos en el caso del primer tramo y de cuatro años en los siguientes.",
+    "C": "Un periodo mínimo de dos años de servicios efectivos en el caso del primer tramo y de tres años en los siguientes.",
+    "D": "Un periodo mínimo de cinco años de servicios efectivos en el caso del primer tramo y de seis años en los siguientes."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 38,
+   "reserva": false,
+   "enunciado": "Según lo dispuesto en el Capítulo V del Título VII del Reglamento Penitenciario, en relación al internamiento en Unidades de Madres:",
+   "opciones": {
+    "A": "La Junta de Tratamiento podrá autorizar que las internas con hijos/as menores sean destinadas a Unidades Dependientes exteriores.",
+    "B": "El Consejo de Dirección programará las actividades formativas y lúdicas, así como las salidas programadas al exterior de los/las menores.",
+    "C": "El régimen de visitas del/la menor solo podrá restringirse de forma transitoria por razones de orden y de seguridad del establecimiento.",
+    "D": "El Consejo de Dirección aprobará un horario adecuado a las necesidades familiares de las internas con hijos/as menores clasificadas en tercer grado."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 39,
+   "reserva": false,
+   "enunciado": "Conforme al artículo 3.2, dentro del sector público y a efectos de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público (en adelante, Ley de Contratos), tendrán la consideración de Administraciones Públicas:",
+   "opciones": {
+    "A": "Las Mutuas colaboradoras con la Seguridad Social.",
+    "B": "Las Entidades Gestoras y los Servicios Comunes de la Seguridad Social.",
+    "C": "Las fundaciones públicas.",
+    "D": "Las entidades públicas empresariales."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 40,
+   "reserva": false,
+   "enunciado": "Señale la respuesta INCORRECTA. Según el artículo 13 del Real Decreto 782/2001, de 6 de julio, por el que se regula la relación laboral de carácter especial de los penados (en adelante, Real Decreto 782/2001), para la mejora de los resultados, los/as internos/as que realicen trabajos productivos podrán participar en la organización y planificación del trabajo:",
+   "opciones": {
+    "A": "Aportando ideas sobre los planes de trabajo y los sistemas laborales.",
+    "B": "Formando parte de la Comisión Mixta encargada de la fijación anual del módulo retributivo.",
+    "C": "Participando en la evaluación y análisis de los sistemas de producción.",
+    "D": "Formando parte de los equipos encargados del control de los sistemas de seguridad y prevención de riesgos laborales."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 41,
+   "reserva": false,
+   "enunciado": "Según el artículo 115 del Reglamento Penitenciario, el tratamiento mediante programas basados en el principio de comunidad terapéutica sólo es posible organizarlo:",
+   "opciones": {
+    "A": "En las Unidades Dependientes.",
+    "B": "Si el Consejo de Dirección autoriza la constitución de estos grupos.",
+    "C": "Si el Centro Directivo autoriza la constitución de estos grupos.",
+    "D": "En los Centros de Inserción Social."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 42,
+   "reserva": false,
+   "enunciado": "Conforme establece el Código Penal, la autoridad o funcionario público que abandonare su destino con el propósito de no perseguir un delito, comete un delito:",
+   "opciones": {
+    "A": "Contra la Administración de Justicia.",
+    "B": "Contra la Administración Pública.",
+    "C": "De desobediencia.",
+    "D": "De obstrucción a la Justicia."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 43,
+   "reserva": false,
+   "enunciado": "De acuerdo con el artículo 103.7 del Reglamento Penitenciario, la propuesta de clasificación inicial en primer grado formulada por la Junta de Tratamiento tendrá consideración de resolución clasificatoria:",
+   "opciones": {
+    "A": "Dependiendo de la modalidad de primer grado.",
+    "B": "Cuando sea acordada por unanimidad.",
+    "C": "En ningún caso, correspondiendo la resolución al Centro Directivo.",
+    "D": "Cuando la condena no sea superior a un año."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 44,
+   "reserva": false,
+   "enunciado": "Según el artículo 18.4 del Reglamento de Situaciones Administrativas de los Funcionarios Civiles de la Administración General del Estado, aprobado por Real Decreto 365/1995, de 10 de marzo, la excedencia voluntaria incentivada tendrá una duración de:",
+   "opciones": {
+    "A": "Cinco años.",
+    "B": "Hasta dos años.",
+    "C": "Hasta cuatro años.",
+    "D": "Siete años."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 45,
+   "reserva": false,
+   "enunciado": "De acuerdo con lo establecido en el artículo 155 del Reglamento Penitenciario, la duración de:",
+   "opciones": {
+    "A": "Los permisos extraordinarios vendrá determinada por su finalidad y no podrá exceder del límite fijado para los permisos ordinarios.",
+    "B": "Los permisos extraordinarios vendrá determinada por el grado de clasificación del/la penado/a y no podrá exceder del límite fijado para los permisos ordinarios.",
+    "C": "Los permisos ordinarios vendrá determinada por su finalidad y no podrá exceder del límite fijado para los permisos extraordinarios.",
+    "D": "Los permisos ordinarios vendrá determinada por el grado de clasificación del/la penado/a y no podrá exceder del límite fijado para los permisos extraordinarios."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 46,
+   "reserva": false,
+   "enunciado": "Señale la respuesta INCORRECTA. Conforme a la LRJSP:",
+   "opciones": {
+    "A": "Los/as Secretarios/as de Estado y Subsecretarios/as tienen como superior jerárquico al titular de su Ministerio.",
+    "B": "Los/as Secretarios/as Generales tienen categoría de Subsecretario/a.",
+    "C": "Los/as Secretarios/as Generales Técnicos/as tienen categoría de Director/a General.",
+    "D": "Las Secretarías Generales Técnicas dependen directamente del titular del Departamento Ministerial."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 47,
+   "reserva": false,
+   "enunciado": "El Libro III del Código Penal:",
+   "opciones": {
+    "A": "Está dedicado a los «Delitos leves y sus penas» y ha sido modificado por la Ley Orgánica 4/2023, de 27 de abril.",
+    "B": "Se refiere a las «Disposiciones comunes a los delitos y la extinción de la responsabilidad penal».",
+    "C": "Estaba dedicado a las «Faltas y sus penas» y fue derogado por la Ley Orgánica 1/2015, de 30 de marzo.",
+    "D": "Es el único libro que no ha sido modificado desde su aprobación en 1995."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 48,
+   "reserva": false,
+   "enunciado": "En relación al cumplimiento de la pena de localización permanente en centro penitenciario, el artículo 13 del Real Decreto 840/2011, de 17 de junio, por el que se establecen las circunstancias de ejecución de las penas de trabajo en beneficio de la comunidad y de localización permanente en centro penitenciario, de determinadas medidas de seguridad, así como de la suspensión de la ejecución de las penas privativas de libertad y sustitución de penas (en adelante, Real Decreto 840/2011), dispone que:",
+   "opciones": {
+    "A": "La pena de localización permanente se cumplirá los sábados, domingos y días festivos en el establecimiento penitenciario que determine el/la Juez/a de Vigilancia Penitenciaria.",
+    "B": "El/ la penado/a tendrá derecho a disponer, a su costa, de un pequeño reproductor de música o radio en su celda, así como de libros, prensa y revistas impresas de pública circulación. Asimismo, podrá recibir comunicaciones, visitas y paquetes.",
+    "C": "El/la penado/a estará sometido/a al régimen general del establecimiento, en cuanto resulte de aplicación a la naturaleza de esta pena y su forma de ejecución.",
+    "D": "El/la penado/a cumplirá la pena de localización permanente en una celda de un módulo de respeto. Se procurará que disfrute de un mínimo de 6 horas diarias fuera de la misma."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 49,
+   "reserva": false,
+   "enunciado": "Según el artículo 29 de la Ley de Transparencia, es una infracción disciplinaria grave:",
+   "opciones": {
+    "A": "La negligencia en la custodia de secretos oficiales, declarados así por Ley o clasificados como tales, que sea causa de su publicación o que provoque su difusión o conocimiento indebido.",
+    "B": "La incorrección con los superiores, compañeros o subordinados.",
+    "C": "La administración de los recursos y demás derechos de la Hacienda Pública sin sujeción a las disposiciones que regulan su liquidación, recaudación o ingreso en el Tesoro.",
+    "D": "No guardar el debido sigilo respecto a los asuntos que se conozcan por razón del cargo, cuando causen perjuicio a la Administración o se utilicen en provecho propio."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 50,
+   "reserva": false,
+   "enunciado": "Señale la respuesta INCORRECTA. En relación a los derechos e intereses jurídicos de los/las internos/as, el artículo 3 de la LOGP establece que:",
+   "opciones": {
+    "A": "Se adoptarán las medidas necesarias para que los/las internos/as y sus familiares conserven sus derechos a las prestaciones de la Seguridad Social, adquiridos antes del ingreso en prisión.",
+    "B": "En ningún caso se impedirá que los/las internos/as continúen los procedimientos que tuvieren pendientes en el momento de su ingreso en prisión y puedan entablar nuevas acciones.",
+    "C": "Los/las internos/as podrán ejercitar los derechos civiles, políticos, sociales, económicos y culturales, con exclusión del derecho de sufragio, salvo que fuesen incompatibles con el objeto de su detención o el cumplimiento de la condena.",
+    "D": "La Administración Penitenciaria velará por la vida, integridad y salud de los/las internos/as."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 51,
+   "reserva": false,
+   "enunciado": "Según el artículo 5 de la Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo, la vacante en el cargo del Defensor del Pueblo se declarará:",
+   "opciones": {
+    "A": "Por mayoría de las tres quintas partes de la Mesa del Congreso en los casos de renuncia, negligencia en el cumplimiento de sus obligaciones y deberes en el cargo o por haber sido condenado/a, mediante sentencia firme, por delito doloso.",
+    "B": "Por el/la Presidente/a del Congreso en los casos de muerte, renuncia y expiración del plazo del mandato.",
+    "C": "Por mayoría de las tres quintas partes de los componentes de cada Cámara, mediante debate y previa audiencia del/la interesado/a, en los casos de renuncia, negligencia en el cumplimiento de sus obligaciones y deberes en el cargo o por haber sido condenado/a, mediante sentencia firme, por delito doloso.",
+    "D": "Por el/la Presidente/a de la Comisión Mixta Congreso-Senado encargada de relacionarse con el/la Defensor/a del Pueblo."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 52,
+   "reserva": false,
+   "enunciado": "El artículo 11 del Convenio sobre traslado de personas condenadas, hecho en Estrasburgo el 21 de marzo de 1983, establece que, en el caso de conversión de la condena, se aplicará el procedimiento previsto por la legislación del Estado de cumplimiento y al realizar la conversión la autoridad competente:",
+   "opciones": {
+    "A": "Podrá deducir integramente el periodo de privación de libertad cumplido por el condenado.",
+    "B": "Deducirá integramente el período de privación de libertad cumplido por el condenado.",
+    "C": "No agravará la situación penal del condenado salvo que la sanción mínima eventualmente prevista por la legislación del Estado de cumplimiento para la/s infracción/es cometida/s sea superior a la impuesta.",
+    "D": "La situación penal del condenado quedará vinculada por la sanción mínima eventualmente prevista por la legislación del Estado de cumplimiento para la/s infracción/es cometidas."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 53,
+   "reserva": false,
+   "enunciado": "Conforme al artículo 601.2 de la LOPJ, la Comisión Permanente del Consejo General del Poder Judicial (CGPJ) estará compuesta por:",
+   "opciones": {
+    "A": "El/la Presidente/a del Tribunal Supremo y 7 vocales, 4 de los/as nombrados/as por el turno judicial y 3 de los/as designados/as por el turno de juristas de reconocida competencia.",
+    "B": "El/la Presidente/a del Tribunal Supremo y Presidente/a del CGPJ y 7 vocales, 3 de los/as nombrados/as por el turno judicial y 4 de los/as designados/as por el turno de juristas de reconocida competencia.",
+    "C": "El/la Presidente/a del Tribunal Supremo y Presidente/a del CGPJ y 5 vocales, 3 de los/as nombrados/as por el turno judicial y 2 de los/as designados/as por el turno de juristas de reconocida competencia.",
+    "D": "El/la Presidente/a del CGPJ y 5 vocales, 2 de los/as nombrados/as por el turno judicial y 3 de los/as designados/as por el turno de juristas de reconocida competencia."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 54,
+   "reserva": false,
+   "enunciado": "El reforzamiento en la modificación de la conducta humana:",
+   "opciones": {
+    "A": "Implica retirar un estímulo positivo para reducir la frecuencia de una conducta.",
+    "B": "Se usa exclusivamente para eliminar conductas agresivas o antisociales.",
+    "C": "Es una estrategia para aumentar la frecuencia de una conducta mediante la introducción de un estímulo positivo o la retirada de un estímulo negativo tras la conducta.",
+    "D": "Consiste en aplicar una consecuencia negativa para reducir la aparición de una conducta indeseada."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 55,
+   "reserva": false,
+   "enunciado": "Según el artículo 29 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público (en adelante, TREBEP), las cantidades destinadas a financiar aportaciones a planes de pensiones o contratos de seguros tendrán a todos los efectos la consideración de:",
+   "opciones": {
+    "A": "Indemnización.",
+    "B": "Retribución en especie.",
+    "C": "Retribución complementaria.",
+    "D": "Retribución diferida."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 56,
+   "reserva": false,
+   "enunciado": "En relación a la organización y funcionamiento de los órganos municipales, según el artículo 130 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, NO forman parte de los órganos directivos municipales:",
+   "opciones": {
+    "A": "El/la titular de la asesoría jurídica.",
+    "B": "El/la interventor/a general municipal.",
+    "C": "Los miembros de la Junta de Gobierno Local.",
+    "D": "Los/as coordinadores/as generales de cada área o concejalía."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 57,
+   "reserva": false,
+   "enunciado": "El artículo 20.4 del Código Penal, contempla la legítima defensa disponiendo que:",
+   "opciones": {
+    "A": "Se reputará agresión ilegítima el ataque a los bienes, aunque no constituya delito, siempre que los ponga en grave peligro de deterioro o pérdida inminentes.",
+    "B": "La situación de necesidad no debe haber sido provocada intencionadamente por el sujeto que se defiende.",
+    "C": "La persona que se defiende no debe tener, por su oficio o cargo, obligación de sacrificarse.",
+    "D": "Debe concurrir falta de provocación suficiente por parte del defensor."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 58,
+   "reserva": false,
+   "enunciado": "Señale la respuesta INCORRECTA. En relación con las prestaciones de la Administración Penitenciaria:",
+   "opciones": {
+    "A": "En el momento de la excarcelación de la persona reclusa, si esta careciese de medios económicos, se le facilitarán los necesarios para llegar a su residencia y subvenir a sus primeros gastos.",
+    "B": "Los/as Trabajadores/as Sociales, que prestan sus servicios en el interior y en el exterior del centro penitenciario indistintamente, atenderán las solicitudes que les formulen los/as internos/as, los/as liberados/as condicionales adscritos/as al establecimiento y las familias de unos/as y de otros/as.",
+    "C": "Por la Dirección del centro penitenciario se regulará el funcionamiento de los servicios sociales penitenciarios y sus relaciones con la Junta de Tratamiento.",
+    "D": "La asistencia sanitaria tendrá carácter integral y estará orientada tanto a la prevención como a la curación y la rehabilitación. Especial atención merecerá la prevención de las enfermedades transmisibles."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 59,
+   "reserva": false,
+   "enunciado": "Señale la opción INCORRECTA. En relación a la representación del Parlamento Europeo, el artículo 14 del Tratado de la Unión Europea refiere que:",
+   "opciones": {
+    "A": "El Parlamento Europeo estará compuesto por representantes de los/as ciudadanos/as de la Unión.",
+    "B": "El número de representantes no excederá de setecientos cincuenta, más el/la Presidente/a.",
+    "C": "La representación de los/as ciudadanos/as será decrecientemente proporcional, con un mínimo de seis diputados/as por Estado miembro.",
+    "D": "No se asignará a ningún Estado miembro más de setenta y seis escaños."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 60,
+   "reserva": false,
+   "enunciado": "Una vez firme la sentencia que resuelve un recurso de casación en materia penal:",
+   "opciones": {
+    "A": "No cabe ninguna posibilidad de impugnación.",
+    "B": "Puede interponerse recurso de casación por infracción de ley, siempre que el anterior haya resuelto uno por quebrantamiento de forma.",
+    "C": "No cabe ninguna posibilidad de impugnación ordinaria.",
+    "D": "Cabe recurso de inconstitucionalidad."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 61,
+   "reserva": false,
+   "enunciado": "Conforme al artículo 45.4 del Reglamento Penitenciario, la duración de las comunicaciones íntimas, salvo que razones de orden o de seguridad del establecimiento lo impidan, NO será:",
+   "opciones": {
+    "A": "Superior a tres horas ni inferior a una.",
+    "B": "Superior a cuatro horas ni inferior a una.",
+    "C": "Superior a tres horas ni inferior a dos.",
+    "D": "Superior a cuatro horas ni inferior a dos."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 62,
+   "reserva": false,
+   "enunciado": "Según el artículo 33 de la LPACAP, respecto a la tramitación de urgencia del procedimiento:",
+   "opciones": {
+    "A": "Cuando razones de interés público lo aconsejen solo se podrá acordar de oficio.",
+    "B": "Supone reducir los plazos del procedimiento a la mitad, salvo los relativos a la presentación de solicitudes, pruebas y alegaciones.",
+    "C": "El recurso contra el acuerdo que la declare deberá presentarse durante los siguientes tres días hábiles a la notificación.",
+    "D": "No cabrá recurso alguno contra el acuerdo que la declare, sin perjuicio del procedente contra la resolución que ponga fin al procedimiento."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 63,
+   "reserva": false,
+   "enunciado": "Conforme al artículo 97 del Reglamento Penitenciario, el plazo máximo para que el/la Juez/a de Vigilancia Penitenciaria reciba el contenido literal del acuerdo y los informes relativos en que se fundamenta la aplicación del régimen cerrado en el caso de internos/as preventivos/as, es de:",
+   "opciones": {
+    "A": "Veinticuatro horas.",
+    "B": "Dos días.",
+    "C": "Setenta y dos horas.",
+    "D": "Cinco días."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 64,
+   "reserva": false,
+   "enunciado": "Atendiendo al artículo 803 de la Ley de Enjuiciamiento Criminal, frente a la sentencia dictada por el/la Juez/a de lo Penal en el procedimiento para el enjuiciamiento rápido de determinados delitos, podrá interponerse recurso de apelación en un plazo de:",
+   "opciones": {
+    "A": "Tres días para presentar el apelante el escrito de formalización.",
+    "B": "Cinco días para presentar el apelante el escrito de formalización.",
+    "C": "Tres días para presentar el escrito de alegaciones las demás partes.",
+    "D": "Siete días para presentar el escrito de alegaciones las demás partes."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 65,
+   "reserva": false,
+   "enunciado": "Según el artículo 94 del Reglamento Penitenciario, las distintas actividades culturales, deportivas, recreativas o formativas, laborales u ocupacionales:",
+   "opciones": {
+    "A": "Las programará el Equipo Técnico y se someterán a la aprobación del Centro Directivo.",
+    "B": "Las programará el Consejo de Dirección, previo informe preceptivo de la Junta de Tratamiento.",
+    "C": "Las programará la Junta de Tratamiento y se someterán a la aprobación del Consejo de Dirección.",
+    "D": "Las aprobará la Junta de Tratamiento, previo informe del Equipo Técnico."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 66,
+   "reserva": false,
+   "enunciado": "El Organismo Autónomo Trabajo Penitenciario y Formación para el Empleo se transforma en Entidad Estatal de Derecho Público por:",
+   "opciones": {
+    "A": "Ley 22/2013, de 23 de diciembre, de Presupuestos Generales del Estado para el año 2014.",
+    "B": "Ley 36/2014 de 26 de diciembre, de Presupuestos Generales del Estado para el año 2015.",
+    "C": "Ley 17/2012, de 27 de diciembre, de Presupuestos Generales del Estado para el año 2013.",
+    "D": "Ley 48/2015, de 29 de octubre, de Presupuestos Generales del Estado para el año 2016."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 67,
+   "reserva": false,
+   "enunciado": "Señale la respuesta INCORRECTA. Según el artículo 109 del Reglamento Penitenciario, corresponde a la Central Penitenciaria de Observación:",
+   "opciones": {
+    "A": "Completar la labor de los Equipos Técnicos de los establecimientos en sus tareas específicas.",
+    "B": "Realizar una labor de investigación criminológica.",
+    "C": "Revisar las tareas de observación y clasificación realizadas por los Equipos Técnicos de los establecimientos.",
+    "D": "Participar en las tareas docentes y de formación de funcionarios/as."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 68,
+   "reserva": false,
+   "enunciado": "Conforme dispone el artículo 70 del Código Penal, la pena inferior en grado a la de prisión permanente revisable es:",
+   "opciones": {
+    "A": "La pena prisión de treinta a cuarenta años.",
+    "B": "La pena prisión de veinticinco a treinta años.",
+    "C": "La pena de prisión de veinte a treinta años.",
+    "D": "La pena de prisión de veinticinco a treinta y cinco años."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 69,
+   "reserva": false,
+   "enunciado": "Según el artículo 131 del Reglamento Penitenciario, la participación de internos/as, profesionales del centro penitenciario y colaboradores/as sociales del exterior en las actividades socioculturales, debe ser coordinada por:",
+   "opciones": {
+    "A": "El/la Subdirector/a de Seguridad.",
+    "B": "Los/as Monitores/as Ocupacionales.",
+    "C": "La Junta de Tratamiento.",
+    "D": "Los/as Coordinadores/as de Formación de la Entidad Estatal de Derecho Público Trabajo Penitenciario y Formación para el Empleo."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 70,
+   "reserva": false,
+   "enunciado": "En el sistema de clasificación profesional establecido en el artículo 7 del IV Convenio colectivo único para el personal laboral de la Administración del Estado, el grupo profesional:",
+   "opciones": {
+    "A": "Agrupa unitariamente las aptitudes profesionales, las titulaciones y el contenido general de la prestación laboral que se corresponde con las mismas.",
+    "B": "Agrupa el conjunto de titulaciones, cualificaciones, profesiones, oficios y ocupaciones, atendiendo a criterios de afinidad de la competencia profesional.",
+    "C": "Es el conjunto de tareas, funciones y actividades propias de un puesto y que constituyen las obligaciones concretas con las que debe cumplir el trabajador o trabajadora que lo desempeña.",
+    "D": "Determina el contenido concreto de la prestación laboral y establece el perfil profesional de cada puesto, agrupando los contenidos, las competencias profesionales y las especificaciones técnicas que responden a un conjunto de actividades de trabajo enmarcadas en una fase del proceso de producción."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 71,
+   "reserva": false,
+   "enunciado": "El artículo 45 del Reglamento Penitenciario, establece que, previa solicitud del/la interesado/a, se concederán visitas de convivencia a los/as internos/as con su cónyuge o persona ligada por semejante relación de afectividad e hijos/as que no superen los diez años y su duración máxima será de:",
+   "opciones": {
+    "A": "Cuatro horas.",
+    "B": "Tres horas.",
+    "C": "Seis horas.",
+    "D": "Cinco horas."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 72,
+   "reserva": false,
+   "enunciado": "Según el TREBEP, son materias excluidas de la obligatoriedad de negociación en relación con las competencias de cada Administración Pública:",
+   "opciones": {
+    "A": "Las normas que fijen los criterios y mecanismos generales en materia de evaluación del desempeño.",
+    "B": "La regulación y determinación concreta, en cada caso, de los sistemas, criterios, órganos y procedimientos de acceso al empleo público y la promoción profesional.",
+    "C": "Las normas que fijen los criterios generales en materia de acceso, carrera, provisión, sistemas de clasificación de puestos de trabajo y planes e instrumentos de planificación de recursos humanos.",
+    "D": "Los criterios generales sobre ofertas de empleo público."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 73,
+   "reserva": false,
+   "enunciado": "Según el artículo 15 del Real Decreto 782/2001, para la determinación de la retribución a percibir por los/as internos/as trabajadores/as se tomará como referencia:",
+   "opciones": {
+    "A": "El salario mínimo interprofesional vigente, de tal manera que el salario resultante se fijará proporcionalmente al número de horas realmente trabajadas y al rendimiento conseguido por el/la trabajador/a.",
+    "B": "El rendimiento conseguido por el/la trabajador/a, de tal manera que el salario resultante se fijará proporcionalmente al salario mínimo interprofesional vigente y al número de horas realmente trabajadas.",
+    "C": "El número de horas realmente trabajadas, de tal manera que el salario resultante se fijará proporcionalmente al salario mínimo interprofesional vigente y al rendimiento conseguido por el trabajador/a.",
+    "D": "El número de horas realmente trabajadas, de tal manera que el salario resultante se fijará proporcionalmente al salario mínimo interprofesional vigente y al rendimiento normal de la actividad."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 74,
+   "reserva": false,
+   "enunciado": "De acuerdo con lo establecido en el Capítulo III del Título XXI del Libro II del Código Penal, la autoridad judicial que procesare a un miembro de las Cortes Generales sin los requisitos establecidos por la legislación vigente, comete un delito:",
+   "opciones": {
+    "A": "De prevaricación.",
+    "B": "De obstrucción a la Justicia.",
+    "C": "Contra las Instituciones del Estado.",
+    "D": "Contra la Administración de Justicia."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 75,
+   "reserva": false,
+   "enunciado": "Conforme a lo establecido en el artículo 157 del Reglamento Penitenciario, cuando antes de iniciarse el disfrute de un permiso ordinario o extraordinario se produzcan hechos que modifiquen las circunstancias que propiciaron su concesión:",
+   "opciones": {
+    "A": "La Dirección deberá suspender motivadamente con carácter provisional el permiso, poniéndose en conocimiento del/la Juez/a de Vigilancia Penitenciaria la suspensión para que resuelva lo que proceda.",
+    "B": "La Dirección podrá suspender motivadamente con carácter provisional el permiso, poniéndose en conocimiento de la Autoridad administrativa o judicial competente la suspensión para que resuelva lo que proceda.",
+    "C": "La Dirección deberá suspender motivadamente con carácter provisional el permiso, poniéndose en conocimiento del Centro Directivo la suspensión para que resuelva lo que proceda.",
+    "D": "La Dirección podrá suspender motivadamente con carácter provisional el permiso, poniéndose en conocimiento de la Junta de Tratamiento la suspensión para que resuelva lo que proceda."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 76,
+   "reserva": false,
+   "enunciado": "Señale la respuesta INCORRECTA. Conforme al Real Decreto 2669/1998, de 11 de diciembre, por el que se aprueba el procedimiento a seguir en materia de rehabilitación de los funcionarios públicos en el ámbito de la Administración General del Estado, si tras la pérdida de la condición de funcionario/a por condena a pena principal o accesoria de inhabilitación absoluta o especial, se solicitase la rehabilitación excepcional:",
+   "opciones": {
+    "A": "Deberá haberse extinguido completamente la responsabilidad penal y civil subsidiaria.",
+    "B": "Deberá recabarse informe de los/as titulares de los órganos administrativos en los que el/la funcionario/a prestó sus servicios.",
+    "C": "En todo caso, será potestativo en el procedimiento el informe de la Subsecretaría del Departamento que declaró la pérdida de la condición de funcionario.",
+    "D": "El plazo máximo para resolver el procedimiento será de seis meses."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 77,
+   "reserva": false,
+   "enunciado": "Conforme establece al artículo 233 del Reglamento Penitenciario, instigar a otros reclusos a motines, plantes o desórdenes colectivos, sin conseguir ser secundados por éstos, podrá ser castigado con:",
+   "opciones": {
+    "A": "Sanción de aislamiento en celda de seis a catorce días de duración, siempre que se haya manifestado una evidente agresividad o violencia por parte del interno o cuando éste reiterada y gravemente altere la normal convivencia del Centro.",
+    "B": "Sanción de aislamiento en celda de lunes a viernes por tiempo igual o inferior a cinco días, siempre que se haya manifestado una evidente agresividad o violencia por parte del interno o cuando éste reiterada y gravemente altere la normal convivencia del Centro.",
+    "C": "Sanción de aislamiento de hasta siete fines de semana.",
+    "D": "Sanción de privación de paseos y actos recreativos comunes de hasta tres días de duración."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 78,
+   "reserva": false,
+   "enunciado": "Según lo que se establece en la Disposición Adicional duodécima de la Ley de Contratos, los plazos establecidos por días en dicha ley, se entenderán referidos a días:",
+   "opciones": {
+    "A": "Hábiles, salvo que en la misma se indique expresamente que solo deben computarse los días naturales.",
+    "B": "Naturales, excepto en los casos de acuerdo expreso entre las partes para entenderlos referidos a días hábiles.",
+    "C": "Hábiles, excepto en los casos de acuerdo expreso entre las partes para entenderlos referidos a días naturales.",
+    "D": "Naturales, salvo que en la misma se indique expresamente que solo deben computarse los días hábiles."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 79,
+   "reserva": false,
+   "enunciado": "Conforme establece el artículo 76 de la LOGP, es competencia del/la Juez/a de Vigilancia Penitenciaria autorizar los permisos de salida:",
+   "opciones": {
+    "A": "Cuya duración sea superior a dos días para los/as clasificados/as en tercer grado.",
+    "B": "Cuya duración sea superior a dos días, excepto de los/as clasificados/as en tercer grado.",
+    "C": "Cualquiera que sea su duración y grado de tratamiento.",
+    "D": "Cualquiera que sea su duración, excepto de los/as clasificados/as en tercer grado."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 80,
+   "reserva": false,
+   "enunciado": "La Ley Orgánica 2/2024, de 1 de agosto, de representación paritaria y presencia equilibrada de mujeres y hombres, introduce un nuevo artículo, 55 bis, en la LRJSP, que dispone que las personas titulares de las Secretarías de Estado y de los órganos directivos de la Administración General del Estado se nombrarán atendiendo al principio de representación equilibrada, de tal manera que las personas de cada sexo no superen:",
+   "opciones": {
+    "A": "El cincuenta por ciento ni sean menos del cuarenta por ciento en el ámbito de cada departamento ministerial.",
+    "B": "El cuarenta por ciento ni sean menos del treinta por ciento en el ámbito de cada departamento ministerial.",
+    "C": "El sesenta por ciento ni sean menos del cuarenta por ciento en el ámbito de cada departamento ministerial.",
+    "D": "El sesenta por ciento ni sean menos del cincuenta por ciento en el ámbito de cada departamento ministerial."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 81,
+   "reserva": false,
+   "enunciado": "Conforme establece el artículo 265 del Reglamento Penitenciario, en los Hospitales Psiquiátricos Penitenciarios existirán:",
+   "opciones": {
+    "A": "Consejo de Dirección, Junta de Tratamiento, Comisión Disciplinaria y Junta Económico-Administrativa.",
+    "B": "Sólo Consejo de Dirección, Comisión Disciplinaria y Junta Económico-Administrativa.",
+    "C": "Consejo de Dirección, Junta de Tratamiento, Equipos Multidisciplinares y Junta Económico-Administrativa.",
+    "D": "Sólo Consejo de Dirección, Junta Económico-Administrativa y los Equipos Multidisciplinares necesarios."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 82,
+   "reserva": false,
+   "enunciado": "La técnica de evaluación de la conducta humana que se considera más efectiva para observar comportamientos en situaciones reales y no estructuradas es:",
+   "opciones": {
+    "A": "Prueba psicotécnica.",
+    "B": "Autoinforme.",
+    "C": "Observación naturalista.",
+    "D": "Prueba proyectiva."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 83,
+   "reserva": false,
+   "enunciado": "En la declaración de lesividad de actos anulables:",
+   "opciones": {
+    "A": "Se producirá la caducidad transcurrido el plazo de seis meses desde la suspensión del procedimiento sin que se hubiera declarado la lesividad.",
+    "B": "Se producirá la caducidad transcurrido el plazo de seis meses desde la finalización del procedimiento sin que se hubiera declarado la lesividad.",
+    "C": "Se producirá la caducidad transcurrido el plazo de seis meses desde la iniciación del procedimiento sin que se hubiera declarado la lesividad.",
+    "D": "Podrá adoptarse una vez transcurridos cuatro años desde que se dictó el acto administrativo y exigirá la previa audiencia de cuantos/as aparezcan como interesados/as en el mismo, en los términos establecidos por el artículo 82."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 84,
+   "reserva": false,
+   "enunciado": "Señale la respuesta INCORRECTA. El artículo 24.1 del Código Penal atribuye explícitamente la condición de autoridad a:",
+   "opciones": {
+    "A": "Los funcionarios del Ministerio Fiscal y del Defensor del Pueblo.",
+    "B": "Los miembros del Parlamento Europeo.",
+    "C": "Los Fiscales de la Fiscalía Europea.",
+    "D": "Los miembros de las Asambleas Legislativas de las Comunidades Autónomas."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 85,
+   "reserva": false,
+   "enunciado": "A tenor de lo dispuesto en el artículo 988 de la Ley de Enjuiciamiento Criminal, el órgano encargado de fijar el límite del cumplimiento de las penas impuestas, cuando el culpable de varias infracciones penales haya sido condenado en distintos procesos por hechos que pudieron ser objeto de uno solo, es:",
+   "opciones": {
+    "A": "El Juez o Tribunal que hubiera impuesto la pena más grave, de oficio, a instancia del Ministerio Fiscal o del condenado.",
+    "B": "El Juez de Vigilancia Penitenciaria de la jurisdicción donde se encuentre cumpliendo el condenado.",
+    "C": "El Juez o Tribunal que hubiera dictado la última sentencia, de oficio, a instancia del Ministerio Fiscal o del condenado.",
+    "D": "Cualquier Juez o Tribunal que hubiera dictado alguna de las sentencias, de oficio o instancia del condenado, informando al Juez de Vigilancia Penitenciaria de la jurisdicción donde se encuentre cumpliendo el condenado."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 86,
+   "reserva": false,
+   "enunciado": "Señale la respuesta INCORRECTA. Los procedimientos de naturaleza sancionadora previstos en el artículo 63 de la LPACAP:",
+   "opciones": {
+    "A": "Se iniciarán siempre de oficio por acuerdo del órgano competente.",
+    "B": "Se establecerá la debida separación entre la fase instructora y la sancionadora, que se encomendará a órganos distintos.",
+    "C": "En ningún caso se podrá imponer una sanción sin que se haya tramitado el oportuno procedimiento.",
+    "D": "Se podrán iniciar nuevos procedimientos de carácter sancionador por hechos o conductas tipificadas como infracciones en cuya comisión el infractor persista de forma continuada, con independencia de que haya recaído o no una primera resolución sancionadora con carácter ejecutivo."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 87,
+   "reserva": false,
+   "enunciado": "El artículo 4 del Reglamento Penitenciario determina que es un derecho de los/las internos/as:",
+   "opciones": {
+    "A": "Colaborar activamente en la consecución de una convivencia ordenada dentro del centro.",
+    "B": "Recibir información personal y actualizada de su situación procesal y penitenciaria.",
+    "C": "Disponer de libros, periódicos y revistas de libre circulación en el exterior, con las limitaciones que aconseje el/la Juez/a de Vigilancia Penitenciaria.",
+    "D": "Participar en la organización del horario y de las actividades de orden educativo, recreativo, religioso, laboral, cultural o deportivo, así como en la elaboración de las normas de régimen interior."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 88,
+   "reserva": false,
+   "enunciado": "Según el artículo 27.1 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria (en adelante, Ley General Presupuestaria), la gestión del sector público estatal está sometida al régimen:",
+   "opciones": {
+    "A": "De presupuesto limitativo aprobado por las Cortes Generales y enmarcado en los límites de un escenario anual.",
+    "B": "De presupuesto anual aprobado por las Cortes Generales y enmarcado en los límites de un escenario plurianual.",
+    "C": "De presupuesto estimativo aprobado por las Cortes Generales y enmarcado en los límites de un escenario plurianual.",
+    "D": "De presupuesto plurianual aprobado por las Cortes Generales y enmarcado en los límites de un escenario anual."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 89,
+   "reserva": false,
+   "enunciado": "Señale la opción INCORRECTA. En relación a los Servicios de Gestión de Penas y Medidas Alternativas, el Real Decreto 840/2011 dispone que:",
+   "opciones": {
+    "A": "Son unidades administrativas multidisciplinares dependientes de la Administración Penitenciaria, que tienen encomendada la tarea de ejecución de las medidas y penas alternativas a la privación de libertad.",
+    "B": "Efectuarán el control de las condiciones fijadas en el plan de intervención y seguimiento durante el período de suspensión de la ejecución de penas privativas de libertad.",
+    "C": "Una vez cumplido el plan de ejecución de la pena de trabajos en beneficio de la comunidad, informarán de tal extremo al/la Juez/a de Vigilancia Penitenciaria y al órgano jurisdiccional competente para la ejecución.",
+    "D": "Informarán al/la Juez/a de Vigilancia Penitenciaria cuando una persona sometida a la pena de localización permanente en establecimiento penitenciario no respete las normas de régimen interior."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 90,
+   "reserva": false,
+   "enunciado": "El artículo 172.1 del Código Penal, tipifica el delito de coacciones como:",
+   "opciones": {
+    "A": "El que, sin estar legítimamente autorizado, impidiere a otro con violencia hacer lo que la ley no prohíbe, o le compeliere a efectuar lo que no quiere, sea justo o injusto.",
+    "B": "El que, estando legítimamente autorizado, impidiere a otro con violencia hacer lo que la ley no prohíbe, o le compeliere a efectuar lo que no quiere, sea justo o injusto.",
+    "C": "El que, estando legítimamente autorizado, impidiere a otro con o sin violencia hacer lo que la ley no prohíbe, o le compeliere a efectuar lo que no quiere, sea justo o injusto.",
+    "D": "El que, sin estar legítimamente autorizado, impidiere a otro con o sin violencia hacer lo que la ley no prohíbe, o le compeliere a efectuar lo que no quiere, cuando ello sea injusto."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 91,
+   "reserva": false,
+   "enunciado": "Conforme a lo dispuesto en el artículo 3 de la Orden del Ministerio de Relaciones con las Cortes y de la Secretaría del Gobierno, de 30 de julio de 1992, sobre instrucciones para la confección de nóminas, un/a perceptor/a causará baja en nómina:",
+   "opciones": {
+    "A": "Por pase del servicio activo a excedencia forzosa por supresión del puesto de trabajo o alteración de su contenido.",
+    "B": "Por cambio de puesto de trabajo.",
+    "C": "Por la obtención de licencias parcialmente retribuidas.",
+    "D": "Por reducción de jornada de trabajo."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 92,
+   "reserva": false,
+   "enunciado": "Señale la respuesta INCORRECTA. De acuerdo con lo establecido en el Título XIX del Libro II del Código Penal, comete cohecho la autoridad o funcionario público que:",
+   "opciones": {
+    "A": "En provecho de un tercero aceptare una promesa para retrasar injustificadamente un acto que debiere practicar en el ejercicio de su cargo.",
+    "B": "En provecho propio admitiere por persona interpuesta un regalo que le fuere ofrecido en consideración a su función.",
+    "C": "Influyere en otro funcionario público, prevaliéndose de su relación jerárquica con éste, para conseguir una resolución que le pueda generar directamente un beneficio económico para sí.",
+    "D": "En provecho de un tercero solicitare dádiva para realizar en el ejercicio de su cargo un acto contrario a los deberes inherentes al mismo."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 93,
+   "reserva": false,
+   "enunciado": "Conforme al artículo 16.5 de la Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional, las vacantes que se produzcan en dicho Tribunal por causas distintas a las de la expiración del periodo para el que se hicieron los nombramientos serán cubiertas con arreglo:",
+   "opciones": {
+    "A": "Al mismo procedimiento utilizado para la designación del/la Magistrado/a que hubiese causado vacante y por un periodo de nueve años.",
+    "B": "A cualquiera de los procedimientos utilizados para la designación de los/as Magistrados/as que lo integran.",
+    "C": "Al mismo procedimiento utilizado para la designación del/la Magistrado/a que hubiese causado vacante y por el tiempo que a éste/a le restase.",
+    "D": "A cualquiera de los procedimientos utilizados para la designación del/la Magistrado/a que hubiese causado vacante y por un periodo mínimo de tres años."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 94,
+   "reserva": false,
+   "enunciado": "En relación a la figura del/la Defensor/a del Pueblo:",
+   "opciones": {
+    "A": "Su condición es incompatible con todo mandato representativo.",
+    "B": "Cesará en su cargo por haber sido condenado/a mediante sentencia firme por delito doloso o culposo.",
+    "C": "Podrá ser procesado/a o inculpado/a, correspondiendo la decisión a la Sala de lo Penal de la Audiencia Nacional.",
+    "D": "En caso de incompatibilidad sobrevenida una vez haya tomado posesión en el cargo, se entenderá que renuncia a la actividad incompatible."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 95,
+   "reserva": false,
+   "enunciado": "Señale la respuesta INCORRECTA. Según lo establecido en el artículo 4.3 del Reglamento Penitenciario, en el ejercicio de derechos mediante el uso de las tecnologías de la información y comunicación, se deberán respetar:",
+   "opciones": {
+    "A": "Los principios vigentes en cada momento en materia de seguridad digital.",
+    "B": "Los principios vigentes en cada momento en materia de comunicación audiovisual.",
+    "C": "Los principios vigentes en cada momento en materia de protección de datos.",
+    "D": "Las normas de régimen interior del centro penitenciario."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 96,
+   "reserva": false,
+   "enunciado": "Según el artículo 25 del Código Penal se entenderá por «persona con discapacidad necesitada de especial protección»:",
+   "opciones": {
+    "A": "Aquella persona con discapacidad que, tenga o no judicialmente modificada su capacidad de obrar, requiera de asistencia o apoyo para el ejercicio de su capacidad jurídica y para la toma de decisiones a causa de sus deficiencias intelectuales o mentales de carácter permanente.",
+    "B": "Aquella persona con discapacidad que necesariamente tenga modificada su capacidad de obrar, aunque no requiera de asistencia o apoyo para el ejercicio de su capacidad jurídica y para la toma de decisiones a causa de sus deficiencias sensoriales o mentales de carácter temporal.",
+    "C": "Aquella persona con discapacidad que tenga judicialmente modificada su capacidad de obrar, requiera de asistencia o apoyo para el ejercicio de su capacidad jurídica y para la toma de decisiones a causa de sus deficiencias físicas de carácter permanente.",
+    "D": "Aquella situación en que se encuentra una persona con deficiencias físicas, mentales, intelectuales o sensoriales de carácter permanente que, al interactuar con diversas barreras, puedan limitar o impedir su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 97,
+   "reserva": false,
+   "enunciado": "De acuerdo con el artículo 43 de la Ley General Presupuestaria, en el presupuesto del Estado, los créditos extraordinarios que se concedan durante el ejercicio se especificarán:",
+   "opciones": {
+    "A": "Al nivel que corresponda conforme a su concreta clasificación económica.",
+    "B": "A nivel de artículo.",
+    "C": "A nivel de capítulo.",
+    "D": "A nivel de concepto."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 98,
+   "reserva": false,
+   "enunciado": "El artículo 21.2 de la LOGP, establece que:",
+   "opciones": {
+    "A": "La Administración proporcionará a los/as internos/as una alimentación controlada por el/la Dietista, convenientemente preparada y que responda en cantidad y calidad a las normas dietéticas y de higiene, teniendo en cuenta su estado de salud y la naturaleza del trabajo.",
+    "B": "La Administración proporcionará a los/as internos/as una alimentación controlada por el servicio de alimentación, convenientemente preparada y que responda en cantidad y calidad a las normas dietéticas y de higiene, teniendo en cuenta su estado de salud, la naturaleza del trabajo y, en la medida de lo posible, sus convicciones filosóficas y religiosas.",
+    "C": "Los/as internos/as dispondrán, en circunstancias normales, de agua potable a todas las horas.",
+    "D": "La Administración proporcionará a los/as internos/as una alimentación controlada por el/la Médico/a, convenientemente preparada y que responda en cantidad y calidad a las normas dietéticas y de higiene, teniendo en cuenta su estado de salud, la naturaleza del trabajo y, prioritariamente, sus convicciones filosóficas y religiosas."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 99,
+   "reserva": false,
+   "enunciado": "La autoridad o funcionario público encargado de los servicios de telecomunicación que supusiere o falsificare un despacho telegráfico u otro propio de dichos servicios, comete un delito:",
+   "opciones": {
+    "A": "De falsificación de los despachos transmitidos por los servicios de telecomunicación.",
+    "B": "Contra la Administración Pública.",
+    "C": "De falsificación de documentos privados.",
+    "D": "De usurpación de funciones públicas."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 100,
+   "reserva": false,
+   "enunciado": "Señale la opción INCORRECTA. En relación a las hojas de vicisitudes donde se realizan breves anotaciones o diligencias de los documentos o escritos que componen el expediente del/la interno/a:",
+   "opciones": {
+    "A": "Las hojas de vicisitudes penadas son de color amarillo y, entre otras, recogen anotaciones relativas a acumulación de procedimientos y cambios de autoridad.",
+    "B": "Las hojas de vicisitudes penitenciarias son de color azul y, entre otras, recogen anotaciones relativas a órdenes de traslado.",
+    "C": "Las hojas de vicisitudes preventivas son de color rosa y, entre otras, recogen anotaciones relativas a citaciones a diligencias y juicios.",
+    "D": "Las hojas de vicisitudes penitenciarias son de color azul y, entre otras, recogen anotaciones relativas a sanciones disciplinarias."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 101,
+   "reserva": false,
+   "enunciado": "Conforme a lo dispuesto en el artículo 46 del Reglamento Penitenciario, las cartas expedidas por los/as internos/as cuyo peso exceda de lo normal e induzcan a sospecha:",
+   "opciones": {
+    "A": "Se abrirán en presencia del/la destinatario/a a fin de comprobar que no contienen objetos prohibidos.",
+    "B": "Se depositarán en sobre abierto donde conste siempre el nombre y los apellidos del/la remitente y se registrará en el Libro correspondiente, salvo en los supuestos de intervención.",
+    "C": "Podrán ser devueltas al remitente por el/la funcionario/a encargado/a del registro.",
+    "D": "Deberán ser intervenidas mediante resolución motivada del Director/a del centro."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 102,
+   "reserva": false,
+   "enunciado": "Conforme a los artículos 148 y 149 de la Constitución Española, las Comunidades Autónomas que han asumido las competencias en materia de legislación penitenciaria son:",
+   "opciones": {
+    "A": "La Generalidad de Cataluña.",
+    "B": "El País Vasco y la Generalidad de Cataluña.",
+    "C": "El País Vasco, la Generalidad de Cataluña y la Comunidad Foral de Navarra.",
+    "D": "Ninguna, por ser competencia exclusiva del Estado."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 103,
+   "reserva": false,
+   "enunciado": "De acuerdo con el artículo 62 de la LOGP, uno de los principios fundamentales del tratamiento penitenciario es:",
+   "opciones": {
+    "A": "La generalización de métodos médicos y terapéuticos a la población reclusa.",
+    "B": "La individualización, basada, entre otros, en el uso de métodos médico-biológicos y psicológicos, según la personalidad del/la interno/a.",
+    "C": "La exclusividad de métodos educativos en función de la edad del/la penado/a.",
+    "D": "La dependencia de la duración de la pena en todos los tratamientos aplicados."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 104,
+   "reserva": false,
+   "enunciado": "Según el artículo 263 del Tratado de Funcionamiento de la Unión Europea, el Tribunal de Justicia de la Unión Europea:",
+   "opciones": {
+    "A": "No será competente para pronunciarse sobre los recursos interpuestos por el Tribunal de Cuentas, por el Banco Central Europeo o por el Comité Europeo de las Regiones.",
+    "B": "Controlará la legalidad de los actos legislativos, de los actos del Consejo, de la Comisión y del Banco Central Europeo que no sean recomendaciones o dictámenes.",
+    "C": "Controlará la legalidad de los actos del Parlamento Europeo y del Consejo de Europa destinados a producir efectos jurídicos frente a terceros.",
+    "D": "Será competente para pronunciarse sobre la legalidad de los actos de los órganos u organismos de la Unión, excepto aquellos destinados a producir efectos jurídicos frente a terceros."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 105,
+   "reserva": false,
+   "enunciado": "Entre los subtipos agravados del delito contra la salud pública del artículo 369 del Código Penal, NO se encuentra que:",
+   "opciones": {
+    "A": "Las sustancias tóxicas se faciliten a menores de 16 años, a disminuidos psíquicos y físicos o a personas sometidas a tratamiento de deshabituación o rehabilitación o que lo hayan estado.",
+    "B": "Fuere de notoria importancia la cantidad de las drogas tóxicas, estupefacientes o sustancias psicotrópicas objeto de las conductas.",
+    "C": "Los hechos tengan lugar en centros docentes, en centros, establecimientos o unidades militares, en establecimientos penitenciarios o en centros de deshabituación o rehabilitación, o en sus proximidades.",
+    "D": "El culpable participare en otras actividades organizadas o cuya ejecución se vea facilitada por la comisión del delito."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 106,
+   "reserva": false,
+   "enunciado": "La aprobación del plan de actuación de la Entidad Estatal de Derecho Público Trabajo Penitenciario y Formación para el Empleo, en coordinación con el de la Secretaría General de Instituciones Penitenciarias, es una atribución del:",
+   "opciones": {
+    "A": "Consejo de Administración de la Entidad.",
+    "B": "Presidente/a de la Entidad.",
+    "C": "Director/a-Gerente de la Entidad.",
+    "D": "Secretario/a General de Instituciones Penitenciarias."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 107,
+   "reserva": false,
+   "enunciado": "El artículo 64 del Real Decreto 364/1995, de 10 de marzo, por el que se aprueba el Reglamento General de ingreso del personal al servicio de la Administración General del Estado y de provisión de puestos de trabajo y promoción profesional de los Funcionarios Civiles de la Administración General del Estado, establece que podrán acordarse comisiones de servicios de carácter forzoso. Si dicha comisión implica cambio de residencia del funcionario/a, el cese y la toma de posesión deberán producirse en el plazo de:",
+   "opciones": {
+    "A": "Tres días.",
+    "B": "Ocho días.",
+    "C": "Quince días.",
+    "D": "Treinta días."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 108,
+   "reserva": false,
+   "enunciado": "De acuerdo con lo establecido en el capítulo IX del Título XIX del Libro II del Código Penal, el funcionario público que haga uso de un secreto del que tenga conocimiento por razón de su cargo, con ánimo de obtener un beneficio económico para un tercero, comete un delito de:",
+   "opciones": {
+    "A": "Tráfico de influencias.",
+    "B": "Revelación de secretos.",
+    "C": "Infidelidad en la custodia de documentos.",
+    "D": "Abuso en el ejercicio de su función."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 109,
+   "reserva": false,
+   "enunciado": "El Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, determina en su artículo 27 que, en el ámbito del empleo, las condiciones básicas de accesibilidad y no discriminación que las amparan:",
+   "opciones": {
+    "A": "Serán de aplicación con carácter principal respecto a lo previsto en la legislación laboral.",
+    "B": "Serán de aplicación con carácter supletorio respecto a lo previsto en la legislación laboral.",
+    "C": "No serán de aplicación, con carácter general, en el ámbito del empleo público.",
+    "D": "Serán de aplicación con carácter principal respecto a lo previsto en las leyes de función pública salvo en lo que pudiera afectar a la seguridad del Estado."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 110,
+   "reserva": false,
+   "enunciado": "Conforme establece la Disposición Final Primera de la LOGP, cuando los Cuerpos de Seguridad del Estado se responsabilicen de la dirección de un establecimiento penitenciario:",
+   "opciones": {
+    "A": "Asumirán todas las funciones del centro, excepto las actividades de tratamiento.",
+    "B": "Asumirán todas las funciones del centro, excepto las funciones asistenciales.",
+    "C": "Asumirán la dirección del establecimiento penitenciario en cuanto a custodia, vigilancia y restauración del orden.",
+    "D": "Asumirán la dirección del establecimiento penitenciario en cuanto a custodia, vigilancia, restauración del orden y el procedimiento administrativo en relación con las autoridades judiciales."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 111,
+   "reserva": false,
+   "enunciado": "Atendiendo a la literalidad del artículo sexto de la Ley Orgánica 6/1984, de 24 de mayo, reguladora del procedimiento de «Habeas Corpus», contra la resolución que adopte el Juez de Instrucción acordando la incoación del procedimiento:",
+   "opciones": {
+    "A": "Cabe recurso de reforma.",
+    "B": "Cabe recurso de apelación en un efecto.",
+    "C": "Cabe recurso de apelación en dos efectos.",
+    "D": "No cabe recurso alguno."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 112,
+   "reserva": false,
+   "enunciado": "Indique la respuesta INCORRECTA. Si un/a funcionario/a solicita la adscripción a un puesto de trabajo por motivos de salud o rehabilitación, se exige que:",
+   "opciones": {
+    "A": "Exista puesto vacante, aunque no sea de necesaria provisión.",
+    "B": "Presente informe previo del servicio médico oficial legalmente establecido.",
+    "C": "La persona solicitante cumpla los requisitos previstos en la Relación de puestos de trabajo.",
+    "D": "El nivel de complemento de destino y específico no sea superior al del puesto de origen."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 113,
+   "reserva": false,
+   "enunciado": "Según Albert Bandura, los cuatro componentes necesarios para el aprendizaje observacional son:",
+   "opciones": {
+    "A": "Atención, retención, reproducción y motivación.",
+    "B": "Atención, motivación, reproducción y recompensa.",
+    "C": "Atención, retención, comprensión y motivación.",
+    "D": "Atención, interés, comprensión y recompensa."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 114,
+   "reserva": false,
+   "enunciado": "Conforme establece el artículo 258 del Reglamento Penitenciario, la resistencia activa y grave al cumplimiento de las órdenes recibidas de autoridad o funcionario en ejercicio legítimo de sus atribuciones, prescribirá a:",
+   "opciones": {
+    "A": "Los dos años desde la fecha en que se hubiese cometido la infracción.",
+    "B": "Los tres años desde la fecha en que se hubiese cometido la infracción.",
+    "C": "Los tres años desde la fecha en que se hubiese castigado la infracción.",
+    "D": "Los dos años desde la fecha en que se hubiese castigado la infracción."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 115,
+   "reserva": false,
+   "enunciado": "De conformidad con el artículo 505.1 de la Ley de Enjuiciamiento Criminal, cuando el detenido fuere puesto a disposición del Juez que deba conocer de la causa, éste convocará a una audiencia en la que el Ministerio Fiscal o las partes acusadoras podrán interesar la prisión provisional del investigado o encausado, o su libertad provisional con fianza:",
+   "opciones": {
+    "A": "Siempre, en un plazo máximo de 72 horas desde la puesta del detenido a disposición judicial.",
+    "B": "Salvo que decretare su libertad provisional sin fianza.",
+    "C": "Siempre, en un plazo máximo de 48 horas desde la puesta del detenido a disposición judicial.",
+    "D": "Siempre, en un plazo máximo de 24 horas desde la puesta del detenido a disposición judicial si previamente se ha agotado el plazo máximo de detención."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 116,
+   "reserva": false,
+   "enunciado": "Según el artículo 323 del Reglamento Penitenciario de 1981, indicar a los visitantes las ventanillas de imposición de dinero y encargos, así como la de comunicaciones, es una función asignada a la Unidad de Servicio:",
+   "opciones": {
+    "A": "Departamento de Información al exterior.",
+    "B": "De Ingresos y salidas.",
+    "C": "De Accesos.",
+    "D": "Rastrillo. a N Ir A.."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 117,
+   "reserva": false,
+   "enunciado": "Señale la respuesta INCORRECTA. A tenor de lo dispuesto en el artículo 92 del Código Penal, en relación a la suspensión de la ejecución de la pena de prisión permanente revisable:",
+   "opciones": {
+    "A": "El Tribunal resolverá sobre la suspensión de la pena de prisión permanente revisable tras un procedimiento oral contradictorio en el que intervendrán el Ministerio Fiscal y el penado, asistido por su abogado.",
+    "B": "El plazo de suspensión se computará desde la fecha en la que el Tribunal determine la existencia de un pronóstico favorable de reinserción social, previa valoración de los informes de evolución remitidos por el Centro penitenciario.",
+    "C": "La suspensión de la ejecución tendrá una duración de cinco a diez años.",
+    "D": "Uno de los requisitos para la suspensión de la ejecución de la pena de prisión permanente revisable es que el penado haya cumplido veinticinco años de su condena, sin perjuicio de lo dispuesto en el artículo 78 bis de la misma norma para los casos regulados en el mismo."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 118,
+   "reserva": false,
+   "enunciado": "El artículo 3 del Reglamento Penitenciario establece que:",
+   "opciones": {
+    "A": "Los principios inspiradores del cumplimiento de las penas privativas de libertad son el principio de intervención mínima y el de flexibilidad.",
+    "B": "Los principios inspiradores del cumplimiento de las penas privativas de libertad son la presunción de inocencia y el principio de proporcionalidad.",
+    "C": "Los derechos de los/as internos/as no podrán ser restringidos en ningún caso.",
+    "D": "Los derechos de los/as internos/as sólo podrán ser restringidos cuando lo dispongan las leyes."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 119,
+   "reserva": false,
+   "enunciado": "Según el artículo 96 de la LPACAP, el plazo fijado para el trámite de alegaciones formuladas al inicio del procedimiento en la tramitación simplificada del procedimiento administrativo común, es de:",
+   "opciones": {
+    "A": "Diez días.",
+    "B": "Quince días.",
+    "C": "Tres días.",
+    "D": "Cinco días."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 120,
+   "reserva": false,
+   "enunciado": "De acuerdo con el artículo 295 del Reglamento Penitenciario, las altas o bajas de bienes muebles que se produzcan en un Establecimiento penitenciario se consignarán en el inventario por el órgano competente, por medio de:",
+   "opciones": {
+    "A": "Los albaranes de recogida o entrega correspondientes.",
+    "B": "Las actas de recepción o enajenación correspondientes.",
+    "C": "Las inscripciones en el libro de altas y bajas correspondientes.",
+    "D": "Las facturas de compra o venta correspondientes."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 121,
+   "reserva": true,
+   "enunciado": "A tenor de la Ley 23/2014, de 20 de noviembre, de reconocimiento mutuo de resoluciones penales en la Unión Europea, a la ejecución de la resolución de decomiso como instrumento de reconocimiento mutuo, le será de aplicación, en defecto de disposiciones específicas, el régimen jurídico previsto por:",
+   "opciones": {
+    "A": "Las disposiciones del Título I de dicha Ley.",
+    "B": "Los convenios internacionales vigentes en los que España sea parte.",
+    "C": "La Ley de Enjuiciamiento Criminal.",
+    "D": "El Código Penal."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 122,
+   "reserva": true,
+   "enunciado": "La Disposición Adicional decimosexta de la Ley de Contratos establece que las aplicaciones que se utilicen para efectuar las comunicaciones y notificaciones entre el órgano de contratación y el licitador o contratista deberán poder acreditar:",
+   "opciones": {
+    "A": "Lafecha de la firma de la documentación.",
+    "B": "La identidad del receptor de la misma.",
+    "C": "La integridad de su contenido.",
+    "D": "La aplicación informática que se ha utilizado para la comunicación."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 123,
+   "reserva": true,
+   "enunciado": "Señale la respuesta INCORRECTA. En el Código Penal, se corresponde con los delitos de usurpación de funciones públicas y de intrusismo la siguiente conducta:",
+   "opciones": {
+    "A": "El que ilegítimamente ejerciere actos propios de una autoridad o funcionario público atribuyéndose carácter oficial.",
+    "B": "El que sin estar autorizado usare pública e indebidamente uniforme, traje o insignia que le atribuyan carácter oficial.",
+    "C": "El que ejerciere actos propios de una profesión sin poseer el correspondiente título académico expedido o reconocido en España de acuerdo con la legislación vigente.",
+    "D": "La autoridad o funcionario público que, careciendo de atribuciones para ello, dictare una disposición general o suspendiere su ejecución."
+   },
+   "correcta": "D"
+  }
+ ],
+ "supuestos": [
+  {
+   "n": 1,
+   "caso": "J.A.L. es propietario de un perro, de nombre «Killer», que pertenece a la raza American Staffordshire Terrier, calificada como potencialmente peligrosa en el Decreto que en su Comunidad Autónoma regula la tenencia de este tipo de animales. Una mañana, J.A.L. llevaba al can suelto y sin bozal por un parque de su localidad de residencia, a sabiendas de que pertenecía a una raza de perros potencialmente peligrosos y que existía riesgo de que pudiera menoscabar la integridad física de las personas con las que se encontrara. Hacia las 11:45 horas, el perro corrió hacia R.E.B., de 6 años de edad, que, acompañada de sus abuelos, se encontraba jugando en la zona de columpios del mismo parque. El animal se abalanzó sobre ella y comenzó a morderle, mientras que una persona que se encontraba haciendo footing intentaba quitárselo de encima dándole golpes, sin llegar a conseguirlo. Llegó entonces al lugar J.A.L., que consiguió apartar al perro del cuerpo de R.E.B. Como consecuencia del ataque, R.E.B. sufrió una mordedura en el glúteo izquierdo, que le provocó extrusión de subcutáneo de 2 centímetros y erosión a nivel lumbar izquierdo. Tales menoscabos físicos necesitaron anestesia local y sutura quirúrgica para sanar, además de antibióticos, y tardaron en curar diez días, tres de los cuales la víctima estuvo impedida para realizar sus actividades habituales. A la víctima le ha quedado como secuela una cicatriz en palmo dérmico del glúteo izquierdo de 6 centímetros. El procedimiento penal incoado a raíz de los hechos relatados se dilató en exceso por motivos no imputables a J.A.L., llegando a estar paralizado, circunstancia que supuso un perjuicio personal para él, que se vio en la condición de investigado y acusado más tiempo del razonablemente necesario.",
+   "preguntas": [
+    {
+     "n": 1,
+     "enunciado": "En relación a los hechos referidos:",
+     "opciones": {
+      "A": "No correspondería instruir procedimiento penal alguno si los hechos hubiesen sido sancionados como infracción administrativa, en virtud de la normativa autonómica reguladora de la tenencia de animales peligrosos.",
+      "B": "No procedería instruir procedimiento penal alguno si no mediara denuncia del representante legal de R.E.B.",
+      "C": "En todo caso correspondería enjuiciar los hechos mediante el procedimiento de enjuiciamiento rápido de determinados delitos.",
+      "D": "Al tratarse de un delito cometido contra las personas y ser la víctima menor de edad, el enjuiciamiento correspondería al Tribunal del Jurado."
+     },
+     "correcta": "B"
+    },
+    {
+     "n": 2,
+     "enunciado": "Si J.A.L. fuera declarado responsable criminalmente de un delito de lesiones por imprudencia grave, ¿qué pena le correspondería?",
+     "opciones": {
+      "A": "Prisión de tres a seis meses o multa de seis a dieciocho meses.",
+      "B": "Prisión de uno a tres años.",
+      "C": "Prisión de seis meses a dos años.",
+      "D": "Prisión de tres a seis meses y multa de seis a dieciocho meses."
+     },
+     "correcta": "A"
+    },
+    {
+     "n": 3,
+     "enunciado": "Si J.A.L. hubiese sido declarado responsable criminalmente de un delito de lesiones por imprudencia menos grave, ¿qué pena le correspondería?",
+     "opciones": {
+      "A": "Multa de uno a dos meses.",
+      "B": "Multa de tres a doce meses.",
+      "C": "Prisión de tres a seis meses o multa de seis a dieciocho meses.",
+      "D": "Multa de seis a dieciocho meses."
+     },
+     "correcta": "A"
+    },
+    {
+     "n": 4,
+     "enunciado": "Si se apreciase la existencia de la atenuante de dilaciones indebidas, sin que concurriese ninguna otra circunstancia modificativa de la responsabilidad criminal, ¿qué pena le correspondería a J.A.L.?",
+     "opciones": {
+      "A": "La prevista para el delito cometido en su mitad inferior.",
+      "B": "La pena inferior en uno o dos grados a la prevista para el delito cometido.",
+      "C": "La pena inferior en un grado a la prevista para el delito cometido.",
+      "D": "La que aplique el Juez o Tribunal según su prudente arbitrio."
+     },
+     "correcta": "D"
+    },
+    {
+     "n": 5,
+     "enunciado": "En consideración a la minoría de edad de R.E.B., ¿se podría imponer a J.A.L., además de otras penas que pudieran corresponder, la pena de inhabilitación especial para cualquier profesión, oficio u otras actividades, sean o no retribuidos, que conlleve contacto regular y directo con personas menores de edad?",
+     "opciones": {
+      "A": "Sí, por un tiempo superior entre tres y cinco años al de la duración de la pena de privación de libertad impuesta.",
+      "B": "Sí, por un tiempo superior entre dos a cinco años al de la duración de la pena de privación de libertad impuesta.",
+      "C": "No, en atención a las circunstancias del supuesto.",
+      "D": "Sí, pero siempre que se atienda proporcionalmente a la gravedad final del delito y a las circunstancias que concurriesen en J.A.L."
+     },
+     "correcta": "C"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "caso": "Dña. A.R.V. acaba de ser nombrada funcionaria de carrera del Cuerpo de Ayudantes de Instituciones Penitenciarias. Tras superar el período de prácticas en el Centro Penitenciario de Zamora, donde cesó el 31 de marzo de 2024, obtiene su primer destino en el Centro Penitenciario de Ponferrada, en el que ha tomado posesión con fecha 25 de abril de 2024, en el puesto de Oficina Genérico/a. La Directora del centro le asigna a la Oficina de Habilitación por la situación en la que se encuentran dos de los funcionarios destinados en la misma: don M.P.N. tiene concedida una licencia por enfermedad desde hace varios meses y don F.V.M. tiene prevista la jubilación el 6 de mayo de 2024.",
+   "preguntas": [
+    {
+     "n": 1,
+     "enunciado": "¿Hasta cuándo debe abonarle a A.R.V. las retribuciones el Centro Penitenciario de Zamora y desde cuándo el de Ponferrada?",
+     "opciones": {
+      "A": "Zamora hasta el 24 de abril y Ponferrada desde el 25 de abril.",
+      "B": "Zamora hasta el 30 de abril y Ponferrada desde el 1 de mayo.",
+      "C": "Zamora hasta el 31 de marzo y Ponferrada desde el 1 de abril.",
+      "D": "Los centros penitenciarios pueden acordar entre sí cómo van a abonarle las retribuciones."
+     },
+     "correcta": "A"
+    },
+    {
+     "n": 2,
+     "enunciado": "Teniendo en cuenta los siguientes datos de las retribuciones de A.R.V., ¿cuál sería su base de cotización en la nómina correspondiente al mes de junio? Sueldo: 800. P. Extra Sueldo: 700. C. Destino: 350. P. Extra C. Destino: 350. C. Específico: 750. Paga Adicional C.E.: 750.",
+     "opciones": {
+      "A": "1.900.",
+      "B": "1.800.",
+      "C": "3.700.",
+      "D": "2.200."
+     },
+     "correcta": "D"
+    },
+    {
+     "n": 3,
+     "enunciado": "Por lo que respecta a F.V.M., ¿debe percibir las retribuciones completas del mes de mayo dado que se jubila el día 6? ¿Y, si en vez de funcionario, el que se jubilara fuese personal laboral?",
+     "opciones": {
+      "A": "Sí, por mes completo, independientemente de que fuera funcionario o personal laboral.",
+      "B": "No, sólo hasta el día de la jubilación, independientemente de que fuera funcionario o personal laboral.",
+      "C": "Sí, por mes completo en el caso de F.V.M. y hasta el día de la jubilación si fuera personal laboral.",
+      "D": "No, hasta el día de la jubilación en el caso de F.V.M. y por mes completo si fuera personal laboral."
+     },
+     "correcta": "C"
+    },
+    {
+     "n": 4,
+     "enunciado": "Por otra parte, la Directora del centro ha propuesto para F.V.M, con motivo de su jubilación y en reconocimiento a su labor, una gratificación de 500 euros. Respecto de ésta:",
+     "opciones": {
+      "A": "Se considera una retribución básica.",
+      "B": "Está exenta de IRPF, dada su naturaleza de premio.",
+      "C": "Se imputará a la aplicación presupuestaria 1600005.133A.150.",
+      "D": "No existen gratificaciones por jubilación en nuestro sistema retributivo."
+     },
+     "correcta": "D"
+    },
+    {
+     "n": 5,
+     "enunciado": "El otro funcionario, M.P.N., cumple el nonagésimo primer día en Incapacidad Temporal el 12 de mayo, por lo que a partir de esa fecha pasará a percibir el subsidio de MUFACE, cuya cuantía será la mayor de estas cantidades:",
+     "opciones": {
+      "A": "El 75 por ciento de las retribuciones básicas o el 80 de las complementarias.",
+      "B": "El 80 por ciento de las retribuciones básicas o el 75 de las complementarias.",
+      "C": "El 80 por ciento de las retribuciones básicas o el 80 de las complementarias.",
+      "D": "El 75 por ciento de las retribuciones básicas o el 75 de las complementarias."
+     },
+     "correcta": "B"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "caso": "Se recibe en el Servicio de Gestión de Penas y Medidas Alternativas de Fuenlabrada (Madrid) (en adelante, SGPMA) la siguiente documentación penal: - Ejecutoria 115/2024, del Juzgado de Ejecuciones Penales n.º 7 de Madrid, de fecha 18/07/2024, relativa a A.S.F., ordenando la ejecución de 30 jornadas de trabajos en beneficio de la comunidad (en adelante, TBC). - Sentencia 51/2023, del Juzgado de Instrucción n.º 3 de Madrid, firme en fecha 10/10/2023, en la que se condena a A.S.F. a 30 jornadas de TBC por delito del artículo 385 del Código Penal (originar un grave riesgo a la circulación ocultando una señal de tráfico). El SGPMA le envió una citación por correo certificado a su domicilio para que compareciese el 22/08/2024. A.S.F. no se presentó a la cita, alegando que el mes de agosto es inhábil a efectos penales, por lo que esta unidad comunicó la incomparecencia al Juzgado de Instrucción n.º 3 de Madrid, que ordenó al penado su personación ante el SGPMA en los cinco primeros días del mes de septiembre, con apercibimiento de incurrir en delito de desobediencia a la autoridad judicial en caso de no comparecer. Presentado el 02/09/2024, el SGPMA elaboró un plan de ejecución para cumplir las jornadas de TBC en el Ayuntamiento de Fuenlabrada, consistente en tareas de colaboración con la brigada municipal de limpieza, que comenzó a cumplir el 10/09/2024. El día 01/10/2024, con 20 jornadas cumplidas, A.S.F. comunica al Ayuntamiento que padece gripe y aporta una baja médica de diez días de duración. Tras recibir el alta médica el 10/10/2024, presenta una instancia en el SGPMA alegando haber cumplido ya su pena, pues considera que su ausencia a las 10 jornadas que le faltan ha sido justificada. Asimismo, presenta un escrito en el Juzgado de Ejecuciones Penales n.º 7 de Madrid afirmando que la pena ha prescrito.",
+   "preguntas": [
+    {
+     "n": 1,
+     "enunciado": "¿Actuó correctamente el SGPMA comunicando al Juzgado de Instrucción n.º 3 de Madrid la incomparecencia de A.S.F. a la cita de 22/08/24 para la realización del plan de ejecución?",
+     "opciones": {
+      "A": "No, debió tener en cuenta que el mes de agosto es inhábil a efectos penales y citarle en septiembre.",
+      "B": "No, debió comunicar la incomparecencia al Juzgado de Vigilancia Penitenciaria.",
+      "C": "No, debió comunicar la incomparecencia al Juzgado de Ejecuciones Penales n.º 7 de Madrid.",
+      "D": "Sí, actuó correctamente."
+     },
+     "correcta": "C"
+    },
+    {
+     "n": 2,
+     "enunciado": "¿Existe obligación por parte del SGPMA de comunicar al Juzgado de Vigilancia Penitenciaria la interrupción del cumplimiento de A.S.F. con motivo de la gripe?",
+     "opciones": {
+      "A": "No, debió comunicarla al Juzgado de Ejecuciones Penales n.º 7 de Madrid.",
+      "B": "Sí, por ausencia durante más de 2 jornadas laborales, de conformidad con el artículo 49 del Código Penal.",
+      "C": "No, salvo que se considere que es una incidencia relevante en la ejecución de la pena.",
+      "D": "Sí, siempre deben comunicarse las ausencias cuando existan partes de baja médica."
+     },
+     "correcta": "C"
+    },
+    {
+     "n": 3,
+     "enunciado": "¿Tiene razón A.S.F. cuando solicita que se le den por cumplidas las 10 jornadas que estuvo ausente?",
+     "opciones": {
+      "A": "Sí, pues se trata de una ausencia justificada.",
+      "B": "No, en ningún caso se computarán las jornadas no realizadas.",
+      "C": "Sí, deben computarse las jornadas al existir un parte de baja médica.",
+      "D": "No, debió alegar en primer lugar que la causa está prescrita."
+     },
+     "correcta": "B"
+    },
+    {
+     "n": 4,
+     "enunciado": "¿Tiene razón A.S.F. cuando afirma que la pena ha prescrito?",
+     "opciones": {
+      "A": "No, pues A.S.F. ha iniciado el cumplimiento de la condena.",
+      "B": "No, la pena prescribe el 18/07/2025.",
+      "C": "Sí, la pena prescribió el 10/10/2024.",
+      "D": "No, esta pena prescribe a los 5 años."
+     },
+     "correcta": "A"
+    },
+    {
+     "n": 5,
+     "enunciado": "En relación con las obligaciones en materia de Seguridad Social, ¿qué gestiones debió realizar el SGPMA?",
+     "opciones": {
+      "A": "Dar de alta a A.S.F. en el Régimen General de la Seguridad Social con fecha de efectos de 02/09/2024.",
+      "B": "Darle de baja en la Seguridad Social con fecha de efectos de 01/10/2024.",
+      "C": "Comunicar las altas y bajas intermedias por los días de prestación efectiva de trabajo.",
+      "D": "Ninguna de las respuestas anteriores es correcta."
+     },
+     "correcta": "D"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "caso": "En el Centro Penitenciario de Huesca se encuentran cumpliendo condena: - T.R.L., de 35 años de edad, de nacionalidad rumana, condenado a 5 años de prisión por delito de explotación sexual del artículo 187 del Código Penal. Clasificado en segundo grado de tratamiento, constan dos sanciones muy graves sin cancelar, por agresiones a otros internos y no posee arraigo social en España. - C.H.M., de 24 años de edad, de nacionalidad española, condenado a 9 años de prisión y multa proporcional, que no ha sido satisfecha, por un delito contra la salud pública y pertenencia a organización delictiva del artículo 369 bis del Código Penal. Clasificado en segundo grado de tratamiento, no constan sanciones disciplinarias. Ha desarrollado actividad laboral en talleres productivos de forma continuada y realizado una declaración expresa de repudio de sus actividades delictivas. Consta informe técnico que acredita que se halla desvinculado de la organización criminal y que colabora con las autoridades.",
+   "preguntas": [
+    {
+     "n": 1,
+     "enunciado": "De acuerdo con lo establecido en el artículo 89 del Código Penal, ¿podría haber acordado en sentencia, el juez o tribunal, la sustitución de la ejecución de la pena de T.R.I. por su expulsión del territorio nacional?",
+     "opciones": {
+      "A": "No, pues su condena de prisión no es superior a cinco años.",
+      "B": "No, solamente podrá ser expulsado cuando acceda al tercer grado o le sea concedida la libertad condicional.",
+      "C": "Solamente en el caso de que T.R.I. represente una amenaza grave para el orden público o la seguridad pública.",
+      "D": "No, el delito del artículo 187 del Código Penal está expresamente excluido de tal posibilidad."
+     },
+     "correcta": "C"
+    },
+    {
+     "n": 2,
+     "enunciado": "¿Podría ser progresado T.R.I. a tercer grado de tratamiento antes del cumplimiento de 2 años y 6 meses de su condena?",
+     "opciones": {
+      "A": "No, en ningún caso.",
+      "B": "Sí, siempre y cuando por sus circunstancias personales y penitenciarias esté capacitado para llevar un régimen de vida en semilibertad.",
+      "C": "No, el delito del artículo 187 del Código Penal está expresamente excluido de tal posibilidad.",
+      "D": "Sí, siempre que el Juzgado de Vigilancia Penitenciaria, previo pronóstico individualizado y favorable de reinserción social y valorando, en su caso, las circunstancias personales de T.R.I. y la evolución del tratamiento reeducador, acordase razonadamente, oídos el Ministerio Fiscal, Instituciones Penitenciarias y las demás partes, la aplicación del régimen general de cumplimiento."
+     },
+     "correcta": "B"
+    },
+    {
+     "n": 3,
+     "enunciado": "De acuerdo con lo establecido en el artículo 90 del Código Penal, ¿podría acordar el Juzgado de Vigilancia Penitenciaria la suspensión de la ejecución del resto de la pena de prisión y conceder la libertad condicional a 3 T.R.I. una vez cumplidos 2 años y 6 meses de su condena?",
+     "opciones": {
+      "A": "No, en ningún caso.",
+      "B": "Sí, siempre que se encuentre cumpliendo su primera condena de prisión.",
+      "C": "Sí, siempre que se encuentre clasificado en tercer grado y observe buena conducta.",
+      "D": "No, es necesario que cancele previamente las dos faltas muy graves."
+     },
+     "correcta": "A"
+    },
+    {
+     "n": 4,
+     "enunciado": "¿Podría ser progresado C.H.M. a tercer grado de tratamiento antes del cumplimiento de 4 años y 6 meses de su condena?",
+     "opciones": {
+      "A": "No, por las particularidades del caso.",
+      "B": "Sí, siempre y cuando por sus circunstancias personales y penitenciarias esté capacitado para llevar un régimen de vida en semilibertad.",
+      "C": "Sí, el delito referido en el artículo 369 bis del Código Penal no está excluido de tal posibilidad.",
+      "D": "Sí, siempre que el Juzgado de Vigilancia Penitenciaria, previo pronóstico individualizado y favorable de reinserción é. social y valorando, en su caso, las circunstancias personales de C.H.M. y la evolución del tratamiento reeducador, la acordase razonadamente, oídos el Ministerio Fiscal, Instituciones Penitenciarias y las demás partes, la aplicación Ar del régimen general de cumplimiento."
+     },
+     "correcta": "A"
+    },
+    {
+     "n": 5,
+     "enunciado": "De acuerdo con lo establecido en el artículo 90 del Código Penal, ¿podría acordar el Juzgado de Vigilancia Penitenciaria la suspensión de la ejecución del resto de la pena de prisión y conceder la libertad condicional a C.H.M. una vez cumplidos 6 años de su condena?",
+     "opciones": {
+      "A": "No, además debería acreditar la participación efectiva y favorable en programas de reparación a las víctimas o programas de tratamiento o desintoxicación, en su caso.",
+      "B": "No, pues no ha satisfecho la totalidad de la pena de multa.",
+      "C": "No, la comisión de delitos en el seno de organizaciones criminales está expresamente excluida de tal posibilidad.",
+      "D": "Sí, siempre que se encontrase clasificado en tercer grado y observare buena conducta."
+     },
+     "correcta": "C"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "caso": "Por Orden Ministerial de fecha 7 de junio de 2024, se acordó la creación del Centro Penitenciario de Gijón. Para hacer frente a los gastos ordinarios, el Tesoro hizo un libramiento de provisión de fondos inicial para Anticipo de Caja Fija, por importe de 100.000 euros, a la cuenta bancaria del establecimiento. Con cargo a esa provisión se han ido pagando justificantes del gasto imputados a diferentes aplicaciones presupuestarias por importe de 45.000 euros y se ha dado de alta una cuenta justificativa de Anticipo de Caja Fija, con la finalidad de que se les reponga lo gastado a través de un libramiento de reposición de fondos.",
+   "preguntas": [
+    {
+     "n": 1,
+     "enunciado": "La provisión de fondos realizada por el Tesoro a la cuenta del centro penitenciario tiene la condición de:",
+     "opciones": {
+      "A": "Operación presupuestaria.",
+      "B": "Operación vinculante.",
+      "C": "Operación extrapresupuestaria.",
+      "D": "Pago a justificar."
+     },
+     "correcta": "C"
+    },
+    {
+     "n": 2,
+     "enunciado": "¿Qué trámites deberá realizar el centro penitenciario con los 55.000 euros restantes de la provisión de fondos inicial?",
+     "opciones": {
+      "A": "Se devolverán al Tesoro al finalizar el ejercicio presupuestario realizando un reintegro de Anticipo de Caja Fija.",
+      "B": "Permanecerán en la cuenta del centro penitenciario para continuar realizando pagos de facturas.",
+      "C": "Se devolverán al Tesoro en el plazo máximo de tres meses desde que se hizo la cuenta justificativa de Anticipo de Caja Fija para que realice una nueva provisión de fondos.",
+      "D": "Permanecerán en la cuenta del centro penitenciario, pero no se podrá hacer uso de ellos hasta que se reponga la cantidad restante hasta completar los 100.000 euros de libramiento inicial."
+     },
+     "correcta": "B"
+    },
+    {
+     "n": 3,
+     "enunciado": "Las disposiciones de fondos sobre la cuenta bancaria del establecimiento:",
+     "opciones": {
+      "A": "Se efectuarán mediante cheques al portador o transferencias bancarias, autorizados con la firma del Cajero pagador del centro.",
+      "B": "Se efectuarán mediante cheques al portador o transferencias bancarias, autorizados con las firmas mancomunadas del Director del centro penitenciario y del funcionario que designe el Cajero pagador.",
+      "C": "Se efectuarán mediante cheques nominativos o transferencias bancarias, autorizados con las firmas del Cajero pagador o del funcionario que designe el Jefe de la Unidad Administrativa a la que esté adscrita la Caja pagadora o de los sustitutos de los mismos, pudiendo autorizarse que sea una misma persona la que realice ambas sustituciones.",
+      "D": "Se efectuarán mediante cheques nominativos o transferencias bancarias, autorizados con las firmas mancomunadas del Cajero pagador y del funcionario que designe el Jefe de la Unidad Administrativa a la que esté adscrita la Caja pagadora o de los sustitutos de los mismos."
+     },
+     "correcta": "D"
+    },
+    {
+     "n": 4,
+     "enunciado": "Una vez examinada la cuenta justificativa de Anticipo de Caja Fija por la Intervención Territorial de Asturias, se la devuelve al centro penitenciario por incluir una factura imputada a la aplicación 464, capítulo IV, ya que por Anticipo de Caja Fija solamente se atienden gastos:",
+     "opciones": {
+      "A": "Del capítulo I.",
+      "B": "Del capítulo II.",
+      "C": "Del capítulo III.",
+      "D": "De los capítulos I y II."
+     },
+     "correcta": "B"
+    },
+    {
+     "n": 5,
+     "enunciado": "La cuenta justificativa de Anticipo de Caja Fija, acompañada de las facturas y demás documentos originales que justifiquen la aplicación de los fondos, debidamente relacionados, será aprobada por:",
+     "opciones": {
+      "A": "El Director del centro penitenciario.",
+      "B": "La Subdirección General de Planificación y Gestión Económica.",
+      "C": "El Cajero-Pagador.",
+      "D": "Por la Junta Económico-Administrativa."
+     },
+     "correcta": "A"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "caso": "Doña G.M.S., funcionaria del Cuerpo de Ayudantes de Instituciones Penitenciarias fue elegida Diputada a Cortes de la Comunidad Autónoma de Aragón, ocupando la Vicepresidencia Primera de la Mesa de dicha Cámara desde el día 20 de junio de 2019 hasta la disolución de la Cámara el 20 de junio de 2023, cesando en su cargo al no conseguir una nueva acta. La citada funcionaria, tras superar la fase de oposición del proceso selectivo correspondiente a la OEP de 2003, se había incorporado como funcionaria en prácticas el día 2 de febrero de 2004 y tomó posesión como funcionaria de carrera el día 8 de noviembre de 2004 en el Centro Penitenciario de Guadalajara, en el puesto de Servicio de Vigilancia Interior-V1, dotado con nivel 15 de complemento de destino, permaneciendo en servicio activo hasta el día 9 de agosto de 2006. En esa fecha cesó para pasar a la situación de excedencia voluntaria por cuidado de familiar, en la que se mantuvo hasta el día 8 de agosto de 2008, cuando reingreso al servicio activo tras fallecer su madre, cuya atención había originado la excedencia que disfrutó. El día 10 de agosto de 2008 cesó en su puesto para pasar a la situación de excedencia por agrupación familiar, tras ser nombrado su esposo Juez en Teruel. Reingreso al servicio activo el día 1 de octubre de 2015, tras obtener un puesto de encargada de departamento interior en el Centro Penitenciario de Albarracín (Teruel), en el concurso de provisión de puestos de trabajo que se resolvió por Resolución de la Subsecretaría, publicada en el BOE el día 27 de septiembre de ese año, incorporándose al nuevo puesto, dotado con un nivel 17 de complemento de destino. El día 28 de septiembre de 2017 cesó para pasar de nuevo a excedencia por agrupación familiar, situación administrativa en la que continuaba en el momento de tomar posesión como Diputada autonómica.",
+   "preguntas": [
+    {
+     "n": 1,
+     "enunciado": "Conforme dispone el Real Decreto 365/1995, de 10 de marzo, por el que se aprueba el Reglamento de Situaciones Administrativas de los Funcionarios Civiles de la Administración General del Estado, ¿qué situación administrativa era la procedente para que la Sra. G.M.S. pudiera atender sus responsabilidades políticas tras ser elegida Diputada autonómica?",
+     "opciones": {
+      "A": "Excedencia voluntaria por agrupación familiar si su nueva residencia lo permitía, ya que no había agotado el tiempo mínimo en la misma.",
+      "B": "Servicios especiales.",
+      "C": "Excedencia voluntaria por prestación de servicios en otras Administraciones.",
+      "D": "Excedencia voluntaria por interés particular al no poder pasar a ninguna de las demás situaciones desde la excedencia por agrupación familiar."
+     },
+     "correcta": "B"
+    },
+    {
+     "n": 2,
+     "enunciado": "Si la situación administrativa en la que debía quedar tras ser elegida Diputada autonómica fuera la de excedencia voluntaria por interés particular, ¿reuniría los requisitos precisos para ello, teniendo en cuenta los datos ofrecidos en el enunciado?",
+     "opciones": {
+      "A": "Sí, ya que prestó servicios efectivos durante, al menos, cinco años al estar asimilada al servicio activo a todos los efectos administrativos el tiempo en excedencia por agrupación familiar.",
+      "B": "No, ya que no prestó servicios efectivos durante los tres años inmediatamente anteriores a la solicitud.",
+      "C": "No, ya que no prestó servicios efectivos durante los cinco años inmediatamente anteriores a la solicitud.",
+      "D": "Sí, ya que prestó servicios efectivos durante, al menos, tres años con anterioridad a la solicitud."
+     },
+     "correcta": "C"
+    },
+    {
+     "n": 3,
+     "enunciado": "El día 5 de Julio de 2019, tras ser elegida Diputada a Cortes, presenta una solicitud para que se le reconozca el grado correspondiente al nivel 17 de complemento de destino. ¿Tiene méritos suficientes para ello?",
+     "opciones": {
+      "A": "No, porque ni siquiera había consolidado el nivel 15, al no haber justificado los dos años imprescindibles en servicio activo para ello tras ser nombrada funcionaria de carrera.",
+      "B": "No, porque no había justificado los tres años precisos para poder consolidar el nuevo grado.",
+      "C": "No, porque ni siquiera había consolidado el nivel 15, al no haber justificado los tres años imprescindibles en servicio activo para ello tras ser nombrada funcionaria en prácticas.",
+      "D": "Sí, ya que el nivel 15 lo tenía consolidado y desempeñó dos años el puesto de nivel 17, al considerarse el plazo posesorio servicio activo a todos los efectos."
+     },
+     "correcta": "B"
+    },
+    {
+     "n": 4,
+     "enunciado": "Tras su cese como Diputada autonómica, Doña G.M.S. solicitó el reingreso a su puesto como funcionaria del Cuerpo de Ayudantes de Instituciones Penitenciarias. ¿Cómo debió actuar la Subdirección General de Recursos Humanos, a tenor de lo dispuesto en el Real Decreto 364/1995, de 10 de marzo, por el que se aprueba el Reglamento General de Ingreso del Personal al servicio de la Administración general del Estado y de Provisión de Puestos de Trabajo y Promoción Profesional de los Funcionarios Civiles de la Administración general del Estado?",
+     "opciones": {
+      "A": "Al hallarse en situación de servicios especiales, debió incorporarla al puesto que tenía reservado.",
+      "B": "Al hallarse en situación de excedencia voluntaria por interés particular, debió incorporarla al puesto que tenía reservado.",
+      "C": "Al hallarse en situación de excedencia voluntaria por agrupación familiar, debió incorporarla a un puesto en el mismo lugar donde residía por razón de la misma.",
+      "D": "Atendiendo a las circunstancias del supuesto, debió adscribirla provisionalmente al puesto vacante del Cuerpo de Ayudantes que, a juicio de la Administración, fuera de necesaria cobertura."
+     },
+     "correcta": "D"
+    },
+    {
+     "n": 5,
+     "enunciado": "Posteriormente, presenta un documento de las Cortes aragonesas que acredita el tiempo en el que ha ostentado la condición de Diputada en las mismas y, en consecuencia, reclama el reconocimiento del grado correspondiente al nivel 30 de complemento de destino y el reconocimiento del complemento de destino correspondiente al de Directora General, en virtud del artículo 33.2 de la Ley 31/1990, de 27 de diciembre, de Presupuestos Generales del Estado para 1991. ¿Qué respuesta habrá de dársele?",
+     "opciones": {
+      "A": "Negativa en relación al reconocimiento del grado y positiva en relación al complemento de destino de Director General.",
+      "B": "Negativa a ambas solicitudes.",
+      "C": "Positiva a ambas solicitudes.",
+      "D": "Positiva en relación al reconocimiento de grado y negativa en relación al complemento de destino de Director General."
+     },
+     "correcta": "A"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "caso": "En el Centro Penitenciario de Ronda se decidió iniciar un expediente para la contratación de la recogida de basuras del establecimiento. Como su Oficina de Administración, encargada de iniciar el expediente, había sufrido muchos cambios a raíz del último concurso de traslados, al nuevo personal destinado en dicha oficina se le plantean una serie de dudas en relación a su tramitación:",
+   "preguntas": [
+    {
+     "n": 1,
+     "enunciado": "¿A qué concepto presupuestario se imputa este tipo de expediente?",
+     "opciones": {
+      "A": "Sección 16, Orgánica 05, Programa 133M, Capítulo II.",
+      "B": "Sección 16, Orgánica 05, Programa 133A, Capítulo I.",
+      "C": "Sección 16, Orgánica 05, Programa 133B, Capítulo IV.",
+      "D": "Sección 16, Orgánica 05, Programa 133A, Capítulo II."
+     },
+     "correcta": "D"
+    },
+    {
+     "n": 2,
+     "enunciado": "En relación al precio del contrato de recogida de basuras y, en virtud del artículo 102 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, ¿cuál de las siguientes afirmaciones es correcta?",
+     "opciones": {
+      "A": "En el precio no se entenderá incluido el importe a abonar en concepto de IVA, que se indicará como partida independiente.",
+      "B": "El precio del contrato podrá ser revisado en los términos del Capítulo III Título III de la Ley de Contratos, cuando deba ser ajustado al alza o a la baja.",
+      "C": "En el contrato podrá preverse que la totalidad o parte del precio sea satisfecho en dólares.",
+      "D": "El pago del precio no podrá realizarse mediante la entrega de otras contraprestaciones."
+     },
+     "correcta": "C"
+    },
+    {
+     "n": 3,
+     "enunciado": "En el ejercicio 2024, tras unos meses de ejecución del contrato, la empresa adjudicataria, JAIL TRUST S.L., empieza a tener problemas económicos y plantea la posibilidad de realizar una cesión del derecho de cobro conforme al artículo 200 de la Ley de Contratos. En la situación recogida en el supuesto, ¿es posible dicha cesión?",
+     "opciones": {
+      "A": "Sí, siendo requisito imprescindible, para que sea efectiva frente a la Administración, la notificación fehaciente a la misma del acuerdo de cesión.",
+      "B": "Sí, siendo imprescindible que, una vez que la Administración tenga conocimiento del acuerdo de cesión, el mandamiento de pago sea expedido a favor de la empresa adjudicataria del contrato.",
+      "C": "No, al tratarse de un contrato de servicios exceptuado de esta posibilidad en el artículo 201.5 de la Ley de Contratos.",
+      "D": "No, porque el contrato ya se ha iniciado."
+     },
+     "correcta": "A"
+    },
+    {
+     "n": 4,
+     "enunciado": "JAIL TRUST S.L. ha perdido una buena parte de sus trabajadores/as, situación que está afectando al centro penitenciario, ya que no se está cumpliendo la prestación de servicios contratada. Por todo ello, el centro aplica una penalidad, de acuerdo con el artículo 192 de la Ley de Contratos, por un importe de 3.500 euros. Habiéndose constituido previamente una garantía definitiva por parte de la empresa, por importe de 32.000 euros, ¿puede responder esta garantía de la penalidad impuesta a la empresa?",
+     "opciones": {
+      "A": "No, porque las penalidades no están recogidas como concepto por el que responderá la garantía definitiva.",
+      "B": "Sí, cancelándose la garantía definitiva de la que se detraerán 3.500 euros para responder por la penalidad.",
+      "C": "No, solamente podrían responder por la penalidad las garantías provisionales que se hubieran constituido.",
+      "D": "Sí. Además, el contratista deberá reponer o ampliar la garantía en la cuantía que corresponda."
+     },
+     "correcta": "D"
+    },
+    {
+     "n": 5,
+     "enunciado": "¿Quién tendrá la autorización de la retirada de la garantía definitiva de este contrato, por delegación del/la titular del Departamento?",
+     "opciones": {
+      "A": "El/la Administrador/a del centro.",
+      "B": "El/la Director/a del centro.",
+      "C": "El/la Subdirector/a de Planificación y Gestión Económica de la Secretaría General de Instituciones Penitenciarias.",
+      "D": "El/la titular de la Secretaría General de Instituciones Penitenciarias."
+     },
+     "correcta": "B"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "caso": "Y.B., interno extranjero francófono, se encuentra en el Centro Penitenciario de Mérida en situación de penado, cumpliendo varias condenas por delitos de homicidio y contra la salud pública; está clasificado en segundo grado de tratamiento penitenciario. Se le incluyó en el Fichero de Especial Seguimiento como FINES 2 (DO) por pertenencia a organización criminal, teniendo intervenidas las comunicaciones.",
+   "preguntas": [
+    {
+     "n": 1,
+     "enunciado": "Y.B. ha disfrutado de una comunicación por locutorios con sus familiares, realizándose ésta en francés. Conforme al artículo 43 del Reglamento Penitenciario, ¿cuál hubiera sido el procedimiento aplicable al tener las comunicaciones intervenidas?",
+     "opciones": {
+      "A": "Debió haberse realizado la comunicación en castellano.",
+      "B": "No se debió realizar la comunicación oral por locutorios, sino en una dependencia habilitada al efecto.",
+      "C": "Y.B. debió advertir previamente al Director del centro que la comunicación no se iba a realizar en castellano.",
+      "D": "El centro debió comunicarlo al Juzgado Central de Vigilancia Penitenciaria para que se tomaran las medidas necesarias."
+     },
+     "correcta": "C"
+    },
+    {
+     "n": 2,
+     "enunciado": "Y.B. se dirige por escrito a su abogado, ¿se podrá intervenir esta correspondencia?",
+     "opciones": {
+      "A": "No se podrá intervenir cuando haya constancia expresa en el expediente del interno de que dicha persona es su abogado, así como la dirección del mismo.",
+      "B": "No se podrá intervenir si constar a en los ficheros del centro que ya ha comunicado en otras ocasiones con ese abogado.",
+      "C": "Sií, se podrá intervenir siempre que se haya comunicado la intervención al interno y al órgano jurisdiccional de vigilancia penitenciaria correspondiente.",
+      "D": "Sí, porque se deben intervenir todas las comunicaciones en las que participe el interno."
+     },
+     "correcta": "A"
+    },
+    {
+     "n": 3,
+     "enunciado": "Se tiene conocimiento de que Y.B. oculta droga. Realizada una requisa de su celda con resultado infructuoso se considera que el interno porta dicha sustancia en su cuerpo, por lo que se le realiza un cacheo con desnudo integral:",
+     "opciones": {
+      "A": "El cacheo se debe efectuar por el Jefe de Servicios, comunicándolo necesariamente al Director.",
+      "B": "El cacheo se podrá realizar en la celda que comparte Y.B. con otro interno, por el personal funcionario de servicio en el módulo, sin ser necesaria autorización ante la urgencia de la situación.",
+      "C": "Si el cacheo fuese ineficaz y persistiese la sospecha de que oculta droga, se podrá solicitar por el Director, al Centro Directivo, la autorización para la aplicación de otros medios de control adecuados.",
+      "D": "De este cacheo se formularé parte escrito, firmado por el personal funcionario que lo ha efectuado y dirigido al Jefe de Servicios."
+     },
+     "correcta": "D"
+    },
+    {
+     "n": 4,
+     "enunciado": "Como consecuencia del cacheo a Y.B. se le encuentra una sustancia que aparentaba ser cocaína. Al verse descubierto, reacciona violentamente, agrediendo a uno de los funcionarios, siendo reducido por los mismos. Se inicia un expediente sancionador calificándose los hechos como falta muy grave, por lo que se propone una sanción de aislamiento en celda de catorce días. Como el interno había cumplido con anterioridad una sanción por falta muy grave, cuya anotación en el expediente no había sido aún cancelada, la sanción a imponer:",
+     "opciones": {
+      "A": "Se podrá incrementar como máximo en cuatro días.",
+      "B": "Se podrá incrementar como máximo en la mitad de la duración de la sanción anterior.",
+      "C": "Se podrá incrementar como máximo en siete días.",
+      "D": "No se podrá incrementar al estar la sanción anterior ya cumplida."
+     },
+     "correcta": "C"
+    },
+    {
+     "n": 5,
+     "enunciado": "A la vista de los hechos relatados con anterioridad y, teniendo en consideración las circunstancias familiares y de salud de Y.B., se acuerda su traslado a un centro penitenciario insular, debiendo ir acompañado, además de la Fuerza conductora, por una funcionaria del Cuerpo Facultativo de Sanidad Penitenciaria. ¿Con cargo a qué artículo presupuestario se le resarcirán a la funcionaria los gastos ocasionados en el desplazamiento?",
+     "opciones": {
+      "A": "22.",
+      "B": "23.",
+      "C": "12.",
+      "D": "48."
+     },
+     "correcta": "B"
+    }
+   ]
+  }
+ ]
+}

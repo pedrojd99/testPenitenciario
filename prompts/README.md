@@ -1,7 +1,7 @@
 # Prompts engineered — IIAPP (Ayudantes Instituciones Penitenciarias)
 
 Framework de prompting de 8 piezas adaptado al dominio de la oposición a
-Ayudantes IIPP (Cuerpo Especial, 50 temas BOE-A-2024-20599).
+Ayudantes IIPP (Cuerpo Especial, 50 temas BOE-A-2026-13226).
 
 ## Las 8 piezas
 
@@ -20,8 +20,7 @@ Ayudantes IIPP (Cuerpo Especial, 50 temas BOE-A-2024-20599).
 
 | Archivo | Uso |
 |---|---|
-| [`tutor-system-v1.md`](tutor-system-v1.md) | Tutor IA con RAG sobre articulado consolidado del BOE |
-| [`tribunal-v1.md`](tribunal-v1.md) | **Simulador entrevista personal** — único diferenciador del mercado |
+| [`tutor-system-v2.md`](tutor-system-v2.md) | En uso. Tutor con búsqueda sobre el articulado consolidado del BOE |
 | [`fact-check-v1.md`](fact-check-v1.md) | Validador anti-alucinación legal: verifica cada cita contra el BOE |
 | [`judge-v1.md`](judge-v1.md) | Control calidad sobre explicaciones de preguntas IA-generadas |
 | [`explanation-v1.md`](explanation-v1.md) | Generador de explicación + análisis distractor |
@@ -32,22 +31,13 @@ IIPP exige más rigor legal — el contenido es articulado denso (LO 1/1979,
 RD 190/1996, CE 1978). El **validador** (`fact-check-v1`) es prioritario:
 ninguna afirmación legal sin cita verificable.
 
-El **simulador de entrevista personal** (`tribunal-v1`) es lo más vendible
-porque ninguna editorial de IIPP lo ofrece.
+## Modelo
 
-## Modelos recomendados
-
-| Tarea | Slot | Coste estimado batch |
-|---|---|---|
-| Tutor runtime | `reasoning` | ≈ 0,001€/turno con Mistral large |
-| Tribunal entrevista | `reasoning` | ≈ 0,002€/turno |
-| Fact-check | `fast` | ≈ 0,30€ las 45 preguntas |
-| Judge | `critical` | ≈ 1€ las 45 preguntas |
-| Explanation batch | `fast` | ≈ 0,15€ las 45 preguntas |
+`api/tutor.js` usa `claude-opus-5-6` con esfuerzo bajo. Los demás prompts son de trabajo interno y ninguna función los llama.
 
 ## Convenciones
 
 - Versionar por nombre de archivo (`-vN.md`).
 - Bloque cacheable: temario BOE + rúbricas. Bloque dinámico: estado opositor + conversación.
 - Citas obligatorias en formato `(LO 1/1979 art. X)` o `(RD 190/1996 art. Y)`.
-- Idioma: español neutro profesional, trato de usted en tribunal, tú en tutor.
+- Idioma: español neutro profesional. El tutor trata de tú.

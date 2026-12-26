@@ -8,7 +8,7 @@ Cadencia, plantillas y métricas para gestionar los suscriptores desde el día 1
 |---|---|---|---|
 | **Bienvenida** | Inmediato tras registro (transaccional) | 90%+ open rate | [email-1-bienvenida.html](email-1-bienvenida.html) |
 | **Recordatorio D+7** | 7 días después del registro | 35-50% open | [email-2-recordatorio-d7.html](email-2-recordatorio-d7.html) |
-| **Lanzamiento beta** | Cuando esté lista la beta + código personal | 50-65% open | [email-3-lanzamiento.html](email-3-lanzamiento.html) |
+| **Planes de pago** | Solo cuando existan los planes, con código personal | 50-65% open | [email-3-lanzamiento.html](email-3-lanzamiento.html) |
 
 ## Variables `{{...}}` que hay que sustituir antes de enviar
 
@@ -17,6 +17,7 @@ Las plantillas usan placeholders estilo Handlebars. Resend (y casi todos los pro
 | Variable | Dónde aparece | Ejemplo |
 |---|---|---|
 | `{{codigo}}` | Email 3 | "K7M2X9" — generado random alfanumérico 6 chars |
+| `{{que_incluye}}`, `{{que_sigue_gratis}}`, `{{url_planes}}` | Email 3 | Solo funciones que ya existan |
 | `{{fecha_caducidad}}` | Email 3 | "17 de mayo de 2026" |
 | `{{{RESEND_UNSUBSCRIBE_URL}}}` | Footer de los 3 | Placeholder nativo de Resend para el enlace de baja (triple llave = sin escapar). Resend lo sustituye por la URL de unsubscribe gestionada por el proveedor. No hace falta generar token propio. |
 
@@ -34,7 +35,7 @@ Día 0: Email 1 (Bienvenida) — INMEDIATO al inscribirse
        → Petición de feedback
 
 Día 7: Email 2 (Recordatorio educativo)
-       → 3 datos sorprendentes del examen
+       → 3 datos del examen
        → Re-link al PDF (algunos lo perdieron)
        → CTA: probar la demo
 
@@ -42,7 +43,7 @@ Día 14-30: SILENCIO
        → No volver a escribir hasta el lanzamiento
        → Cualquier email extra antes del lanzamiento erosiona la lista
 
-Día N (lanzamiento beta): Email 3 (Lanzamiento)
+Día N (apertura de los planes de pago): Email 3
        → Código personal único de 30%
        → Caducidad explícita 7 días (urgencia honesta)
        → CTA: activar mi descuento
@@ -78,7 +79,7 @@ En el dashboard de Resend:
 ```
 Emails → Templates → Create
 - Nombre: "lead-magnet-bienvenida"
-- Subject: "📄 Tu Cuaderno IIPP 2026 está listo"
+- Subject: "Tu cuaderno de Ayudantes está listo"
 - HTML: pegar email-1-bienvenida.html
 - Variables: ninguna propia (el enlace de baja usa el placeholder nativo {{{RESEND_UNSUBSCRIBE_URL}}})
 ```
@@ -99,7 +100,7 @@ async function enviarBienvenida(email) {
     body: JSON.stringify({
       from: 'IIAPP <hola@iaiipp.com>',
       to: email,
-      subject: '📄 Tu Cuaderno IIPP 2026 está listo',
+      subject: 'Tu cuaderno de Ayudantes está listo',
       template: 'lead-magnet-bienvenida',  // o html: pegado directo
       // El enlace de baja lo resuelve Resend con {{{RESEND_UNSUBSCRIBE_URL}}}
       // Activa "Managed unsubscribe" en el dashboard de Resend.

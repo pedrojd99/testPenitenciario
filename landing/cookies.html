@@ -1,108 +1,51 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Política de cookies — IIAPP</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de cookies · IIAPP</title>
+<meta name="description" content="Política de cookies de IIAPP.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#f4f6f8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#11151d" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://iaiipp.com/cookies.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preload" href="/fuentes/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/app.css">
 <link rel="stylesheet" href="/landing/styles.css">
-<style>
-.legal { max-width: 760px; margin: 0 auto; padding: 60px 24px; }
-.legal h1 { font-size: 36px; margin-bottom: 8px; }
-.legal h2 { font-size: 22px; margin-top: 32px; margin-bottom: 12px; color: var(--c-primary); }
-.legal p, .legal li { margin-bottom: 10px; line-height: 1.7; }
-.legal table { border-collapse: collapse; width: 100%; margin: 16px 0; font-size: 14px; }
-.legal th, .legal td { border: 1px solid var(--c-border); padding: 10px 12px; text-align: left; }
-.legal th { background: var(--c-bg-alt); }
-.legal .updated { color: var(--c-muted); font-size: 14px; margin-bottom: 32px; }
-</style>
 </head>
 <body>
-
-<header class="nav">
-  <div class="nav-inner">
-    <a href="index.html" class="brand">
-      <span class="brand-logo">IA</span>
-      <span class="brand-text">IIAPP</span>
-    </a>
-    <nav>
-      <a href="index.html">Inicio</a>
-      <a href="privacidad.html">Privacidad</a>
-      <a href="terminos.html">Términos</a>
-    </nav>
-  </div>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="barra-sup">
+  <a class="marca" href="/"><span class="marca-burbujas" aria-hidden="true"><i></i><i></i><i class="llena"></i><i></i></span>IIAPP</a>
+  <nav class="web-nav" aria-label="Principal">
+    <a href="/#nota">Calcula tu nota</a>
+    <a href="/#examen">El examen</a>
+    <a href="/#dudas">Dudas</a>
+    <a class="fijo" href="/app">Abrir la app</a>
+  </nav>
 </header>
-
-<main class="legal">
+<main id="contenido" class="legal">
   <h1>Política de cookies</h1>
-  <p class="updated">Última actualización: 10 de mayo de 2026 · Versión 1.0</p>
+  <p class="updated">Última actualización: 26 de diciembre de 2026 · Versión 1.1</p>
 
   <h2>1. ¿Qué son las cookies?</h2>
   <p>Las cookies son pequeños archivos de texto que se descargan en tu dispositivo cuando navegas por sitios web. Sirven para reconocer al usuario, recordar preferencias y, en algunos casos, mostrar publicidad o medir tráfico.</p>
 
   <h2>2. ¿Usa IIAPP cookies?</h2>
-  <p><strong>Esta landing pública NO usa cookies de seguimiento ni de publicidad.</strong> Solo utilizamos almacenamiento local del navegador (IndexedDB) para guardar el formulario de la lista de espera mientras esté en versión demo.</p>
+  <p>No. Ni la web ni la aplicación instalan cookies, propias o de terceros, y no hay analítica ni publicidad.</p>
 
-  <p>Cuando lance el producto completo, el uso de cookies se ampliará. La tabla siguiente lista las cookies previstas:</p>
+  <h2>3. Almacenamiento en tu navegador</h2>
+  <p>Usamos otras formas de almacenamiento local, necesarias para que el servicio funcione. Su contenido no sale de tu dispositivo:</p>
+  <table><thead><tr><th>Dónde</th><th>Para qué</th><th>Hasta cuándo</th></tr></thead><tbody>
+    <tr><td>IndexedDB <code>iiapp_db</code></td><td>Tus respuestas, resultados, repasos y ajustes</td><td>Hasta que los borres</td></tr>
+    <tr><td>IndexedDB <code>iiapp-landing</code></td><td>Reintentar tu alta en la lista si falla la conexión, y contar visitas de este navegador</td><td>Hasta que lo borres</td></tr>
+    <tr><td>Caché de la aplicación</td><td>Funcionar sin conexión</td><td>Hasta la siguiente versión</td></tr>
+    <tr><td><code>iiapp_tutor_quota</code></td><td>Contar las consultas diarias al tutor</td><td>Se reinicia cada día</td></tr>
+  </tbody></table>
 
-  <h2>3. Cookies que utilizaremos en producción</h2>
-
-  <table>
-    <thead>
-      <tr>
-        <th>Cookie</th>
-        <th>Tipo</th>
-        <th>Finalidad</th>
-        <th>Caducidad</th>
-        <th>Consentimiento</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><code>session</code></td>
-        <td>Técnica</td>
-        <td>Mantener tu sesión iniciada</td>
-        <td>30 días</td>
-        <td>No requerido</td>
-      </tr>
-      <tr>
-        <td><code>theme</code></td>
-        <td>Personalización</td>
-        <td>Recordar modo oscuro/claro</td>
-        <td>1 año</td>
-        <td>No requerido</td>
-      </tr>
-      <tr>
-        <td><code>cookie_consent</code></td>
-        <td>Técnica</td>
-        <td>Recordar tu decisión sobre cookies</td>
-        <td>1 año</td>
-        <td>No requerido</td>
-      </tr>
-      <tr>
-        <td><code>_plausible_*</code> o <code>_umami_*</code></td>
-        <td>Analítica</td>
-        <td>Estadísticas de uso anónimas (sin IP, sin tracking individual)</td>
-        <td>Sesión</td>
-        <td>Plausible/Umami no requieren consentimiento bajo RGPD por ser cookieless real</td>
-      </tr>
-      <tr>
-        <td><code>__stripe_*</code></td>
-        <td>Técnica de terceros</td>
-        <td>Procesamiento seguro de pagos (Stripe)</td>
-        <td>Variable</td>
-        <td>No requerido (necesarias para el servicio)</td>
-      </tr>
-    </tbody>
-  </table>
-
-  <h2>4. Cookies que NO utilizaremos</h2>
-  <ul>
-    <li><strong>Google Analytics</strong> en su forma estándar (instala cookies de seguimiento, requiere consentimiento explícito).</li>
-    <li><strong>Facebook Pixel, TikTok Pixel u otras redes publicitarias</strong>.</li>
-    <li><strong>Cookies de afiliación o remarketing</strong>.</li>
-  </ul>
-  <p>Nuestra elección es ofrecer una analítica respetuosa con la privacidad (Plausible o Umami) que no necesita banner de cookies obligatorio.</p>
+  <h2>4. Si esto cambia</h2>
+  <p>Si añadimos cookies que necesiten permiso, te lo pediremos antes de instalarlas y actualizaremos esta página.</p>
 
   <h2>5. Cómo controlar las cookies</h2>
   <p>Puedes configurar tu navegador para bloquear o eliminar cookies en cualquier momento. Aquí los enlaces a los principales:</p>
@@ -129,14 +72,8 @@
   <h2>7. Modificaciones</h2>
   <p>Esta política se actualizará cuando lancemos el producto completo. Te avisaremos por email del cambio.</p>
 
-  <p style="margin-top: 32px;"><a href="index.html">← Volver a la página principal</a></p>
-</main>
-
-<footer style="background: var(--c-bg-alt); padding: 32px 0; border-top: 1px solid var(--c-border); margin-top: 48px;">
-  <div class="container" style="text-align: center; color: var(--c-muted); font-size: 14px;">
-    © 2026 IIAPP · Beta pública
-  </div>
-</footer>
-
+  </main>
+<footer class="pie"><span>IIAPP. Sin relación con Instituciones Penitenciarias.</span>
+<nav aria-label="Legal"><a href="/herramientas/simulador-nota.html">Calculadora</a><a href="/privacidad.html">Privacidad</a><a href="/terminos.html">Términos</a><a href="/cookies.html">Cookies</a><a href="mailto:hola@iaiipp.com">Contacto</a></nav></footer>
 </body>
 </html>

@@ -1,147 +1,55 @@
-# Pipeline de exámenes oficiales IIPP
+# Datos de la app
 
-Convierte PDFs oficiales (Ministerio Interior / Secretaría General IIPP / ACAIP) en preguntas estructuradas listas para tu app IIAPP.
+Todo lo que se estudia en la app sale de esta carpeta. No se publica.
 
-## Lo que produce
+## Regenerar
 
-Por cada convocatoria procesada, este pipeline genera:
+```bash
+python oficial/leyes.py      # 42 normas desde la API del BOE -> data/leyes/
+python oficial/apuntes.py    # oficial/apuntes/*.md -> data/apuntes.json
+python oficial/enlaza.py     # texto/ + claves.json + leyes -> data/oficial/
+node oficial/propias.mjs     # oficial/nuevas/*.json -> data/propias.json
+npm test                     # comprueba la coherencia de los datos
+```
+
+`leyes.py` guarda la fecha de la última redacción de cada artículo. Si es posterior a un examen, la app avisa de que la respuesta oficial puede haber cambiado. Vuelve a ejecutarlo, seguido de `enlaza.py`, cuando haya reformas y antes de cada convocatoria.
+
+## Archivos
 
 | Archivo | Contenido |
 |---|---|
-| `OEP_XXXX/test.pdf`, `supuestos.pdf`, `plantilla.pdf` | PDFs originales descargados |
-| `OEP_XXXX/plantilla.json` | Respuestas oficiales correctas (120 + reservas + supuestos) |
-| `OEP_XXXX/test_ocr.txt` | Texto bruto del enunciado (tras OCR) |
-| `OEP_XXXX/preguntas_raw.json` | Preguntas estructuradas por Claude desde el OCR |
-| `OEP_XXXX/preguntas_validadas.json` | Solo las que pasan validación + cruce con plantilla |
-| `OEP_XXXX/preguntas_finales.json` | Con explicación, iaFallo, cita del temario |
-| `OEP_XXXX/questions-oep_XXXX.js` | Listo para copiar a `iaiipp/data/` |
+| `texto/AÑO.json` | Enunciados y opciones extraídos de los cuadernillos |
+| `claves.json` | Plantillas oficiales de respuestas (`t` test, `s` supuestos) |
+| `revisa_temas.py` | Tema asignado a mano a las preguntas que no citan artículo |
+| `apuntes/` | Temas sin una ley detrás: 5, 28, 48, 49 y 50 |
 
-## Dependencias
+## Preguntas propias
 
-### Mínimas (descarga + plantilla)
-Ya las tienes:
-- `curl` ✓
-- `pdftotext` (poppler-utils) ✓
-- Python 3 ✓
+Hay 434. Las `q-` son las 108 de la primera versión y solo viven en `data/propias.json`. Las `p-` salen de `nuevas/*.json` (formato en `nuevas/README.md`).
 
-### Para procesar el enunciado escaneado (OCR)
-```powershell
-# Tesseract OCR + idioma español
-choco install tesseract --params "/InstallationPath:C:\tesseract"
-choco install tesseract-spa-data
+- `propias.mjs` rechaza una pregunta si la cita no es literal, el artículo no es del tema, falta explicar un distractor o se parece demasiado a otra. No comprueba que la respuesta sea la correcta.
+- Eso se revisa a mano. En la tanda de diciembre de 2026, una IA redactó las preguntas y otra las resolvió sin ver la solución: coincidieron todas. No las ha revisado una persona experta en la materia.
+- Para retirar una, añade su identificador a `nuevas/descartadas.txt` y vuelve a ejecutar el script.
+- Si cambias un enunciado, cambia su identificador y se pierde el progreso guardado de esa pregunta.
+- Tras una reforma legal, el script avisa de las citas que han dejado de ser literales.
 
-# Poppler con pdftoppm (rasterización PDF -> PNG)
-choco install poppler
-```
+Del Reglamento de 1981 solo se guardan los artículos vigentes según el RD 190/1996 (disposiciones derogatoria única y transitoria tercera): 108 a 111, 124, 277 a 324, 328 a 332 y 334 a 343.
 
-Verificar: `where tesseract` y `where pdftoppm` deben devolver una ruta.
+## Añadir una convocatoria
 
-### Para estructurar y enriquecer con IA
-```bash
-pip install anthropic
-$env:ANTHROPIC_API_KEY = "sk-ant-..."   # tu API key
-```
+1. Crea `texto/AÑO.json` con el mismo formato que el último y añade su plantilla **definitiva** a `claves.json`.
+2. Ejecuta `enlaza.py` y revisa a mano los temas dudosos en `revisa_temas.py`.
+3. Añade sus cortes y fechas a `CONVOCATORIAS` en `js/nucleo.js`.
+4. Si cambia el programa, actualiza `data/temas.json`.
+5. Ejecuta `npm test` y `node scripts/cuaderno.mjs`.
 
-Coste estimado por convocatoria (120 preguntas):
-- Estructurar OCR → JSON: ~$0,30 (Sonnet 4.6, ~10 chunks)
-- Generar explicaciones + iaFallo + temario: ~$2,50 (120 × ~$0,02)
-- **Total: ~$2,80 por año** = ~$20 los 7 años (2018–2024)
+## Fuentes
 
-## Uso
+- Programa y bases: BOE-A-2026-13226. El programa coincide con el de 2024.
+- Exámenes y plantillas: Instituciones Penitenciarias y ACAIP. Los de 2024 a 2026 están completos. De los anteriores se han descartado las preguntas ilegibles en el escaneo.
+- Plantilla de 2025: publicada el 19 de enero de 2026. No se ha localizado una definitiva posterior.
+- Notas de corte: acuerdo del tribunal de 6 de noviembre de 2026, contrastado con las tablas de esferaoposiciones.com y prisionesformacion.com. Antes de 2023 el examen tenía otra estructura y los cortes no son comparables.
 
-### Procesar todo OEP 2024 de una sola tacada
-```bash
-python pipeline_oficial.py todo OEP_2024
-```
+## Scripts anteriores
 
-### O paso a paso (recomendado la primera vez)
-```bash
-python pipeline_oficial.py descargar OEP_2024     # 5s
-python pipeline_oficial.py plantilla OEP_2024     # 1s, sin IA
-python pipeline_oficial.py ocr OEP_2024           # 5-15 min
-python pipeline_oficial.py estructurar OEP_2024   # 2 min
-python pipeline_oficial.py validar OEP_2024       # 1s
-python pipeline_oficial.py explicar OEP_2024      # 8 min
-python pipeline_oficial.py export OEP_2024        # 1s
-```
-
-### Cargar en la app
-```bash
-copy oficial/OEP_2024/questions-oep_2024.js iaiipp/data/
-```
-
-Y en `iaiipp/index.html`, añade después de `data/questions.js`:
-```html
-<script src="data/questions-oep_2024.js"></script>
-```
-
-Tu `data.js` ya consume `window.IIAPP.QUESTIONS`. Para incluir las oficiales,
-extiende ese array al cargar:
-```js
-// al inicio de js/data.js, opcional
-if (window.IIAPP.OFFICIAL_QUESTIONS) {
-  window.IIAPP.QUESTIONS.push(...window.IIAPP.OFFICIAL_QUESTIONS);
-}
-```
-
-## Añadir más convocatorias
-
-Edita `sources.json` para incluir las URLs de descarga de cada año. Las URLs
-suelen venir de la página del item en ACAIP (formato
-`...item/download/NNNN_HASH`). Para conseguirlas:
-
-1. Ir a https://www.acaip.es/areas/concursos-oposiciones/oposiciones/cuerpo-ayudantes
-2. Abrir cada item de convocatoria
-3. Click derecho sobre cada PDF → "Copiar dirección del enlace"
-4. Pegar en `sources.json` bajo la convocatoria correspondiente
-
-Si una convocatoria no está en ACAIP, usar respaldos:
-- `funcionarioprisiones.com/examenes-anteriores/`
-- `lusalprisiones.com/examen-test-supuestos-XXXX-ayudantes-iipp`
-- `aladinoprisiones.com` (archivo histórico desde 1996)
-
-## Generación del temario (`data/temario_full.js`)
-
-El temario desarrollado se genera con **`pipeline_temario_oficial.py`**, que
-extrae el articulado íntegro de los HTML consolidados del BOE cacheados en
-`oficial/boe/` (sin IA, sin red si la caché existe). Uso:
-
-```bash
-python pipeline_temario_oficial.py
-```
-
-> `_legacy/pipeline_temario_boe.py` está **superseded** por
-> `pipeline_temario_oficial.py` (estructura de temas antigua, sin epígrafes
-> oficiales ni manejo de variantes bis/ter). Conservado solo como referencia;
-> no lo ejecutes.
-
-## Marco legal
-
-Los exámenes oficiales son **dominio público** según el art. 13 del Texto
-Refundido de la Ley de Propiedad Intelectual (TRLPI). Puedes:
-
-- Descargar y reproducir los enunciados y plantillas íntegros
-- Usarlos comercialmente con atribución
-- Generar tus propias explicaciones a partir de ellos
-
-NO puedes copiar literalmente las explicaciones publicadas por terceros
-(Funcionarioprisiones, Lusal, OpositaTest, ACAIP, GoKoan) — esas sí tienen
-copyright. Por eso este pipeline genera explicaciones nuevas con Claude.
-
-## Validación humana recomendada
-
-Las primeras 100 preguntas de cada lote conviene revisarlas a mano:
-1. Compara la respuesta marcada con la plantilla (auto-cruce ya lo hace)
-2. Lee la explicación generada — si suena vaga o inventa una referencia, descarta
-3. Verifica que la cita del temario es real (busca en BOE el artículo citado)
-
-Tras validar 100 muestras y ajustar el prompt, calidad estable. Después puedes
-batchear con muestreo del 10%.
-
-## Roadmap
-
-- [ ] Añadir scraping automático de URLs ACAIP (parsear listado del área de oposiciones)
-- [ ] Modo `--retry` para reintentar solo preguntas que fallaron en JSON
-- [ ] Soporte de prompt caching de Anthropic (5 min ephemeral, baja coste explicación 60%)
-- [ ] Exportador a SQL para insertar directamente en Supabase
-- [ ] Detección automática de cambios legales por año (CP 2015, RP, LOPDGDD)
+`pipeline_oficial.py`, `pipeline_temario_oficial.py`, `parse_plantilla.py` y `_legacy/` generaban los archivos de la versión anterior. La app ya no los usa.

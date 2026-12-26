@@ -1,0 +1,958 @@
+{
+ "anio": "2020",
+ "nombre": "OEP 2020",
+ "fecha": "2021-11-14",
+ "test": [
+  {
+   "n": 1,
+   "reserva": false,
+   "enunciado": "Las autoridades o funcionarios públicos que se negaren abiertamente a dar el debido cumplimiento a resoluciones judiciales, decisiones u órdenes de la autoridad superior, dictadas dentro del ámbito de su respectiva competencia y revestidas de las formalidades legales, cometen un delito de:",
+   "opciones": {
+    "A": "Denegación de auxilio tipificado en el artículo 412.1 del Código Penal.",
+    "B": "Desobediencia tipificada en el artículo 410.1 del Código Penal.",
+    "C": "Prevaricación administrativa tipificada en el artículo 404 del Código Penal.",
+    "D": "Actividades prohibidas a los funcionarios públicos tipificadas en el artículo 439 del Código Penal."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 2,
+   "reserva": false,
+   "enunciado": "De conformidad con lo establecido en el artículo 15 bis de la Ley Orgánica General Penitenciaria, el tratamiento de los datos personales de los internos se regirá por lo previsto en:",
+   "opciones": {
+    "A": "La Ley Orgánica 8/2018, de 15 de diciembre.",
+    "B": "La Ley Orgánica 7/2021, de 26 de mayo.",
+    "C": "El Reglamento (UE) 2016/679.",
+    "D": "La Ley Orgánica 15/1999, de 3 de diciembre."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 4,
+   "reserva": false,
+   "enunciado": "Según los autores Garrido, López y Ross (2001), la competencia social engloba recursos personales clasificables en tres grandes áreas:",
+   "opciones": {
+    "A": "Área cognitiva, área sensitiva y área motora.",
+    "B": "Área conductual, área psicosocial y área sensitiva.",
+    "C": "Área emocional, área cognitiva y área conductual.",
+    "D": "Área cognitiva, área psicosocial y área conductual."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 5,
+   "reserva": false,
+   "enunciado": "Señale la respuesta incorrecta. A tenor de lo dispuesto en el artículo 51.1 del Reglamento Penitenciario, se consideran artículos u objetos no autorizados:",
+   "opciones": {
+    "A": "Todos aquellos que puedan suponer un peligro para la seguridad, la ordenada convivencia o la salud.",
+    "B": "Todos aquellos que no se encuentren expresamente autorizados por las normas de régimen interior del Establecimiento.",
+    "C": "Los que contengan alcohol y los productos alimenticios.",
+    "D": "Los que exijan para su control una manipulación que implique riesgo de deterioro."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 8,
+   "reserva": false,
+   "enunciado": "Señale cuál fue considerada originalmente una jerga delincuencia:",
+   "opciones": {
+    "A": "Wolof.",
+    "B": "Amhárico.",
+    "C": "Lunfardo.",
+    "D": "Tagalo."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 11,
+   "reserva": false,
+   "enunciado": "Conforme a lo establecido en el artículo 35 del Reglamento Penitenciario, cuando no medien razones de urgencia, la salida de internos para consulta o ingreso, en su caso, en centros hospitalarios no penitenciarios será acordada por:",
+   "opciones": {
+    "A": "El Consejo de Dirección.",
+    "B": "El Centro Directivo.",
+    "C": "La Junta de Tratamiento.",
+    "D": "El Director del centro penitenciario."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 12,
+   "reserva": false,
+   "enunciado": "De acuerdo con lo establecido en el artículo 24 del Reglamento Penitenciario, si quince días antes de la fecha propuesta para la libertad definitiva no se hubiese recibido respuesta de la autoridad judicial competente, el Director del establecimiento:",
+   "opciones": {
+    "A": "Procederá a liberar al recluso.",
+    "B": "En ningún caso podrá proceder a liberar al recluso en la fecha propuesta.",
+    "C": "Reiterará la propuesta al Juzgado de Vigilancia Penitenciaria, significándole que, de no recibirse orden expresa en contrario, se procederá a liberar al recluso en la fecha propuesta.",
+    "D": "Reiterará la propuesta al Tribunal sentenciador, significándole que, de no recibirse orden expresa en contrario, se procederá a liberar al recluso en la fecha propuesta."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 17,
+   "reserva": false,
+   "enunciado": "El IIl Plan para la igualdad de género en la Administración General del Estado y en los Organismos Públicos vinculados o dependientes de ella se articula en seis ejes de actuación donde se desarrollan medidas de carácter transversal (68 medidas). Señale cuál no es un eje de dicho Plan:",
+   "opciones": {
+    "A": "Sensibilización, formación y capacitación.",
+    "B": "Medidas instrumentales para una transformación organizativa.",
+    "C": "Interseccionalidad y situaciones de especial protección.",
+    "D": "Abuso de poder y techo de cristal."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 18,
+   "reserva": false,
+   "enunciado": "Señale [a respuesta incorrecta. A tenor de lo regulado en el artículo 6.1 de la Ley 45/2015, de 14 de octubre, de Voluntariado, se considerarán ámbitos de actuación del voluntariado:",
+   "opciones": {
+    "A": "Voluntariado institucional de cooperación.",
+    "B": "Voluntariado de protección civil.",
+    "C": "Voluntariado socio-sanitario.",
+    "D": "Voluntariado deportivo."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 19,
+   "reserva": false,
+   "enunciado": "Hay reincidencia, a los efectos de la circunstancia octava del artículo 22 del Código Penal, cuando al delinquir el culpable:",
+   "opciones": {
+    "A": "Haya sido condenado en sentencia por un delito comprendido en el mismo Título del Código Penal.",
+    "B": "Haya sido condenado ejecutoriamente por un delito comprendido en el mismo Título del Código Penal, siempre que sea de la misma naturaleza.",
+    "C": "Haya sido condenado por un delito de la misma naturaleza en sentencia definitiva.",
+    "D": "Haya sido condenado en sentencia por un delito del Código Penal."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 25,
+   "reserva": false,
+   "enunciado": "A tenor de lo dispuesto en el artículo 96.2 del Reglamento Penitenciario, en el caso de detenidos y presos extremadamente peligrosos o manifiestamente inadaptados al régimen ordinario, se les podrá aplicar las normas previstas para los Establecimientos de cumplimiento de régimen cerrado, a propuesta de:",
+   "opciones": {
+    "A": "La Junta de Tratamiento y con la aprobación del Juez de Vigilancia.",
+    "B": "El Consejo de Dirección y con la aprobación del Centro Directivo.",
+    "C": "La Junta de Tratamiento y con la aprobación del Centro Directivo.",
+    "D": "El Director y con la aprobación del Juez de Vigilancia."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 26,
+   "reserva": false,
+   "enunciado": "Señale la respuesta incorrecta. A tenor de lo dispuesto en el artículo 92.2 del Reglamento Penitenciario, procederá, en todo caso, la propuesta de reasignación de la modalidad en el sistema de vida de los penados destinados en departamentos especiales, que muestren una evolución positiva, ponderando, entre otros, factores tales como:",
+   "opciones": {
+    "A": "Cancelación de sanciones o ausencia de las mismas durante períodos prolongados de tiempo.",
+    "B": "Una adecuada relación con los demás.",
+    "C": "El tiempo transcurrido en esta modalidad de vida.",
+    "D": "Interés por la participación y colaboración en las actividades programadas."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 32,
+   "reserva": false,
+   "enunciado": "Señale la respuesta incorrecta. Los instrumentos contenidos en el artículo 2.2 de la Ley 23/2014, de 20 de noviembre, de Reconocimiento Mutuo de Resoluciones Penales en la Unión Europea, son los siguientes:",
+   "opciones": {
+    "A": "Resolución por la que se impone una pena o medida privativa de libertad.",
+    "B": "Resolución de libertad vigilada.",
+    "C": "Resolución sobre medidas de vigilancia de la libertad condicional.",
+    "D": "Resolución de decomiso."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 33,
+   "reserva": false,
+   "enunciado": "Según lo dispuesto en el artículo 228 del Tratado de Funcionamiento de la Unión Europea, si el Defensor del Pueblo Europeo dejare de cumplir las condiciones necesarias para el ejercicio de sus funciones o hubiera cometido una falta grave, podrá ser destituido por:",
+   "opciones": {
+    "A": "El Tribunal de Justicia a petición del Consejo de Europa.",
+    "B": "El Consejo Europeo a petición del Parlamento Europeo.",
+    "C": "El Tribunal de Justicia a petición del Parlamento Europeo.",
+    "D": "El Parlamento Europeo a petición del Consejo Europeo."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 34,
+   "reserva": false,
+   "enunciado": "Según el artículo 11 de la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno, el Portal de la Transparencia contendrá información publicada de acuerdo con las prescripciones técnicas que se establezcan y que deberán adecuarse a los principios de:",
+   "opciones": {
+    "A": "Reutilización, Interoperabilidad, Accesibilidad.",
+    "B": "Accesibilidad, Interoperabilidad e Información.",
+    "C": "Información, Interoperabilidad, Reutilización.",
+    "D": "Accesibilidad, Reutilización, Información."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 36,
+   "reserva": false,
+   "enunciado": "Según el artículo 90.3 del Reglamento Penitenciario, en los centros con módulos o departamentos de régimen cerrado se diseñará un programa de intervención específico que garantice la atención personalizada a los internos que se encuentren en dicho régimen:",
+   "opciones": {
+    "A": "Por Juntas de Tratamiento, especializadas y estables.",
+    "B": "Por Juntas de Tratamiento, específicas y rotatorias.",
+    "C": "Por Equipos Técnicos, especializados y estables.",
+    "D": "Por Equipos Técnicos, específicos y rotatorios."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 37,
+   "reserva": false,
+   "enunciado": "Los recursos derivados de los cánones del uso de las viviendas para personal de Instituciones Penitenciarias en los centros penitenciarios serán:",
+   "opciones": {
+    "A": "Gestionados por el Administrador del Centro Penitenciario, previa autorización del Director en su caso, para sufragar gastos propios del Centro.",
+    "B": "Ingresados en el Tesoro Público.",
+    "C": "Gestionados por el Administrador del Centro Penitenciario, previa autorización de la Junta Económica- Administrativa, para sufragar gastos propios del Centro.",
+    "D": "Ingresados en la cuenta extrapresupuestaria de Trabajo Penitenciario y Formación para el Empleo."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 39,
+   "reserva": false,
+   "enunciado": "Según dispone el Estatuto, aprobado por Real Decreto 122/2015, de 27 de febrero, el Director Gerente de la Entidad de Derecho Público Trabajo Penitenciario y Formación para el Empleo:",
+   "opciones": {
+    "A": "Aprueba los planes generales de actuación de la Entidad.",
+    "B": "Convoca y preside el Consejo de Administración.",
+    "C": "Desempeña las funciones de Secretario del Consejo de Administración, con voz y voto.",
+    "D": "Rinde."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 41,
+   "reserva": false,
+   "enunciado": "Según el artículo 611.4 de la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial, son órganos técnicos del Consejo General del Poder Judicial:",
+   "opciones": {
+    "A": "La Comisión Permanente y la Comisión Disciplinaria.",
+    "B": "La Comisión de Asuntos Económicos y el Servicio de Inspección.",
+    "C": "La Escuela Judicial y la Oficina de Comunicación.",
+    "D": "La Comisión de Igualdad y la Secretaría General."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 42,
+   "reserva": false,
+   "enunciado": "Conforme al mandato del artículo 76 de la Ley Orgánica General Penitenciaria, en relación al paso a un establecimiento de régimen cerrado de un recluso, la función del Juez de Vigilancia Penitenciaria consiste en:",
+   "opciones": {
+    "A": "Autorizar.",
+    "B": "Conocer. 1.",
+    "C": "Proponer.",
+    "D": "Aprobar."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 46,
+   "reserva": false,
+   "enunciado": "Señale la respuesta incorrecta. Según lo regulado en la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público:",
+   "opciones": {
+    "A": "Los Secretarios generales técnicos, bajo la inmediata dependencia del Ministro, tendrán las competencias Sobre servicios comunes que les atribuya el Real Decreto de estructura del Departamento y, en todo caso, — las relativas a asistencia jurídica y publicaciones.",
+    "B": "Los Secretarios generales, con categoría de Subsecretario, serán nombrados y separados por Real Decreto del Consejo de Ministros, a propuesta del titular del Ministerio o del Presidente del Gobierno.",
+    "C": "Los Subsecretarios se responsabilizan del asesoramiento jurídico al Ministro en el desarrollo de las funciones que a éste le corresponden y, en particular, en el ejercicio de su potestad normativa y en la producción de los actos administrativos de la competencia de aquél, así como a los demás órganos del Ministerio.",
+    "D": "Los Subdirectores Generales serán nombrados, respetando los principios de igualdad, mérito y capacidad, y cesados por el Ministro, Secretario de Estado o Subsecretario del que dependan."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 47,
+   "reserva": false,
+   "enunciado": "Según el artículo 291 del Reglamento Penitenciario, en relación al régimen económico y administrativo de los Establecimientos Penitenciarios, la previsión de necesidades se hará de la siguiente forma:",
+   "opciones": {
+    "A": "El Director del Centro Penitenciario, una vez haya informado la Junta Económico-Administrativa, deberá remitir al Centro Directivo, antes del 1 de abril de cada año natural, la previsión de necesidades presupuestarias para el siguiente ejercicio.",
+    "B": "El Administrador del Centro Penitenciario, una vez haya informado la Junta Económico-Administrativa, deberá remitir al Centro Directivo, antes del 1 de abril de cada año natural, la previsión de necesidades presupuestarias para el siguiente ejercicio.",
+    "C": "La Junta Económico-Administrativa del Centro Penitenciario, una vez informado el Director, deberá remitir al Centro Directivo, antes del 1 de abril de cada año natural, la previsión de necesidades presupuestarias para el siguiente ejercicio.",
+    "D": "El Director del Centro Penitenciario autorizará a la Junta Económico-Administrativa, una vez informado el Administrador, para la remisión al Centro Directivo, antes del 1 de abril de cada año natural, la previsión de necesidades presupuestarias para el siguiente ejercicio."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 48,
+   "reserva": false,
+   "enunciado": "De conformidad con lo dispuesto en el artículo 158 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, la adjudicación de un contrato cuando el único criterio para seleccionar al adjudicatario sea el del precio y no haya ofertas incursas en presunción de anormalidad, deberá recaer:",
+   "opciones": {
+    "A": "En el plazo máximo de quince días a contar desde la apertura de las proposiciones.",
+    "B": "En el plazo máximo de quince días a contar desde el siguiente al de apertura de las proposiciones.",
+    "C": "En el plazo máximo de dos meses a contar desde el siguiente al de apertura de las proposiciones.",
+    "D": "En el plazo máximo de dos meses a contar desde la apertura de las proposiciones."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 51,
+   "reserva": false,
+   "enunciado": "En relación a la pena de localización permanente:",
+   "opciones": {
+    "A": "En los casos en los que la localización permanente esté prevista como pena principal, el Juez deberá acordar en sentencia que esta pena se cumpla los sábados, domingos y días festivos en el centro penitenciario más próximo al domicilio del penado.",
+    "B": "Lalocalización permanente tendrá una duración de hasta un año.",
+    "C": "El cumplimiento de la pena de localización permanente obliga al penado a permanecer en su domicilio o en Un lugar determinado, fijado por el Juez, en todo caso, en auto motivado.",
+    "D": "Si el condenado a pena de localización permanente, la incumpliera, el Juez o Tribunal sentenciador, deducirá testimonio para proceder de conformidad con lo que dispone el artículo 468 del Código Penal."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 52,
+   "reserva": false,
+   "enunciado": "En el delito de realización arbitraria del propio derecho, el Código Penal recoge, en su artículo 455, una circunstancia que, concurriendo en la ejecución del delito, viene a incrementar la pena a imponer al autor. Señale cuál es:",
+   "opciones": {
+    "A": "Hacer uso de medios técnicos y electrónicos.",
+    "B": "Hacer uso de vehículo a motor.",
+    "C": "La realización arbitraria del propio derecho no está regulada en el artículo 455.",
+    "D": "Hacer uso de armas u objetos peligrosos."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 53,
+   "reserva": false,
+   "enunciado": "Según el artículo 61 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público:",
+   "opciones": {
+    "A": "Los órganos de selección no podrán, en ningún caso, proponer el acceso a la condición de funcionario de un número superior de aprobados al de plazas convocadas.",
+    "B": "Los sistemas selectivos de funcionarios de carrera serán los de oposición y concurso-oposición que deberán incluir, en todo caso, una o varias pruebas para determinar la capacidad de los aspirantes y establecer el orden de prelación.",
+    "C": "Los sistemas selectivos de funcionarios de carrera no podrán proponer en ningún caso el sistema de concurso.",
+    "D": "Los sistemas selectivos de funcionarios de carrera serán los de oposición, concurso y concurso-oposición que deberán incluir, en todo caso, varias pruebas para determinar la capacidad de los aspirantes y establecer el orden de prelación."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 54,
+   "reserva": false,
+   "enunciado": "Conforme al artículo 125 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, la resolución de un recurso extraordinario de revisión compete:",
+   "opciones": {
+    "A": "Al titular del Departamento, con independencia de quien sea el órgano que dictó el acto firme que se impugna.",
+    "B": "Al inmediato superior jerárquico del órgano que dictó el acto firme que se impugna.",
+    "C": "Al Ministerio de Justicia.",
+    "D": "Al órgano que dictó el acto firme que se impugna."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 55,
+   "reserva": false,
+   "enunciado": "Si a la provocación hubiese seguido la perpetración del delito, se castigará como:",
+   "opciones": {
+    "A": "Proposición.",
+    "B": "Consumación.",
+    "C": "Inducción.",
+    "D": "Conspiración."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 56,
+   "reserva": false,
+   "enunciado": "El recurso de reforma en materia de revisión de grado efectuada por la Central Penitenciaria de Observación se interpone:",
+   "opciones": {
+    "A": "Ante el Tribunal Sentenciador, que también resuelve.).",
+    "B": "Ante el Tribunal Sentenciador y si el penado cumple varias penas, en concreto, ante el que hubiere dictado la última sentencia firme, que también resuelve.",
+    "C": "Ante el Juez de Vigilancia Penitenciaria competente por razón del territorio 0, en su caso, por competencia objetiva, que también resuelve.",
+    "D": "Ante el Juez de Vigilancia Penitenciaria competente por razón del territorio 0, en su caso, por competencia objetiva, que ha de llevarlo en plazo de 5 días, al Tribunal Sentenciador y si el penado cumple varias penas, en concreto, ante el que hubiere dictado la última sentencia firme, que también resuelve."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 58,
+   "reserva": false,
+   "enunciado": "Señale la respuesta incorrecta. En relación con lo dispuesto en el artículo 265 de la Ley de Enjuiciamiento Criminal, la denuncia podrá hacerse:",
+   "opciones": {
+    "A": "De palabra.",
+    "B": "Por escrito.",
+    "C": "Personalmente.",
+    "D": "Por medio de mandatario con poder general."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 59,
+   "reserva": false,
+   "enunciado": "A tenor del artículo 8.5 de la Ley 45/2015, de 14 de octubre, de Voluntariado, no podrán ser voluntarias aquellas personas que tengan antecedentes penales no cancelados por delitos:",
+   "opciones": {
+    "A": "De cualquier tipo.",
+    "B": "De hurto.",
+    "C": "De terrorismo, en cualquier caso.",
+    "D": "De violencia doméstica."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 60,
+   "reserva": false,
+   "enunciado": "Señale la respuesta incorrecta. Conforme al artículo 27 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, sobre la validez y eficacia de las copias realizadas en las Administraciones Públicas:",
+   "opciones": {
+    "A": "Los interesados podrán solicitar, en cualquier momento, la expedición de copias auténticas de los documentos públicos administrativos que hayan sido válidamente emitidos por las Administraciones Públicas.",
+    "B": "Para garantizar la identidad y contenido de las copias electrónicas o en papel, y por tanto su carácter de copias auténticas, las Administraciones Públicas deberán ajustarse, entre otras reglas, a lo previsto en el Esquema Nacional de Interoperabilidad, el Esquema Nacional de Seguridad y sus normas técnicas de desarrollo.",
+    "C": "Las copias auténticas tendrán la misma validez y eficacia que los documentos originales.",
+    "D": "Las copias auténticas de documentos privados surten únicamente efectos administrativos. Las copias auténticas realizadas por una Administración Pública únicamente tienen validez en la Administración Pública solicitante."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 61,
+   "reserva": false,
+   "enunciado": "De conformidad con lo dispuesto en el artículo 41 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria, los estados de ingresos de los presupuestos se estructurarán de acuerdo con las siguientes clasificaciones:",
+   "opciones": {
+    "A": "Orgánica, por programas y económica.",
+    "B": "Orgánica, funcional y económica.",
+    "C": "Orgánica y por programas.",
+    "D": "Orgánica y económica."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 63,
+   "reserva": false,
+   "enunciado": "De conformidad con lo dispuesto en el artículo 1.5.a) del Real Decreto 734/2020, de 4 se desarrolla la estructura orgánica básica del Ministerio del Interior, depende de la Se Seguridad, con rango de órgano directivo:",
+   "opciones": {
+    "A": "La Dirección General de Coordinación y Estudios.",
+    "B": "La Dirección General de Política Interior.",
+    "C": "La Dirección General de Tráfico.",
+    "D": "La."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 65,
+   "reserva": false,
+   "enunciado": "De conformidad con el artículo 153 de la Constitución Española, el control de la actividad de los órganos de la administración autónoma y sus normas reglamentarias, se llevará a cabo por:",
+   "opciones": {
+    "A": "El Tribunal Constitucional.",
+    "B": "El Gobierno.",
+    "C": "El Tribunal de Cuentas.",
+    "D": "La jurisdicción contencioso administrativa."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 66,
+   "reserva": false,
+   "enunciado": "La norma general que establece el artículo 24.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas en lo que respecta al silencio administrativo es:",
+   "opciones": {
+    "A": "En los procedimientos iniciados a solicitud del interesado, vencido el plazo máximo legalmente establecido sin haberse notificado resolución expresa, el interesado está legitimado para entender estimada su solicitud.",
+    "B": "En los procedimientos iniciados a solicitud del interesado, vencido el plazo máximo legalmente establecido sin haberse notificado resolución expresa, el interesado está legitimado para entender desestimada su solicitud.",
+    "C": "En los procedimientos iniciados de oficio, vencido el plazo máximo legalmente establecido sin haberse notificado resolución expresa, el interesado está legitimado para entender estimada su solicitud.",
+    "D": "En los procedimientos relativos al derecho de petición, vencido el plazo máximo legalmente establecido sin haberse notificado resolución expresa, el interesado está legitimado para entender estimada su solicitud."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 67,
+   "reserva": false,
+   "enunciado": "Los miembros del Comité Ejecutivo del Banco Central Europeo:",
+   "opciones": {
+    "A": "Serán nombrados por el Consejo Europeo por mayoría cualificada y su mandato tendrá una duración de ocho años y no será renovable.",
+    "B": "Serán nombrados por el Parlamento Europeo por mayoría simple y su mandato tendrá una duración de cinco años, pudiendo ser renovado una sola vez.",
+    "C": "Serán nombrados por el Consejo de Gobierno del Banco Central Europeo y su mandato tendrá una duración de seis años.",
+    "D": "Serán nombrados por el Consejo de Europa por mayoría simple y su mandato tendrá una duración de ocho años."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 68,
+   "reserva": false,
+   "enunciado": "Según dispone el artículo 129.1 del Reglamento Penitenciario, por razones de carácter educativo o cultural se podrá autorizar que un interno disponga de un ordenador personal. Con este fin se exigirá que:",
+   "opciones": {
+    "A": "El profesor o tutor presente una memoria justificativa de su necesidad o conveniencia para el desarrollo de la formación.",
+    "B": "La Junta de Tratamiento avale ante el Consejo de Dirección la memoria justificativa presentada por el docente.",
+    "C": "El interno presente una memoria justificativa de la necesidad avalada por el Profesor o Tutor.",
+    "D": "La actividad formativa o cultural se encuentre avalada por la Comisión Disciplinaria y no forme parte del catálogo de actividades prohibidas."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 71,
+   "reserva": false,
+   "enunciado": "Según el artículo 28 de la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública I y buen gobierno, constituye infracción Muy grave la siguiente conducta cuando sea culpable:",
+   "opciones": {
+    "A": "La omisión del trámite de intervención previa de los gastos, obligaciones o pagos cuando ésta resulte preceptiva.",
+    "B": "La omisión del trámite de interven preceptiva.",
+    "C": "La omisión del trámite de interven.",
+    "D": "La omisión del trámite de interven ción previa de los ingresos, obligaciones o pagos cuando ésta resulte ción previa de los gastos, ingresos o pagos cuando ésta resulte precepto?va. ción previa de los créditos, deuda y reparos cuando ésta resulte preceptiva."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 77,
+   "reserva": false,
+   "enunciado": "De acuerdo con los artículos 510 y 510 bis del Código Penal, ¿quiénes pueden cometer un delito de odio contra una persona determinada por motivos antisemitas?",
+   "opciones": {
+    "A": "Sólo las personas físicas.",
+    "B": "Como se refieren a delitos cometidos exclusivamente por medios de difusión, sólo las personas jurídicas.",
+    "C": "Personas físicas y jurídicas.",
+    "D": "Como se refieren a delitos cometidos exclusivamente por miembros de asociaciones o partidos políticos, sólo personas físicas, con independencia de la responsabilidad civil que pueda recaer en la organización."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 78,
+   "reserva": false,
+   "enunciado": "En relación a la pena de prisión permanente revisable:",
+   "opciones": {
+    "A": "La clasificación del condenado en tercer grado no podrá efectuarse hasta el cumplimiento de 15 años de prisión efectiva, en el caso de que el penado lo hubiera sido por delito del Capítulo VII del Título XXII del Libro II del Código Penal.",
+    "B": "El penado no podrá disfrutar de permisos de salida hasta que haya cumplido un mínimo de 12 años de prisión, en el caso de que el penado lo hubiera sido por delito del Capítulo VII del Título XXII del Libro II del Código Penal.",
+    "C": "La clasificación del condenado en tercer grado deberá ser autorizada por el Juzgado de Vigilancia Penitenciaria, previo pronóstico individualizado y favorable de reinserción social.",
+    "D": "La pena de prisión permanente será revisada de conformidad con lo dispuesto en el artículo 90 del Código Penal."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 79,
+   "reserva": false,
+   "enunciado": "A tenor del artículo 136 del Código Penal, los plazos de cancelación de antecedentes penales serán de:",
+   "opciones": {
+    "A": "Tres meses para las penas leves.",
+    "B": "Dos años para las penas que no excedan de doce meses y las impuestas por delitos imprudentes.",
+    "C": "Seis años para las penas menos graves superiores a tres años impuestas por delitos dolosos.",
+    "D": "Doce años para las penas graves, impuestas por delitos dolosos."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 80,
+   "reserva": false,
+   "enunciado": "Según el artículo 78.1 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria se entienden por anticipos de caja fija:",
+   "opciones": {
+    "A": "Las provisiones de fondos de carácter extrapresupuestario y permanente que se realicen a pagadurías, cajas y habilitaciones para la atención inmediata y posterior aplicación al capítulo de gastos corrientes en bienes y servicios del presupuesto del año en que se realicen, de gastos periódicos o repetitivos.",
+    "B": "Las provisiones de fondos de carácter presupuestario y permanente que se realicen a pagadurías, cajas y habilitaciones para la atención inmediata y posterior aplicación al capítulo de gastos corrientes en bienes y servicios del presupuesto del año en que se realicen, de gastos periódicos o repetitivos.",
+    "C": "Las provisiones de fondos de carácter extrapresupuestario y permanente que se realicen a pagadurías, cajas y habilitaciones para la atención inmediata y posterior aplicación al capítulo de gastos corrientes en bienes y servicios del presupuesto del año en que se realicen, de gastos no periódicos y no repetitivos.",
+    "D": "Las provisiones de fondos de carácter presupuestario y no permanente que se realicen a pagadurías, cajas y habilitaciones para la atención inmediata y posterior aplicación al capítulo de gastos corrientes en bienes y servicios del presupuesto del año en que se realicen, de gastos periódicos o repetitivos."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 81,
+   "reserva": false,
+   "enunciado": "Cuando en un procedimiento administrativo deban realizarse pruebas técnicas o análisis contradictorios o dirimentes propuestos por los interesados:",
+   "opciones": {
+    "A": "Se podrá suspender el plazo máximo legal para notificar la resolución que se dicte, pero no para resolver.",
+    "B": "Se podrá suspender el plazo máximo legal para resolver el procedimiento y notificar la resolución.",
+    "C": "No cabe suspender el plazo para resolver, ya que está establecido en una norma con rango de ley.",
+    "D": "El plazo para resolver los procedimientos administrativos es exclusivamente programático."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 82,
+   "reserva": false,
+   "enunciado": "El horario para la recogida, control y registro de paquetes destinados a los internos, será acordado por:",
+   "opciones": {
+    "A": "La Dirección del Centro.",
+    "B": "La Junta Económico-Administrativa.",
+    "C": "La Subdirección de Seguridad.",
+    "D": "El Consejo de Dirección."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 83,
+   "reserva": false,
+   "enunciado": "En relación con la prisión provisional y de conformidad con lo dispuesto en el artículo 508.1 de la Ley de Enjuiciamiento Criminal:",
+   "opciones": {
+    "A": "El juez o tribunal, siempre que lo considere oportuno, podrá acordar que la medida de prisión provisional del investigado o encausado se verifique en su domicilio, con las medidas de vigilancia que resulten necesarias.",
+    "B": "El juez o tribunal nunca puede acordar que la medida de prisión provisional del investigado o encausado se verifique en su domicilio.",
+    "C": "El juez o tribunal podrá acordar que la medida de prisión provisional del investigado o encausado se verifique en su domicilio y no podrá autorizar que el investigado lo abandone bajo ninguna circunstancia.",
+    "D": "El juez o tribunal podrá acordar que la medida de prisión provisional del investigado o encausado se verifique en su domicilio, con las medidas de vigilancia que resulten necesarias, cuando por razón de enfermedad el internamiento entrañe grave peligro para su salud."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 84,
+   "reserva": false,
+   "enunciado": "Conforme al artículo 36 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, señale si puede dictarse válidamente un acto administrativo de forma verbal:",
+   "opciones": {
+    "A": "Sí, siempre que no afecte a derechos fundamentales de terceros.",
+    "B": "Sí, aunque requiere que el destinatario de dicho acto haya firmado previamente la conformidad con esa forma de producción.",
+    "C": "Sí, pero requiere que, si se trata de resoluciones, el titular de la competencia autorice una relación de las que haya dictado de forma verbal, con expresión de su contenido.",
+    "D": "No, los actos administrativos sólo se producen válidamente de forma escrita."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 85,
+   "reserva": false,
+   "enunciado": "En el delito de injurias del artículo 496 del Código Penal, cuando se lleve a cabo contra una Asamblea Legislativa de Comunidad Autónoma hallándose en sesión, el acusado quedará exento de pena si:",
+   "opciones": {
+    "A": "Prueba la veracidad de las imputaciones.",
+    "B": "Se retracta de lo afirmado ante la Fiscalía y el Juez o Tribunal.",
+    "C": "No comete la injuria mediante publicidad.",
+    "D": "No comete la injuria percibiendo precio, recompensa o promesa."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 86,
+   "reserva": false,
+   "enunciado": "Señale la respuesta incorrecta. En el artículo 65 del Reglamento Penitenciario, que regula las medidas de seguridad interior, se encuentra contemplado:",
+   "opciones": {
+    "A": "La constitución de grupos especializados de funcionarios.",
+    "B": "La exploración radiológica.",
+    "C": "La asignación adecuada de destinos.",
+    "D": "Los cambios de celda."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 87,
+   "reserva": false,
+   "enunciado": "Según lo dispuesto en el artículo 101.1 de la Constitución Española, el Gobierno cesa:",
+   "opciones": {
+    "A": "Con la convocatoria de elecciones generales.",
+    "B": "Tras la celebración de elecciones generales.",
+    "C": "Con la admisión a trámite de una moción de censura.",
+    "D": "Con la toma de posesión del nuevo Presidente."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 88,
+   "reserva": false,
+   "enunciado": "A través del registro psicofisiológico del sistema neuromuscular y la actividad eléctrica producida por los músculos, ¿qué tipo de respuestas estaríamos registrando?",
+   "opciones": {
+    "A": "Electromiográficas.",
+    "B": "Electrodérmicas.",
+    "C": "Electroneuronales.",
+    "D": "Electroencefálicas."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 90,
+   "reserva": false,
+   "enunciado": "De acuerdo con lo establecido en el artículo 155 del Código Penal, en los delitos de lesiones, si ha mediado el consentimiento válida, libre, espontánea y expresamente emitido del ofendido:",
+   "opciones": {
+    "A": "Se impondrá la pena inferior en uno o dos grados.",
+    "B": "Se impondrá la pena en su mitad inferior.",
+    "C": "El culpable quedará exento de toda pena, salvo en el supuesto del artículo 156 del Código Penal.",
+    "D": "El consentimiento del ofendido en ningún caso tendrá repercusión en la determinación de la pena."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 91,
+   "reserva": false,
+   "enunciado": "De conformidad con lo dispuesto en el artículo 47.2 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria, en los compromisos de gasto de carácter plurianual el número de ejercicios a los que pueden aplicarse los gastos:",
+   "opciones": {
+    "A": "No será superior a tres.",
+    "B": "No será superior a cuatro.",
+    "C": "No será superior a cinco.",
+    "D": "No será superior a seis."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 94,
+   "reserva": false,
+   "enunciado": "Señale la respuesta incorrecta. De conformidad con lo establecido en el artículo 239 del Código Penal, se considerarán llaves falsas:",
+   "opciones": {
+    "A": "Las ganzúas u otros instrumentos análogos.",
+    "B": "Las llaves legítimas perdidas por el propietario.",
+    "C": "Las llaves legítimas obtenidas por cualquier medio.",
+    "D": "Cualesquiera otras que no sean las destinadas por el propietario para abrir la cerradura violentada por el reo."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 95,
+   "reserva": false,
+   "enunciado": "De acuerdo con lo establecido en el artículo 199 del Reglamento Penitenciario, recibida en el Establecimiento la resolución judicial de poner en libertad condicional a un penado, el Director la cumplimentará seguidamente remitiendo copia:",
+   "opciones": {
+    "A": "Al Tribunal Sentenciador y dando cuenta a la Junta de Tratamiento en la primera sesión que se celebre.",
+    "B": "Al Tribunal Sentenciador y dando cuenta al Consejo de Dirección en la primera sesión que se celebre.",
+    "C": "Al Centro Directivo y dando cuenta al Consejo de Dirección en la primera sesión que se celebre.",
+    "D": "Al Centro Directivo y dando cuenta a la Junta de Tratamiento en la primera sesión que se celebre."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 96,
+   "reserva": false,
+   "enunciado": "De conformidad con lo dispuesto en el artículo 61 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria, corresponde al Gobierno, a propuesta del Ministro de Hacienda y a iniciativa de los ministros afectados:",
+   "opciones": {
+    "A": "Autorizar las transferencias entre distintas secciones presupuestarias como consecuencia de reorganizaciones administrativas.",
+    "B": "Autorizar las transferencias no reservadas a la competencia del Consejo de Ministros que, conforme al artículo 63, no puedan acordarse directamente por los titulares de los departamentos afectados.",
+    "C": "Autorizar las incorporaciones de remanentes reguladas en el artículo 58.",
+    "D": "Autorizar las ampliaciones de crédito previstas en el artículo 54.1."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 97,
+   "reserva": false,
+   "enunciado": "En el condicionamiento operante, señale la diferencia entre un refuerzo positivo y un refuerzo negativo:",
+   "opciones": {
+    "A": "El refuerzo positivo es un estímulo que aumenta la respuesta y el refuerzo negativo disminuye la probabilidad de respuesta.",
+    "B": "El refuerzo negativo es un estímulo desagradable, que hace que la respuesta desaparezca y el refuerzo positivo es un estímulo que aumenta la respuesta.",
+    "C": "El condicionamiento operante no diferencia entre el refuerzo positivo y negativo.",
+    "D": "El refuerzo positivo es un estímulo que aumenta la respuesta y el refuerzo negativo es un estímulo desagradable cuya supresión aumenta la probabilidad de respuesta."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 98,
+   "reserva": false,
+   "enunciado": "A los efectos del artículo 97 del Código Penal, cuando se trate de una medida de seguridad privativa de libertad o de una medida de libertad vigilada que deba ejecutarse después del cumplimiento de una pena privativa de libertad:",
+   "opciones": {
+    "A": "El Juez o Tribunal sentenciador recabará directamente de las Administraciones, facultativos y profesionales que asistan al sometido a la medida de seguridad, los oportunos informes.",
+    "B": "En todo caso, el Juez o Tribunal sentenciador resolverá motivadamente, a la vista de la propuesta elevada por el Juzgado de Vigilancia Penitenciaria.",
+    "C": "El Juzgado de Vigilancia Penitenciaria estará obligado a elevar, al menos trimestralmente, una propuesta de mantenimiento, cese, sustitución o suspensión de la medida.",
+    "D": "El Juzgado de Vigilancia Penitenciaria, a la vista de los informes recabados, acordará el mantenimiento, cese, sustitución o suspensión de la medida."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 100,
+   "reserva": false,
+   "enunciado": "Según el artículo 9 del Código Penal, las disposiciones de su Título Preliminar:",
+   "opciones": {
+    "A": "Se aplicarán como supletorias a los delitos que se hallen penados por leyes especiales.",
+    "B": "Se aplicarán a los delitos que se hallen penados por leyes especiales.",
+    "C": "No se aplicarán a los delitos que se hallen penados por leyes especiales.",
+    "D": "Se aplicarán a los delitos que se hallen penados por leyes especiales, cuando expresamente lo prevea la ley especial."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 101,
+   "reserva": false,
+   "enunciado": "Conforme a lo dispuesto en el artículo 216.1 del Reglamento Penitenciario, cuando un interno se encuentre enfermo grave, se pondrá en conocimiento inmediatamente de sus familiares o allegados y, para las visitas, si aquel no pudiese desplazarse a los locutorios, se autorizará:",
+   "opciones": {
+    "A": "Que pueda comunicar con sus familiares en los locales habilitados para el desarrollo de las comunicaciones familiares, previstas en el artículo 45.5 del Reglamento Penitenciario.",
+    "B": "Que uno o dos familiares o allegados puedan comunicar con él en la enfermería del Centro.",
+    "C": "La acumulación de las comunicaciones orales que no pudiese disfrutar en una comunicación especial familiar, que no supere las tres horas de duración.",
+    "D": "Un incremento del número y duración de las comunicaciones telefónicas establecidas reglamentariamente."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 102,
+   "reserva": false,
+   "enunciado": "Conforme al artículo 78.1 del Código Penal, si a consecuencia de las limitaciones establecidas en el apartado 1 del artículo 76, la pena a cumplir resultase inferior a la mitad de la suma total de las impuestas, el Juez o Tribunal Sentenciador podrá acordar que:",
+   "opciones": {
+    "A": "Los permisos de salida, la clasificación en segundo grado y el cómputo de tiempo para la libertad condicional se refieran a la totalidad de las penas impuestas en las sentencias.",
+    "B": "Los beneficios penitenciarios, los permisos de salida, la clasificación en tercer grado y el cómputo de tiempo para la libertad condicional se refieran a la totalidad de las penas impuestas en las sentencias.",
+    "C": "Los beneficios penitenciarios, los permisos de salida, salidas programadas, clasificación en tercer grado y el cómputo de tiempo para el licenciamiento definitivo se refieran a la totalidad de las penas impuestas en las sentencias.",
+    "D": "Los beneficios penitenciarios, los permisos de salida, la clasificación en tercer grado y el cómputo de tiempo para la libertad provisional se refieran a la totalidad de las penas impuestas en las sentencias."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 103,
+   "reserva": false,
+   "enunciado": "Las conocidas como Reglas Nelson Mandela son:",
+   "opciones": {
+    "A": "Las Reglas Mínimas del Consejo de Europa para el tratamiento de los reclusos.",
+    "B": "Las Reglas Penitenciarias Europeas.",
+    "C": "Las Reglas Mínimas de las Naciones Unidas para el tratamiento de los reclusos.",
+    "D": "El Convenio Europeo de Derechos Humanos."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 105,
+   "reserva": false,
+   "enunciado": "Conforme al artículo 29 de la Ley Orgánica General Penitenciaria, un interno preventivo:",
+   "opciones": {
+    "A": "Podrá trabajar, pero no gozará de las mismas condiciones laborales establecidas para los penados.",
+    "B": "Podrá trabajar conforme a sus aptitudes e inclinaciones.",
+    "C": "No podrá trabajar en talleres productivos encuadrados en la relación laboral especial penitenciaria.",
+    "D": "No podrá trabajar, salvo autorización expresa de Trabajo Penitenciario y Formación para el Empleo."
+   },
+   "correcta": "B"
+  },
+  {
+   "n": 106,
+   "reserva": false,
+   "enunciado": "De conformidad con el Real Decreto 734/2020, de 4 de agosto, por el que se desarrolla la estructura orgánica básica del Ministerio del Interior, es un órgano directivo con nivel orgánico de subdirección general de la Secretaría General de Instituciones Penitenciarias:",
+   "opciones": {
+    "A": "La Subdirección General de Análisis e Inspección.",
+    "B": "La Subdirección General de Servicios Penitenciarios.",
+    "C": "La Subdirección General de Gestión Económica y Patrimonial.",
+    "D": "La Subdirección General de Coordinación de Sanidad Penitenciaria."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 107,
+   "reserva": false,
+   "enunciado": "Conforme al artículo 122 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, contra la resolución de un recurso de alzada:",
+   "opciones": {
+    "A": "No puede interponerse ningún otro recurso administrativo ordinario.",
+    "B": "Puede interponerse recurso ordinario.",
+    "C": "Puede interponerse recurso de súplica ante la Jurisdicción contenciosa.",
+    "D": "Puede interponerse recurso de reposición."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 108,
+   "reserva": false,
+   "enunciado": "De conformidad con el artículo 157.1 de la Constitución Española, los recursos de las Comunidades Autónomas no estarán constituidos por:",
+   "opciones": {
+    "A": "Impuestos cedidos total o parcialmente por el Estado.",
+    "B": "Recargos sobre impuestos estatales.",
+    "C": "Rendimientos procedentes de Patrimonio Nacional.",
+    "D": "El producto de las operaciones de crédito."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 109,
+   "reserva": false,
+   "enunciado": "Conforme al artículo 16 del Real Decreto 782/2001, de 6 de julio, por el que se regula la relación laboral de carácter especial de los penados que realicen actividades laborales en talleres penitenciarios y la protección de Seguridad Social de los sometidos a penas de trabajo en beneficio de la comunidad, el pago de las retribuciones de un interno trabajador se hará mediante ingreso mensual:",
+   "opciones": {
+    "A": "En la cartilla o cuenta de ahorro del interno o de la persona designada por el mismo.",
+    "B": "En la cuenta abierta a través del Fondo Fiduciario de cada Establecimiento.",
+    "C": "A través de transferencia en la cuenta de la entidad bancaria que designe el interno.",
+    "D": "En la cuenta de peculio del interno."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 110,
+   "reserva": false,
+   "enunciado": "Conforme al artículo 225 del Reglamento Penitenciario, la presencia de animales:",
+   "opciones": {
+    "A": "No se autorizará, como regla general, en los establecimientos penitenciarios.",
+    "B": "Se podrán autorizar animales de pequeño tamaño, pero solo en la celda.",
+    "C": "Nunca se podrá autorizar en los establecimientos penitenciarios.",
+    "D": "Se podrá permitir siempre que lo autorice la Consejería de Sanidad de la Comunidad Autónoma donde esté ubicado el centro penitenciario."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 112,
+   "reserva": false,
+   "enunciado": "Conforme al artículo 246 del Reglamento Penitenciario, el Instructor de un expediente disciplinario incoado a un interno:",
+   "opciones": {
+    "A": "Podrá participar en las deliberaciones de la Comisión Disciplinaria.",
+    "B": "Podrá participar en las deliberaciones de la Comisión Disciplinaria, si así se acuerda por dicho órgano colegiado.",
+    "C": "No podrá participar en las deliberaciones de la Comisión Disciplinaria.",
+    "D": "Podrá participar en las deliberaciones de la Comisión Disciplinaria, con voz pero sin voto C A — p — E."
+   },
+   "correcta": "C"
+  },
+  {
+   "n": 113,
+   "reserva": false,
+   "enunciado": "En relación a los órganos colegiados de las distintas Administraciones Públicas, señale cuál de las siguientes afirmaciones no se corresponde con lo regulado por la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público:",
+   "opciones": {
+    "A": "Los órganos colegiados tendrán un Secretario que podrá ser un miembro del propio órgano o una persona al servicio de la Administración Pública correspondiente.",
+    "B": "Todos los órganos colegiados se podrán constituir, convocar, celebrar sus sesiones, adoptar acuerdos y remitir actas tanto de forma presencial como a distancia, salvo que su reglamento interno recoja expresa y excepcionalmente lo contrario.",
+    "C": "Los órganos colegiados podrán establecer el régimen propio de convocatorias, si éste no está previsto por sus normas de funcionamiento.",
+    "D": "Los acuerdos serán adoptados por mayoría de votos salvo que el objeto de deliberación o acuerdo no figure incluido en el orden del día, en este caso se adoptarán por el voto favorable de las tres quintas partes de los miembros del órgano colegiado."
+   },
+   "correcta": "D"
+  },
+  {
+   "n": 114,
+   "reserva": false,
+   "enunciado": "De conformidad con el artículo 18 del Real Decreto 782/2001, de 6 de julio, por el que se regula la relación laboral de carácter especial de los penados que realicen actividades laborales en talleres penitenciarios y la protección de Seguridad Social de los sometidos a penas de trabajo en beneficio de la comunidad, cuando un interno trabajador disfruta de un permiso ordinario:",
+   "opciones": {
+    "A": "Podrá ausentarse del trabajo, previo aviso y justificación.",
+    "B": "No está contemplada la posibilidad de que el interno disfrute de permisos y ocupe simultáneamente un puesto de trabajo remunerado.",
+    "C": "Podrá ausentarse del trabajo, en cualquier tipo de permiso, siendo retribuidas las ausencias.",
+    "D": "No podrá ausentarse del trabajo, salvo en los supuestos de permisos extraordinarios."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 115,
+   "reserva": false,
+   "enunciado": "Señale cuál no es un principio previsto en el artículo 3 de la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia:",
+   "opciones": {
+    "A": "Las personas en situación de dependencia severa serán atendidas de manera preferente.",
+    "B": "La atención a las personas en situación de dependencia de forma integral e integrada.",
+    "C": "Las personas en situación de gran dependencia serán atendidas de manera preferente.",
+    "D": "La inclusión de la perspectiva de género, teniendo en cuenta las distintas necesidades de mujeres y hombres."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 117,
+   "reserva": false,
+   "enunciado": "De conformidad con lo dispuesto en el artículo 116 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, en qué tipos de contratos será necesaria la justificación adecuada en el expediente de un informe de insuficiencia de medios:",
+   "opciones": {
+    "A": "En los contratos de servicios.",
+    "B": "En los contratos de suministros.",
+    "C": "En los contratos de concesión de obras.",
+    "D": "En los contratos de obras."
+   },
+   "correcta": "A"
+  },
+  {
+   "n": 118,
+   "reserva": false,
+   "enunciado": "Conforme al artículo 219.4 del Reglamento Penitenciario, cuando un enfermo mental sea liberado definitivamente:",
+   "opciones": {
+    "A": "Se comunicará al Ministerio Fiscal a los efectos procedentes.",
+    "B": "Se comunicará inmediatamente a la Oficina Delegada de Trabajo Social del Ayuntamiento donde haya fijado su residencia.",
+    "C": "Se comunicará inmediatamente al Área de Colectivos Especiales del Centro Directivo.",
+    "D": "Se informará a la Delegación o Subdelegación del Gobierno de la provincia en la que radique el centro penitenciario."
+   },
+   "correcta": "A"
+  }
+ ],
+ "supuestos": [
+  {
+   "n": 5,
+   "caso": "La Secretaría General de Instituciones Penitenciarias, a través de la Subdirección General de Planificación y Gestión Económica, inicia la tramitación, por procedimiento abierto con pluralidad de criterios, del expediente de contratación para la adjudicación del servicio de transporte de personal del Centro Penitenciario de León, de conformidad con lo dispuesto en la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, con los siguientes datos principales: e — Envío del anuncio previo al Diario Oficial de la Unión Europea (DOUE) con fecha 01/09/2021. e — Envío del anuncio de licitación al DOUE con fecha 01/10/2021. e Enlalicitación se emplean medios electrónicos. e — Presupuesto de licitación 430.000,00 € (de los que 390.909,09 € corresponden al presupuesto neto de licitación y 39.090,91 € de 1.V.A. 10 %) e Periodo de ejecución inicial de dos años pr or otros dos años. e Los criterios para la adjudicación del contrato indicados en el Pliego de Cláusulas Administrativas Particulares (PCAP) son: el porcentaje de baja ofertada sobre el importe máximo de licitación y la modernidad de los vehículos, con una ponderación sobre la puntuación total del 55% y 45%, respectivamente. e Para asignar la puntuación del criterio de porcentaje de baja se aplicará la fórmula Bn x 55 / Bmax, siendo Bn = Baja de la oferta que se trate de puntuar y Bmax = Baja correspondiente a la oferta más económica de entre todos los licitadores. e Para asignar la puntuación criterio de la modernidad de los tres vehículos a ofertar incluidos en el Pliego de Prescripciones Técnicas (PPT) se asignarán 15 puntos a vehículos hasta 12 meses, 10 puntos a vehículos entre 12 y 24 meses y 5 puntos a vehículos entre 24 y 36 meses. e Alalicitación se presentan dos licitadores, siendo sus ofertas las siguientes: -. Empresa AAA: 350.000,00 € Baja de un 10,47 %; tres vehículos hasta 12 meses. -. Empresa BBB: 344.000,00 € Baja de un 12,00 %; tres vehículos entre 24 y 36 meses. e Para la apreciación de que la proposición es anormalmente baja, el PCAP tendrá en cuenta únicamente en relación con el criterio precio el “porcentaje de baja ofertada sobre el importe máximo de licitación” y se aplicarán los criterios establecidos en el artículo 85 del RD 1098/2001, de 12 de octubre, que aprueba el Reglamento General de la Ley de Contratos de las Administraciones Públicas.",
+   "preguntas": [
+    {
+     "n": 1,
+     "enunciado": "¿La licitación del contrato está sujeta a una regulación armonizada?",
+     "opciones": {
+      "A": "Sí, al ser el importe de licitación superior al umbral indicado en el artículo 22 de la Ley 9/2017, de 8 de noviembre y tener la entidad contratante el carácter de poder adjudicador.",
+      "B": "No, al ser el importe de licitación superior al umbral indicado en el artículo 22 de la Ley 9/2017, de 8 de noviembre y no tener la entidad contratante el carácter de poder adjudicador.",
+      "C": "Sí, al ser el importe estimado superior al umbral indicado en el artículo 22 de la Ley 9/2017, de 8 de noviembre y tener la entidad contratante el carácter de poder adjudicador.",
+      "D": "No, al ser el importe estimado superior al umbral indicado en el artículo 22 de la Ley 9/2017, de 8 de noviembre y no tener la entidad contratante el carácter de poder adjudicador."
+     },
+     "correcta": "C"
+    },
+    {
+     "n": 2,
+     "enunciado": "A la vista de los datos facilitados y siendo el importe de licitación 430.000,00 €, ¿cuál sería el valor estimado del contrato?",
+     "opciones": {
+      "A": "781.818,18 €.",
+      "B": "628.325,26 €.",
+      "C": "430.000,00 €.",
+      "D": "390.909,09 €."
+     },
+     "correcta": "A"
+    },
+    {
+     "n": 3,
+     "enunciado": "¿Qué plazo de presentación de proposiciones tendrán las empresas licitadoras?",
+     "opciones": {
+      "A": "El plazo de presentación de proposiciones no será inferior a quince días, contados desde la fecha de envío del anuncio de licitación a la Oficina de Publicaciones de la Unión Europea.",
+      "B": "El plazo de presentación de proposiciones no será inferior a treinta y cinco días, contados desde la fecha de envío del anuncio de licitación a la Oficina de Publicaciones de la Unión Europea.",
+      "C": "El plazo de presentación de proposiciones no será inferior a diez días, contados desde la fecha de envío del anuncio de licitación a la Oficina de Publicaciones de la Unión Europea.",
+      "D": "El plazo de presentación de proposiciones no será inferior a veintiséis días, contados desde la fecha de envío del anuncio de licitación a la Oficina de Publicaciones de la Unión Europea."
+     },
+     "correcta": "B"
+    },
+    {
+     "n": 4,
+     "enunciado": "¿Cómo realizará la Mesa de Contratación la apertura de la oferta económica en esta licitación?",
+     "opciones": {
+      "A": "Obligatoriamente en acto público.",
+      "B": "Obligatoriamente en acto no público.",
+      "C": "Podrá no realizarse en acto público, al emplearse en la licitación medios electrónicos.",
+      "D": "Con anterioridad a la fecha de finalización del plazo de presentación de proposiciones."
+     },
+     "correcta": "C"
+    },
+    {
+     "n": 5,
+     "enunciado": "A la vista de las ofertas presentadas, y efectuadas las actuaciones oportunas, la Mesa de Contratación propondrá al Órgano de Contratación la adjudicación. ¿Qué empresa se propondrá?",
+     "opciones": {
+      "A": "La empresa BBB, por ser la que obtiene mayor puntuación, una vez aplicados los criterios objetivos previstos en la licitación.",
+      "B": "La empresa AAA, al descartarse la oferta de la empresa BBB por ser anormalmente baja.",
+      "C": "La empresa BBB, por ser la más económica y por tanto la más ventajosa para la Administración.",
+      "D": "La empresa AAA, por ser la que obtiene mayor puntuación, una vez aplicados los criterios objetivos previstos en la licitación."
+     },
+     "correcta": "D"
+    }
+   ]
+  }
+ ]
+}

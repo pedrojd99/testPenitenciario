@@ -1,44 +1,33 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Política de privacidad — IIAPP</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad · IIAPP</title>
+<meta name="description" content="Política de privacidad de IIAPP.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#f4f6f8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#11151d" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://iaiipp.com/privacidad.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preload" href="/fuentes/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/app.css">
 <link rel="stylesheet" href="/landing/styles.css">
-<style>
-.legal { max-width: 760px; margin: 0 auto; padding: 60px 24px; }
-.legal h1 { font-size: 36px; margin-bottom: 8px; }
-.legal h2 { font-size: 22px; margin-top: 32px; margin-bottom: 12px; color: var(--c-primary); }
-.legal h3 { font-size: 17px; margin-top: 20px; margin-bottom: 8px; }
-.legal p, .legal li { margin-bottom: 10px; line-height: 1.7; }
-.legal ul { margin-left: 24px; margin-bottom: 12px; }
-.legal .updated { color: var(--c-muted); font-size: 14px; margin-bottom: 32px; }
-.legal a { color: var(--c-primary); }
-.legal table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 14px; }
-.legal th, .legal td { border: 1px solid var(--c-border); padding: 8px 12px; text-align: left; }
-.legal th { background: var(--c-bg-alt); }
-</style>
 </head>
 <body>
-
-<header class="nav">
-  <div class="nav-inner">
-    <a href="index.html" class="brand">
-      <span class="brand-logo">IA</span>
-      <span class="brand-text">IIAPP</span>
-    </a>
-    <nav>
-      <a href="index.html">Inicio</a>
-      <a href="terminos.html">Términos</a>
-      <a href="cookies.html">Cookies</a>
-    </nav>
-  </div>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="barra-sup">
+  <a class="marca" href="/"><span class="marca-burbujas" aria-hidden="true"><i></i><i></i><i class="llena"></i><i></i></span>IIAPP</a>
+  <nav class="web-nav" aria-label="Principal">
+    <a href="/#nota">Calcula tu nota</a>
+    <a href="/#examen">El examen</a>
+    <a href="/#dudas">Dudas</a>
+    <a class="fijo" href="/app">Abrir la app</a>
+  </nav>
 </header>
-
-<main class="legal">
+<main id="contenido" class="legal">
   <h1>Política de privacidad</h1>
-  <p class="updated">Última actualización: 10 de mayo de 2026 · Versión 1.0</p>
+  <p class="updated">Última actualización: 26 de diciembre de 2026 · Versión 1.1</p>
 
   <h2>1. Quién es el responsable del tratamiento</h2>
   <p><strong>Responsable:</strong> Pedro Jiménez Díaz (en adelante, «IIAPP»).</p>
@@ -62,21 +51,25 @@
     </tbody>
   </table>
 
-  <h3>2.2 Cuenta de usuario (cuando lances el producto)</h3>
-  <p>Email, contraseña cifrada, alias, fecha del examen, horas/día de estudio, plan suscrito, historial de respuestas, sesiones de test, fechas de pago.</p>
-  <p><strong>Base legal:</strong> ejecución del contrato (art. 6.1.b RGPD).</p>
+  <h3>2.2 Uso de la aplicación</h3>
+  <p>Puedes usar la aplicación sin cuenta. En ese caso, tu nombre, la fecha de examen, las respuestas y los resultados se guardan únicamente en tu navegador (IndexedDB) y no se envían a nuestros servidores. Puedes descargarlos o borrarlos desde Ajustes.</p>
+  <p>Si creas una cuenta, guardamos también en nuestra base de datos tu correo, para enviarte el código de acceso, y esos mismos datos de estudio, para sincronizarlos entre tus dispositivos. Base legal: prestación del servicio que solicitas (art. 6.1.b RGPD). Los conservamos hasta que elimines la cuenta, algo que puedes hacer en cualquier momento desde Ajustes. Las copias de seguridad técnicas pueden tardar unos días más en desaparecer.</p>
 
-  <h3>2.3 Pagos</h3>
-  <p>Los datos bancarios y de tarjeta se procesan <strong>íntegramente por Stripe Payments Europe Ltd.</strong> en sus servidores. IIAPP no almacena datos de tarjeta. Recibimos únicamente los últimos 4 dígitos a efectos identificativos y los referencia de la transacción.</p>
+  <h3>2.3 Tutor con inteligencia artificial</h3>
+  <p>Si el tutor está activo y le haces una consulta, enviamos a Anthropic el texto que escribes, los últimos mensajes de esa conversación, la pregunta de examen que estés viendo con tu respuesta y los números de los temas en los que más fallas. No enviamos tu nombre ni tu correo. No escribas datos personales en las consultas. Base legal: prestación del servicio que solicitas (art. 6.1.b RGPD). Anthropic puede conservar las consultas durante 30 días por motivos de seguridad.</p>
+
+  <h3>2.4 Datos técnicos</h3>
+  <p>Al usar el tutor o el formulario tratamos tu dirección IP durante unos minutos para evitar abusos. El proveedor de alojamiento puede conservar registros técnicos de acceso por seguridad. Base legal: interés legítimo (art. 6.1.f RGPD).</p>
 
   <h2>3. Quién accede a tus datos</h2>
   <p>Tus datos no se ceden a terceros salvo a los proveedores estrictamente necesarios para prestar el servicio:</p>
   <ul>
+    <li><strong>Supabase</strong> (cuentas y base de datos, solo si creas una cuenta)</li>
     <li><strong>Resend Inc.</strong> (envío de correos transaccionales — encargado de tratamiento)</li>
-    <li><strong>Stripe Payments Europe Ltd.</strong> (gestión de pagos)</li>
+    <li><strong>Anthropic PBC</strong> (respuestas del tutor, solo si lo usas)</li>
     <li><strong>Vercel Inc.</strong> (hosting y CDN de la web y la app)</li>
   </ul>
-  <p>Todos ellos están adheridos a estándares europeos de protección de datos (RGPD).</p>
+  <p>Estas empresas tienen sede fuera del Espacio Económico Europeo, sobre todo en Estados Unidos. Las transferencias se amparan en las garantías previstas en los artículos 45 y 46 del RGPD, como el Marco de Privacidad de Datos UE-EE. UU. o las cláusulas contractuales tipo.</p>
 
   <h2>4. Tus derechos</h2>
   <p>Como interesado, tienes derecho a:</p>
@@ -89,29 +82,23 @@
     <li><strong>Oposición</strong>: oponerte al tratamiento por motivos relativos a tu situación particular.</li>
     <li><strong>Retirada del consentimiento</strong> en cualquier momento, sin que afecte a la licitud del tratamiento previo.</li>
   </ul>
-  <p>Para ejercerlos, escribe a <a href="mailto:privacidad@iaiipp.com">privacidad@iaiipp.com</a> con copia de tu DNI. Te responderemos en el plazo máximo de un mes.</p>
+  <p>Para ejercerlos, escribe a <a href="mailto:privacidad@iaiipp.com">privacidad@iaiipp.com</a>. Solo te pediremos acreditar tu identidad si hay dudas razonables sobre ella. Te responderemos en el plazo máximo de un mes.</p>
 
   <h2>5. Reclamaciones</h2>
   <p>Si consideras que el tratamiento de tus datos no se ajusta a la normativa, puedes presentar una reclamación ante la <strong>Agencia Española de Protección de Datos (AEPD)</strong>, calle Jorge Juan 6, 28001 Madrid, <a href="https://www.aepd.es" target="_blank">aepd.es</a>.</p>
 
   <h2>6. Seguridad</h2>
-  <p>Aplicamos medidas técnicas y organizativas razonables: cifrado en tránsito (HTTPS/TLS), claves API solo en servidor y minimización de datos — tu progreso de estudio se guarda únicamente en tu dispositivo, no en nuestros servidores.</p>
+  <p>Aplicamos medidas técnicas y organizativas razonables: cifrado en tránsito (HTTPS/TLS), claves API solo en servidor y minimización de datos — si no creas una cuenta, tu progreso de estudio se guarda únicamente en tu dispositivo.</p>
   <p>En caso de brecha de seguridad que afecte a tus datos, lo notificaremos a la AEPD en menos de 72 horas y a ti directamente si supone un alto riesgo (art. 33-34 RGPD).</p>
 
   <h2>7. Menores</h2>
-  <p>El servicio está dirigido a mayores de edad (oposiciones requieren mayoría de edad y otros requisitos). No tratamos conscientemente datos de menores de 14 años. Si detectamos un registro así, lo eliminamos.</p>
+  <p>El servicio está pensado para personas que preparan esta oposición, a la que se puede acceder desde los 16 años. No tratamos conscientemente datos de menores de 14 años. Si detectamos un registro así, lo eliminamos.</p>
 
   <h2>8. Cambios en esta política</h2>
   <p>Si modificamos esta política, publicaremos la nueva versión en esta misma URL e indicaremos la fecha de actualización en la cabecera. Si los cambios son significativos, te avisaremos por email.</p>
 
-  <p style="margin-top: 32px;"><a href="index.html">← Volver a la página principal</a></p>
-</main>
-
-<footer style="background: var(--c-bg-alt); padding: 32px 0; border-top: 1px solid var(--c-border); margin-top: 48px;">
-  <div class="container" style="text-align: center; color: var(--c-muted); font-size: 14px;">
-    © 2026 IIAPP · Beta pública
-  </div>
-</footer>
-
+  </main>
+<footer class="pie"><span>IIAPP. Sin relación con Instituciones Penitenciarias.</span>
+<nav aria-label="Legal"><a href="/herramientas/simulador-nota.html">Calculadora</a><a href="/privacidad.html">Privacidad</a><a href="/terminos.html">Términos</a><a href="/cookies.html">Cookies</a><a href="mailto:hola@iaiipp.com">Contacto</a></nav></footer>
 </body>
 </html>

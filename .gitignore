@@ -95,9 +95,3 @@ credentials.json
 *.bak
 *.backup
 backup/
-
-# --- Iconos PWA pendientes (los iremos generando) ---
-icons/icon-*.png
-
-# --- og-image generada (cada quién la genera con og-builder.html) ---
-landing/og-image.png

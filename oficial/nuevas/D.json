@@ -1,0 +1,1627 @@
+[
+  {
+    "tema": 29,
+    "ley": "RP",
+    "art": "1",
+    "prueba": "El presente Reglamento se aplicará con carácter supletorio a los establecimientos penitenciarios militares.",
+    "enunciado": "Según el artículo 1.3 del Reglamento Penitenciario, a los establecimientos penitenciarios militares este Reglamento se aplicará:",
+    "opciones": [
+      {
+        "texto": "Con carácter supletorio."
+      },
+      {
+        "texto": "De forma directa e íntegra.",
+        "fallo": "La aplicación directa en todo el territorio del Estado es la regla general del artículo 1.1 del Reglamento, no la de los centros militares."
+      },
+      {
+        "texto": "Solo en cuanto a sus Títulos XI y XII.",
+        "fallo": "Los Títulos XI y XII aparecen en el artículo 1.2, que se refiere a las Comunidades Autónomas con competencias de ejecución."
+      },
+      {
+        "texto": "Solo respecto de los internos penados.",
+        "fallo": "El artículo 1.3 no distingue entre penados y preventivos: declara supletorio el Reglamento para esos establecimientos."
+      }
+    ],
+    "explicacion": "El Reglamento es de aplicación **directa** en todo el territorio del Estado, pero en los establecimientos penitenciarios militares rige solo con carácter **supletorio** (artículo 1.3)."
+  },
+  {
+    "tema": 29,
+    "ley": "RP",
+    "art": "1",
+    "prueba": "será de aplicación supletoria lo dispuesto en aquellos preceptos de los Títulos XI y XII que regulen cuestiones organizativas o relativas al régimen económico-administrativo de los establecimientos penitenciarios",
+    "enunciado": "De acuerdo con el artículo 1.2 del Reglamento Penitenciario, en las Comunidades Autónomas que ejerzan competencias de ejecución de la legislación penitenciaria estatal, los preceptos de los Títulos XI y XII que regulan cuestiones organizativas:",
+    "opciones": [
+      {
+        "texto": "Son de aplicación supletoria."
+      },
+      {
+        "texto": "Son de aplicación directa.",
+        "fallo": "La aplicación directa es la regla general del artículo 1.1; para las cuestiones organizativas de estas Comunidades el artículo 1.2 prevé otra cosa."
+      },
+      {
+        "texto": "Quedan excluidos en todo caso.",
+        "fallo": "No desaparecen: el artículo 1.2 los mantiene para cubrir lo que la Comunidad Autónoma no haya regulado."
+      },
+      {
+        "texto": "Rigen solo si los asume una ley autonómica.",
+        "fallo": "El artículo 1.2 no exige ninguna ley autonómica de recepción: el propio Reglamento dispone cómo se aplican."
+      }
+    ],
+    "explicacion": "Estas Comunidades tienen **potestad de autoorganización**. Por eso los preceptos organizativos y económico-administrativos de los Títulos XI y XII operan en ellas de forma **supletoria**, mientras que el resto del Reglamento se aplica directamente."
+  },
+  {
+    "tema": 29,
+    "ley": "LOGP",
+    "art": "5",
+    "prueba": "El principio de la presunción de inocencia presidirá el régimen penitenciario de los preventivos.",
+    "enunciado": "Según el artículo 5 de la Ley Orgánica General Penitenciaria, el régimen penitenciario de los preventivos estará presidido por el principio de:",
+    "opciones": [
+      {
+        "texto": "Presunción de inocencia."
+      },
+      {
+        "texto": "Individualización científica.",
+        "fallo": "La individualización científica es el sistema de ejecución de las penas privativas de libertad del artículo 72.1 de la LOGP, propio de los penados."
+      },
+      {
+        "texto": "Reeducación y reinserción social.",
+        "fallo": "Es el fin primordial respecto de los sentenciados (artículo 1 de la LOGP), no el principio que el artículo 5 fija para los preventivos."
+      },
+      {
+        "texto": "Comunidad terapéutica.",
+        "fallo": "La comunidad terapéutica es una base para programas de tratamiento de grupos determinados de internos (artículo 66 de la LOGP)."
+      }
+    ],
+    "explicacion": "La prisión preventiva tiene por objeto **retener al interno a disposición de la autoridad judicial**. Como aún no hay condena, su régimen queda presidido por la **presunción de inocencia** (artículo 5 de la LOGP)."
+  },
+  {
+    "tema": 29,
+    "ley": "CE",
+    "art": "25",
+    "prueba": "gozará de los derechos fundamentales de este Capítulo, a excepción de los que se vean expresamente limitados por el contenido del fallo condenatorio, el sentido de la pena y la ley penitenciaria",
+    "enunciado": "Conforme al artículo 25.2 de la Constitución Española, el condenado a pena de prisión goza de los derechos fundamentales del Capítulo, salvo los que se vean expresamente limitados por ciertos elementos. ¿Cuál de los siguientes NO figura entre ellos?",
+    "opciones": [
+      {
+        "texto": "Las normas de régimen interior del centro."
+      },
+      {
+        "texto": "El contenido del fallo condenatorio.",
+        "fallo": "Es el primero de los tres límites que enumera expresamente el artículo 25.2 de la Constitución."
+      },
+      {
+        "texto": "El sentido de la pena.",
+        "fallo": "El artículo 25.2 de la Constitución lo cita expresamente como límite, junto al fallo y a la ley penitenciaria."
+      },
+      {
+        "texto": "La ley penitenciaria.",
+        "fallo": "Es el tercero de los límites que recoge de forma expresa el artículo 25.2 de la Constitución."
+      }
+    ],
+    "explicacion": "El artículo 25.2 de la Constitución solo menciona **tres límites**: el contenido del fallo condenatorio, el sentido de la pena y la ley penitenciaria. Las normas de régimen interior no están en esa lista."
+  },
+  {
+    "tema": 30,
+    "ley": "RP",
+    "art": "6",
+    "prueba": "Ninguna decisión de la Administración penitenciaria que implique la apreciación del comportamiento humano de los reclusos podrá fundamentarse, exclusivamente, en un tratamiento automatizado de datos",
+    "enunciado": "La Administración penitenciaria debe tomar una decisión que implica apreciar el comportamiento de un interno. Según el artículo 6.1 del Reglamento Penitenciario, un tratamiento automatizado de datos que ofrezca una definición de su perfil o de su personalidad:",
+    "opciones": [
+      {
+        "texto": "No podrá ser el único fundamento de esa decisión en ningún caso."
+      },
+      {
+        "texto": "Podrá ser el único fundamento de esa decisión si lo autoriza el Juez de Vigilancia Penitenciaria.",
+        "fallo": "El artículo 6.1 no contempla ninguna autorización judicial que permita levantar la prohibición."
+      },
+      {
+        "texto": "Podrá ser el único fundamento de esa decisión cuando se trate de internos clasificados en primer grado.",
+        "fallo": "La prohibición del artículo 6.1 alcanza a cualquier recluso, sin excepción por razón del grado."
+      },
+      {
+        "texto": "No podrá utilizarse para esa decisión, ni siquiera junto con otros elementos de valoración.",
+        "fallo": "Lo prohibido es basar la decisión exclusivamente en ese tratamiento, no tenerlo en cuenta junto a otros elementos."
+      }
+    ],
+    "explicacion": "La clave está en el adverbio **exclusivamente**: la Administración puede manejar datos automatizados, pero no puede decidir **solo** con ellos cuando valora el comportamiento humano del recluso."
+  },
+  {
+    "tema": 30,
+    "ley": "RP",
+    "art": "6",
+    "prueba": "En ningún caso la inclusión en dicho fichero determinará por sí misma un régimen de vida distinto de aquél que reglamentariamente corresponda.",
+    "enunciado": "La Administración Penitenciaria incluye a un interno en un fichero creado para garantizar la seguridad y el buen orden del establecimiento. Según el artículo 6.4 del Reglamento Penitenciario, esa inclusión:",
+    "opciones": [
+      {
+        "texto": "No determina por sí misma un régimen de vida distinto del que le corresponda."
+      },
+      {
+        "texto": "Comporta la aplicación de las normas del régimen cerrado mientras permanezca en él.",
+        "fallo": "El régimen cerrado exige la clasificación en primer grado o el acuerdo previsto para preventivos en los artículos 96 y 97, no una mera anotación."
+      },
+      {
+        "texto": "Requiere el consentimiento previo, expreso y por escrito del interno afectado.",
+        "fallo": "Ese consentimiento se exige en el artículo 8.1 para ceder datos especialmente protegidos, no para estos ficheros de seguridad."
+      },
+      {
+        "texto": "Obliga a la Junta de Tratamiento a revisar su clasificación en el plazo de tres meses.",
+        "fallo": "El artículo 6.4 no anuda ninguna revisión de grado; los tres meses son el plazo de revisión de la modalidad de vida del artículo 92.3."
+      }
+    ],
+    "explicacion": "Los ficheros de seguridad son lícitos, pero tienen un efecto limitado. Estar incluido en uno **no cambia por sí mismo el régimen de vida** del interno, que será el que reglamentariamente corresponda."
+  },
+  {
+    "tema": 30,
+    "ley": "RP",
+    "art": "8",
+    "prueba": "deberá exigirse, en todo caso, poder especial y bastante otorgado por el mismo en el que conste expresamente su consentimiento para que su representante pueda tener acceso a dichos datos personales del recluso",
+    "enunciado": "Un letrado, como representante de un recluso, solicita al centro los datos de salud de este que se recabaron para formular su programa de tratamiento. Según el artículo 8.2 del Reglamento Penitenciario, deberá exigírsele en todo caso:",
+    "opciones": [
+      {
+        "texto": "Poder especial y bastante en el que conste el consentimiento expreso del recluso."
+      },
+      {
+        "texto": "Poder general para pleitos otorgado por el recluso ante notario o ante el órgano judicial.",
+        "fallo": "Un poder general no basta: el artículo 8.2 pide uno especial, con consentimiento expreso para acceder a esos datos."
+      },
+      {
+        "texto": "Volante de su Colegio profesional que acredite su condición de defensor del recluso.",
+        "fallo": "El volante del Colegio sirve para comunicar con el interno (artículo 48.1), no para acceder a sus datos especialmente protegidos."
+      },
+      {
+        "texto": "Autorización motivada del Director del centro, previo informe de la Junta de Tratamiento.",
+        "fallo": "El artículo 8 hace depender el acceso del consentimiento del recluso, no de una autorización del Director."
+      }
+    ],
+    "explicacion": "Los datos de salud son **especialmente protegidos**. Cuando los pide un representante, hace falta **poder especial y bastante** en el que conste de forma expresa el consentimiento del recluso (artículo 8.2)."
+  },
+  {
+    "tema": 30,
+    "ley": "RP",
+    "art": "4",
+    "prueba": "Derecho de los penados al tratamiento penitenciario y a las medidas que se les programen con el fin de asegurar el éxito del mismo.",
+    "enunciado": "De los siguientes derechos enumerados en el artículo 4.2 del Reglamento Penitenciario, ¿cuál se atribuye expresamente a los penados, y no a los internos en general?",
+    "opciones": [
+      {
+        "texto": "El derecho al tratamiento penitenciario."
+      },
+      {
+        "texto": "El derecho a un trabajo remunerado.",
+        "fallo": "La letra f) lo reconoce a los internos sin distinción, dentro de las disponibilidades de la Administración penitenciaria."
+      },
+      {
+        "texto": "El derecho a participar en las actividades del centro.",
+        "fallo": "La letra i) lo reconoce a todos los internos, incluidos los preventivos."
+      },
+      {
+        "texto": "El derecho a las relaciones con el exterior.",
+        "fallo": "La letra e) lo reconoce a todos los internos en los términos previstos en la legislación."
+      }
+    ],
+    "explicacion": "La letra d) del artículo 4.2 habla del derecho **de los penados** al tratamiento y a las medidas que se les programen. Las demás letras citadas se refieren a los internos en general, sean penados o preventivos."
+  },
+  {
+    "tema": 30,
+    "ley": "RP",
+    "art": "5",
+    "prueba": "Realizar las prestaciones personales obligatorias impuestas por la Administración penitenciaria para el buen orden y limpieza de los establecimientos.",
+    "enunciado": "Un preso preventivo se niega a colaborar en la limpieza de las zonas comunes de su módulo, alegando que no ha sido condenado. A tenor del artículo 5.2 del Reglamento Penitenciario, esa negativa:",
+    "opciones": [
+      {
+        "texto": "No está justificada, pues esas prestaciones personales son un deber de los internos."
+      },
+      {
+        "texto": "Está justificada, pues esas prestaciones personales solo obligan a los penados clasificados.",
+        "fallo": "El artículo 5.2 impone los deberes al interno, sin distinguir entre penados y preventivos."
+      },
+      {
+        "texto": "Está justificada, salvo que se le abone una retribución por el tiempo que dedique a la limpieza.",
+        "fallo": "La remuneración corresponde al trabajo directamente productivo (artículo 27.2 de la LOGP), no a estas prestaciones obligatorias."
+      },
+      {
+        "texto": "No está justificada, salvo que haya solicitado el amparo de la autoridad judicial de la que depende.",
+        "fallo": "El Reglamento no suspende este deber por haberse dirigido el interno a la autoridad judicial."
+      }
+    ],
+    "explicacion": "Realizar las **prestaciones personales obligatorias** para el buen orden y la limpieza es un deber de **todo interno** (artículo 5.2.f). La presunción de inocencia del preventivo no le exime de él."
+  },
+  {
+    "tema": 31,
+    "ley": "RP",
+    "art": "214",
+    "prueba": "El reconocimiento se llevará a cabo durante las primeras veinticuatro horas a partir del ingreso.",
+    "enunciado": "De acuerdo con el artículo 214.1 del Reglamento Penitenciario, el reconocimiento médico de los internos a su ingreso en el establecimiento se llevará a cabo durante:",
+    "opciones": [
+      {
+        "texto": "Las primeras veinticuatro horas."
+      },
+      {
+        "texto": "Las primeras cuarenta y ocho horas.",
+        "fallo": "El artículo 214.1 fija un plazo más breve: el reconocimiento debe hacerse dentro del primer día."
+      },
+      {
+        "texto": "Las primeras setenta y dos horas.",
+        "fallo": "Las setenta y dos horas son el plazo de excarcelación del detenido sin orden judicial (artículo 23), no el del examen médico."
+      },
+      {
+        "texto": "Los cinco primeros días.",
+        "fallo": "Cinco días es la estancia máxima ordinaria en el departamento de ingresos (artículo 20.3), no el plazo del reconocimiento."
+      }
+    ],
+    "explicacion": "Todo interno debe ser examinado por un médico en las **primeras veinticuatro horas** desde el ingreso. El resultado se anota en el Libro de ingresos y en su historia clínica individual."
+  },
+  {
+    "tema": 31,
+    "ley": "RP",
+    "art": "209",
+    "prueba": "Los Centros de mujeres dispondrán además de los servicios periódicos de un ginecólogo y, cuando convivan niños con sus madres, de un pediatra.",
+    "enunciado": "Según el artículo 209.1 del Reglamento Penitenciario, además del equipo de atención primaria común, un centro de mujeres en el que convivan niños con sus madres dispondrá de los servicios periódicos de:",
+    "opciones": [
+      {
+        "texto": "Un ginecólogo y un pediatra."
+      },
+      {
+        "texto": "Un ginecólogo y un psicólogo infantil.",
+        "fallo": "El psicólogo infantil no aparece en el artículo 209.1; el profesional ligado a la presencia de niños es otro."
+      },
+      {
+        "texto": "Un pediatra y una matrona.",
+        "fallo": "El artículo 209.1 no menciona a la matrona, sino a otro especialista para la atención de las internas."
+      },
+      {
+        "texto": "Un pediatra y un odontólogo.",
+        "fallo": "El estomatólogo u odontólogo se prevé de forma periódica para todos los establecimientos, no como refuerzo de los de mujeres."
+      }
+    ],
+    "explicacion": "Los centros de mujeres suman al equipo común un **ginecólogo** y, solo cuando convivan niños con sus madres, un **pediatra**. Ambos prestan servicios periódicos (artículo 209.1.2)."
+  },
+  {
+    "tema": 31,
+    "ley": "RP",
+    "art": "210",
+    "prueba": "la Administración Penitenciaria solicitará de la Autoridad judicial competente la autorización del ingreso de detenidos, presos o penados en un Centro hospitalario, salvo en caso de urgencia",
+    "enunciado": "El médico considera preciso el ingreso hospitalario de un penado, que no lo autoriza. El caso no es urgente. Según el artículo 210.3 del Reglamento Penitenciario, ante esa falta de autorización la Administración Penitenciaria:",
+    "opciones": [
+      {
+        "texto": "Solicitará la autorización del ingreso a la autoridad judicial competente."
+      },
+      {
+        "texto": "Ordenará el ingreso y lo comunicará después a la autoridad judicial competente.",
+        "fallo": "La comunicación posterior e inmediata está reservada a los casos de urgencia, y aquí no la hay."
+      },
+      {
+        "texto": "Recabará la autorización del ingreso de un familiar directo del penado.",
+        "fallo": "El artículo 210.3 no permite sustituir el consentimiento del interno por el de un familiar."
+      },
+      {
+        "texto": "Desistirá del ingreso mientras no exista peligro inminente para su vida.",
+        "fallo": "El peligro inminente para la vida es el requisito para imponer un tratamiento (artículo 210.1), no para pedir este ingreso."
+      }
+    ],
+    "explicacion": "Si el interno no autoriza el ingreso que el criterio facultativo aconseja, decide la **autoridad judicial**. Solo en caso de **urgencia** se ingresa primero y se comunica después, de forma inmediata."
+  },
+  {
+    "tema": 31,
+    "ley": "LOGP",
+    "art": "39",
+    "prueba": "deberán realizarse por un equipo técnico, integrado por un especialista en psiquiatría, un médico forense y el del establecimiento",
+    "enunciado": "Según el artículo 39 de la Ley Orgánica General Penitenciaria, los diagnósticos psiquiátricos que afecten a la situación penitenciaria de los internos los realizará un equipo técnico. ¿Quién NO forma parte de ese equipo?",
+    "opciones": [
+      {
+        "texto": "Un psicólogo del establecimiento."
+      },
+      {
+        "texto": "Un médico forense.",
+        "fallo": "Sí forma parte del equipo: el artículo 39 de la LOGP lo menciona de manera expresa."
+      },
+      {
+        "texto": "Un especialista en psiquiatría.",
+        "fallo": "Es el primero de los integrantes que cita el artículo 39 de la LOGP."
+      },
+      {
+        "texto": "El médico del establecimiento.",
+        "fallo": "El artículo 39 incluye al médico del propio establecimiento junto al psiquiatra y al forense."
+      }
+    ],
+    "explicacion": "El equipo lo componen **tres médicos**: un especialista en psiquiatría, un forense y el del establecimiento. El equipo de observación o de tratamiento no lo integra, aunque su **informe** debe acompañarse en todo caso."
+  },
+  {
+    "tema": 31,
+    "ley": "RP",
+    "art": "218",
+    "prueba": "La vigilancia y custodia de los detenidos, presos o penados en centros sanitarios no penitenciarios correrá exclusivamente a cargo de las Fuerzas y Cuerpos de Seguridad del Estado competentes.",
+    "enunciado": "Un penado queda ingresado en el hospital público de la ciudad para ser operado. Conforme al artículo 218.5 del Reglamento Penitenciario, su vigilancia y custodia durante el ingreso corresponde:",
+    "opciones": [
+      {
+        "texto": "Exclusivamente a las Fuerzas y Cuerpos de Seguridad del Estado competentes."
+      },
+      {
+        "texto": "A los funcionarios de Instituciones Penitenciarias que designe el Director del centro.",
+        "fallo": "La designación de funcionarios se prevé para ciertos traslados urgentes (artículo 36.3), no para la custodia hospitalaria."
+      },
+      {
+        "texto": "Al servicio de seguridad del hospital, bajo la supervisión del Director del centro.",
+        "fallo": "El artículo 218.7 excluye toda responsabilidad del personal del hospital en materia de custodia de los internos."
+      },
+      {
+        "texto": "De forma compartida a la fuerza pública y a los funcionarios del centro penitenciario.",
+        "fallo": "El artículo 218.5 utiliza el término «exclusivamente», de modo que no cabe una custodia compartida."
+      }
+    ],
+    "explicacion": "En hospitales no penitenciarios la custodia corre **exclusivamente** a cargo de las Fuerzas y Cuerpos de Seguridad del Estado. Sus autoridades fijan también las condiciones de vigilancia y la identificación de quienes accedan."
+  },
+  {
+    "tema": 32,
+    "ley": "RP",
+    "art": "36",
+    "prueba": "Excepcionalmente y sólo en casos de urgencia o necesidad perentoria, podrá disponerse el traslado de internos a cargo de los funcionarios de instituciones penitenciarias que el Director del establecimiento designe entre los que se hallen de servicio.",
+    "enunciado": "Por una necesidad perentoria, y de forma excepcional, se dispone el traslado de un interno a cargo de funcionarios de Instituciones Penitenciarias. Según el artículo 36.3 del Reglamento Penitenciario, esos funcionarios los designa:",
+    "opciones": [
+      {
+        "texto": "El Director, entre los que se hallen de servicio."
+      },
+      {
+        "texto": "El Jefe de Servicios, entre los que presten servicio en el módulo.",
+        "fallo": "El artículo 36.3 atribuye la designación a otro cargo y no la limita a los funcionarios del módulo."
+      },
+      {
+        "texto": "El Centro Directivo, entre los que se ofrezcan voluntarios.",
+        "fallo": "El Centro Directivo ordena los traslados (artículo 31), pero no designa a estos funcionarios; tampoco se exige voluntariedad."
+      },
+      {
+        "texto": "El Consejo de Dirección, entre los de la Oficina de Régimen.",
+        "fallo": "El Consejo de Dirección no interviene en esta designación, que el artículo 36.3 encomienda a un órgano unipersonal."
+      }
+    ],
+    "explicacion": "Lo normal es que la conducción vaya bajo custodia de la **fuerza pública**. Solo en casos de **urgencia o necesidad perentoria** pueden encargarse los funcionarios penitenciarios que el **Director** designe entre los que estén de servicio."
+  },
+  {
+    "tema": 32,
+    "ley": "RP",
+    "art": "19",
+    "prueba": "el Director del establecimiento penitenciario recabará la autorización del Juez de Instrucción para que el interno incomunicado pueda disponer de aparatos de radio o televisión, prensa escrita o recibir correspondencia",
+    "enunciado": "Ingresa un detenido con orden de incomunicación que nada dice sobre el uso de radio, televisión o prensa. Según el artículo 19.2 del Reglamento Penitenciario, para que pueda disponer de estos medios el Director recabará la autorización:",
+    "opciones": [
+      {
+        "texto": "Del Juez de Instrucción."
+      },
+      {
+        "texto": "Del Juez de Vigilancia Penitenciaria.",
+        "fallo": "El incomunicado depende de la autoridad judicial que instruye la causa; el artículo 19.2 no atribuye esta decisión al Juez de Vigilancia."
+      },
+      {
+        "texto": "Del Ministerio Fiscal.",
+        "fallo": "El Fiscal puede acordar detenciones (artículo 15.3), pero el artículo 19.2 no le encomienda esta autorización."
+      },
+      {
+        "texto": "Del Centro Directivo.",
+        "fallo": "No es una decisión administrativa: la incomunicación es judicial y también lo es la autorización sobre estos medios."
+      }
+    ],
+    "explicacion": "Si la orden de incomunicación guarda silencio, el Director no decide por su cuenta: debe pedir autorización al **Juez de Instrucción** para que el interno tenga radio, televisión, prensa o correspondencia."
+  },
+  {
+    "tema": 32,
+    "ley": "RP",
+    "art": "37",
+    "prueba": "podrán realizar, previa autorización del centro directivo, los desplazamientos por sus propios medios sin vigilancia",
+    "enunciado": "Un penado en segundo grado que disfruta de permisos ordinarios va a ser trasladado a otro centro y pide viajar por sus propios medios, sin vigilancia. Según el artículo 37.1 del Reglamento Penitenciario, ese desplazamiento requiere la autorización previa:",
+    "opciones": [
+      {
+        "texto": "Del Centro Directivo."
+      },
+      {
+        "texto": "Del Juez de Vigilancia Penitenciaria.",
+        "fallo": "A él se le notifica el traslado del penado (artículo 31.3), pero no autoriza esta forma de desplazamiento."
+      },
+      {
+        "texto": "De la Junta de Tratamiento.",
+        "fallo": "La Junta puede proponer el traslado (artículo 31.2), pero el artículo 37.1 exige la autorización de otro órgano."
+      },
+      {
+        "texto": "Del Director del centro de origen.",
+        "fallo": "El Director designa funcionarios en traslados urgentes (artículo 36.3), pero no autoriza los viajes sin vigilancia."
+      }
+    ],
+    "explicacion": "Pueden viajar por sus medios los penados en **tercer grado** y los de **segundo grado con permisos ordinarios**. Autoriza el **Centro Directivo** y, si se trata de comparecer ante un órgano judicial, se recaba además la autorización de este."
+  },
+  {
+    "tema": 32,
+    "ley": "RP",
+    "art": "42",
+    "prueba": "Los familiares deberán acreditar el parentesco con los internos y los visitantes que no sean familiares habrán de obtener autorización del Director del establecimiento para poder comunicar.",
+    "enunciado": "Un amigo de un interno, sin parentesco con él, quiere visitarlo en una comunicación oral ordinaria. Según la norma quinta del artículo 42 del Reglamento Penitenciario, para poder comunicar necesita:",
+    "opciones": [
+      {
+        "texto": "La autorización del Director del establecimiento."
+      },
+      {
+        "texto": "La autorización del Jefe de Servicios del establecimiento.",
+        "fallo": "El Jefe de Servicios puede suspender la comunicación (artículo 44.1), pero no autoriza a los visitantes que no son familiares."
+      },
+      {
+        "texto": "El acuerdo favorable de la Junta de Tratamiento.",
+        "fallo": "La Junta informa cuando una restricción se funda en el tratamiento (artículo 43.1), pero no autoriza estas visitas."
+      },
+      {
+        "texto": "La mera acreditación de su identidad ante el funcionario.",
+        "fallo": "La identidad se anota en el libro de registro (artículo 41.4), pero no basta para quien no es familiar."
+      }
+    ],
+    "explicacion": "A los **familiares** les basta con acreditar el **parentesco**. Los visitantes que no lo sean necesitan **autorización del Director** del establecimiento para comunicar."
+  },
+  {
+    "tema": 32,
+    "ley": "RP",
+    "art": "51",
+    "prueba": "Transcurrido un plazo de tres meses desde su recepción, se colocará una relación de tales artículos u objetos en el tablón de anuncios al público",
+    "enunciado": "En un centro se almacenan objetos no autorizados que llegaron en paquetes y que nadie ha reclamado. Según el artículo 51.3 del Reglamento Penitenciario, su relación se colocará en el tablón de anuncios al público cuando hayan transcurrido desde su recepción:",
+    "opciones": [
+      {
+        "texto": "Tres meses."
+      },
+      {
+        "texto": "Quince días.",
+        "fallo": "Quince días es el plazo que se concede después, desde la publicación, para retirarlos antes de su destrucción."
+      },
+      {
+        "texto": "Un mes.",
+        "fallo": "El artículo 51.3 exige un período de almacenamiento más largo antes de publicar la relación."
+      },
+      {
+        "texto": "Seis meses.",
+        "fallo": "El artículo 51.3 fija un plazo menor desde la recepción de los objetos."
+      }
+    ],
+    "explicacion": "Hay **dos plazos sucesivos**: a los **tres meses** de la recepción se publica la relación en el tablón y, **quince días** después de publicarla, se destruyen los objetos no retirados. Los objetos de valor siguen su propio régimen."
+  },
+  {
+    "tema": 32,
+    "ley": "RP",
+    "art": "47",
+    "prueba": "garantizando una frecuencia mínima de cinco llamadas por semana; su duración vendrá determinada en las normas de régimen interior del centro penitenciario, no siendo inferior a cinco minutos",
+    "enunciado": "Conforme al artículo 47.4 del Reglamento Penitenciario, las comunicaciones telefónicas de los internos se efectuarán garantizando, como mínimo:",
+    "opciones": [
+      {
+        "texto": "Cinco llamadas por semana, de no menos de cinco minutos."
+      },
+      {
+        "texto": "Tres llamadas por semana, de no menos de cinco minutos.",
+        "fallo": "La duración mínima es correcta, pero la frecuencia garantizada en el artículo 47.4 es mayor."
+      },
+      {
+        "texto": "Cinco llamadas por semana, de no menos de diez minutos.",
+        "fallo": "La frecuencia es correcta, pero la duración mínima reglamentaria es menor; ampliarla queda a las normas de régimen interior."
+      },
+      {
+        "texto": "Diez llamadas por mes, de no menos de ocho minutos.",
+        "fallo": "El artículo 47.4 fija la frecuencia por semanas, no por meses, y con otra duración mínima."
+      }
+    ],
+    "explicacion": "La regla se recuerda como **cinco y cinco**: al menos cinco llamadas semanales y no menos de cinco minutos cada una. La duración concreta la fijan las normas de régimen interior del centro."
+  },
+  {
+    "tema": 32,
+    "ley": "RP",
+    "art": "48",
+    "prueba": "En los supuestos de terrorismo o de internos pertenecientes a bandas o grupos armados, el volante deberá ser expedido por la autoridad judicial que conozca de las correspondientes causas",
+    "enunciado": "Una abogada acude a comunicar con su defendido, preso preventivo en una causa por terrorismo. Según el artículo 48.1 del Reglamento Penitenciario, el volante que acredite su condición de defensora deberá estar expedido por:",
+    "opciones": [
+      {
+        "texto": "La autoridad judicial que conozca de la causa."
+      },
+      {
+        "texto": "El Colegio de Abogados al que pertenezca.",
+        "fallo": "Esa es la regla general para el resto de los internos; en los supuestos de terrorismo el artículo 48.1 cambia quién expide el volante."
+      },
+      {
+        "texto": "El Juez de Vigilancia Penitenciaria competente.",
+        "fallo": "El Juez de Vigilancia interviene para otros letrados que visitan a un penado (artículo 48.4), no para el volante de la defensora en estas causas."
+      },
+      {
+        "texto": "El Centro Directivo, a petición de la Dirección.",
+        "fallo": "El artículo 48 no permite que la Administración Penitenciaria acredite la condición de defensor."
+      }
+    ],
+    "explicacion": "Por regla general el volante lo expide el **Colegio** profesional. En los supuestos de **terrorismo** o de bandas o grupos armados debe expedirlo la **autoridad judicial** que conozca de las causas."
+  },
+  {
+    "tema": 32,
+    "ley": "RP",
+    "art": "50",
+    "prueba": "El número de paquetes que pueden recibir los internos es de dos al mes, salvo en los Establecimientos o departamentos de régimen cerrado, que será de uno al mes. El peso de cada paquete no excederá de cinco kilogramos",
+    "enunciado": "Un interno destinado en un departamento de régimen cerrado pregunta cuántos paquetes puede recibir. Conforme al artículo 50.5 del Reglamento Penitenciario, le corresponde:",
+    "opciones": [
+      {
+        "texto": "Un paquete al mes, de hasta cinco kilogramos."
+      },
+      {
+        "texto": "Dos paquetes al mes, de hasta cinco kilogramos.",
+        "fallo": "Dos al mes es la regla general, pero el artículo 50.5 la reduce en los departamentos de régimen cerrado."
+      },
+      {
+        "texto": "Un paquete al mes, de hasta tres kilogramos.",
+        "fallo": "El régimen cerrado reduce el número de paquetes, pero no el peso máximo de cada uno."
+      },
+      {
+        "texto": "Dos paquetes al mes, de hasta tres kilogramos.",
+        "fallo": "Ni el número ni el peso corresponden: el artículo 50.5 fija otra frecuencia para el régimen cerrado y otro peso para todos."
+      }
+    ],
+    "explicacion": "La regla general es de **dos paquetes al mes**; en régimen cerrado, **uno**. El peso máximo es siempre de **cinco kilogramos**, sin contar libros, publicaciones ni ropa."
+  },
+  {
+    "tema": 32,
+    "ley": "RP",
+    "art": "57",
+    "prueba": "No podrán ser elegidos aquellos internos que tengan sanciones disciplinarias por faltas muy graves o graves sin cancelar.",
+    "enunciado": "En un establecimiento de régimen ordinario, un penado con una sanción por falta grave sin cancelar quiere ser elegido para una Comisión de internos. Según el artículo 57.7 del Reglamento Penitenciario:",
+    "opciones": [
+      {
+        "texto": "No puede ser elegido mientras no cancele esa sanción."
+      },
+      {
+        "texto": "Puede ser elegido, pues solo lo impiden las faltas muy graves.",
+        "fallo": "El artículo 57.7 extiende el impedimento a las sanciones por faltas graves, no solo a las muy graves."
+      },
+      {
+        "texto": "Puede ser elegido si lo autoriza el Consejo de Dirección.",
+        "fallo": "El Consejo de Dirección convoca y señala el día de la elección, pero el artículo 57 no le permite dispensar este requisito."
+      },
+      {
+        "texto": "No puede ser elegido hasta su progresión a tercer grado.",
+        "fallo": "El tercer grado se exige a candidatos y electores en régimen abierto (artículo 56.5), no en régimen ordinario."
+      }
+    ],
+    "explicacion": "En régimen ordinario pueden presentarse los internos de cada unidad de clasificación, salvo los que tengan sanciones por faltas **graves o muy graves sin cancelar** y los elegidos en el plazo anterior de un año."
+  },
+  {
+    "tema": 32,
+    "ley": "RP",
+    "art": "62",
+    "prueba": "La inscripción en el Registro Especial tendrá carácter meramente declarativo.",
+    "enunciado": "En relación con las entidades colaboradoras reguladas en el artículo 62 del Reglamento Penitenciario, señale la afirmación INCORRECTA:",
+    "opciones": [
+      {
+        "texto": "Su inscripción en el Registro Especial tiene carácter constitutivo."
+      },
+      {
+        "texto": "Su solicitud y su programa deben ser aprobados por el Centro Directivo.",
+        "fallo": "Es una afirmación correcta: el artículo 62.1 y 2 atribuye la aprobación al Centro Directivo."
+      },
+      {
+        "texto": "Su programa requiere informe previo de la Junta de Tratamiento del centro.",
+        "fallo": "Es una afirmación correcta: el artículo 62.2 exige ese informe antes de la aprobación."
+      },
+      {
+        "texto": "El Registro Especial en el que se inscriben lo gestiona el Centro Directivo.",
+        "fallo": "Es una afirmación correcta: así lo dispone el artículo 62.2 del Reglamento."
+      }
+    ],
+    "explicacion": "La entidad debe inscribirse para poder actuar, pero la inscripción en el Registro Especial es **meramente declarativa**. Lo decisivo es la **aprobación del Centro Directivo**, previo informe de la Junta de Tratamiento."
+  },
+  {
+    "tema": 33,
+    "ley": "RP",
+    "art": "63",
+    "prueba": "Una vez practicado el relevo, el Jefe de la guardia exterior deberá presentarse al Director o funcionario que le sustituya para informarle de las incidencias del servicio.",
+    "enunciado": "Acaba de practicarse el relevo de la guardia exterior de un centro penitenciario. Según el artículo 63.2 del Reglamento Penitenciario, su Jefe deberá presentarse, para informar de las incidencias del servicio, ante:",
+    "opciones": [
+      {
+        "texto": "El Director o el funcionario que le sustituya."
+      },
+      {
+        "texto": "El Subdirector de Seguridad o el funcionario en quien delegue.",
+        "fallo": "El artículo 63.2 no menciona al Subdirector de Seguridad como destinatario de esa información."
+      },
+      {
+        "texto": "El Jefe de Servicios o el funcionario de mayor antigüedad.",
+        "fallo": "Al Jefe de Servicios se dirigen los partes de los recuentos y cacheos (artículos 67.3 y 68.5), que son de seguridad interior."
+      },
+      {
+        "texto": "El Consejo de Dirección o el vocal que este haya designado.",
+        "fallo": "El Consejo de Dirección no recibe estas novedades: el artículo 63.2 las dirige a un órgano unipersonal."
+      }
+    ],
+    "explicacion": "La seguridad exterior corresponde a las Fuerzas y Cuerpos de Seguridad, que reciben indicaciones del Director. Tras cada **relevo**, el Jefe de la guardia informa al **Director o a quien le sustituya**, y también si ocurre algún hecho importante."
+  },
+  {
+    "tema": 33,
+    "ley": "RP",
+    "art": "68",
+    "prueba": "El cacheo con desnudo integral se efectuará por funcionarios del mismo sexo que el interno, en lugar cerrado sin la presencia de otros internos y preservando, en todo lo posible, la intimidad.",
+    "enunciado": "Según el artículo 68.3 del Reglamento Penitenciario, ¿cuál de las siguientes NO es una exigencia en la práctica del cacheo con desnudo integral?",
+    "opciones": [
+      {
+        "texto": "La presencia del Médico del establecimiento."
+      },
+      {
+        "texto": "La realización en un lugar cerrado.",
+        "fallo": "Es una exigencia expresa del artículo 68.3, que además excluye la presencia de otros internos."
+      },
+      {
+        "texto": "La ausencia de otros internos.",
+        "fallo": "El artículo 68.3 prohíbe que el cacheo se realice en presencia de otros internos."
+      },
+      {
+        "texto": "La identidad de sexo entre funcionario e interno.",
+        "fallo": "El artículo 68.3 ordena que lo efectúen funcionarios del mismo sexo que el interno."
+      }
+    ],
+    "explicacion": "El artículo 68.3 exige funcionarios del **mismo sexo**, **lugar cerrado**, **ausencia de otros internos** y respeto a la intimidad. No pide que asista el Médico."
+  },
+  {
+    "tema": 33,
+    "ley": "RP",
+    "art": "69",
+    "prueba": "así como de quienes tengan acceso al interior de los Establecimientos para realizar algún trabajo o gestión dentro de los mismos, salvo en las visitas oficiales de las Autoridades",
+    "enunciado": "Una mañana acceden a un centro penitenciario varias personas. Conforme al artículo 69 del Reglamento Penitenciario, ¿cuál de ellas queda exceptuada del registro y control de personas?",
+    "opciones": [
+      {
+        "texto": "La Autoridad que realiza una visita oficial."
+      },
+      {
+        "texto": "El técnico que acude a reparar la caldera.",
+        "fallo": "Quien entra para realizar un trabajo está sometido al registro y control del artículo 69."
+      },
+      {
+        "texto": "El familiar autorizado a comunicar con un interno.",
+        "fallo": "El artículo 69 somete a registro y control a las personas autorizadas a comunicar con los internos."
+      },
+      {
+        "texto": "El gestor que acude a realizar un trámite.",
+        "fallo": "Quien accede para realizar una gestión dentro del centro también queda sujeto al artículo 69."
+      }
+    ],
+    "explicacion": "El registro y control alcanza a los **comunicantes** y a quienes entran para realizar **algún trabajo o gestión**. La única excepción que recoge el artículo 69 es la de las **visitas oficiales de las Autoridades**."
+  },
+  {
+    "tema": 33,
+    "ley": "RP",
+    "art": "71",
+    "prueba": "Ante la opción de utilizar medios de igual eficacia, se dará preferencia a los de carácter electrónico.",
+    "enunciado": "De acuerdo con el artículo 71.1 del Reglamento Penitenciario, cuando para aplicar una medida de seguridad se pueda optar entre medios de igual eficacia, se dará preferencia a:",
+    "opciones": [
+      {
+        "texto": "Los de carácter electrónico."
+      },
+      {
+        "texto": "Los de aplicación manual.",
+        "fallo": "El artículo 71.1 no prefiere la aplicación manual: a igual eficacia se inclina por otro tipo de medios."
+      },
+      {
+        "texto": "Los de menor coste económico.",
+        "fallo": "El coste no aparece entre los criterios del artículo 71, que se apoya en la necesidad y la proporcionalidad."
+      },
+      {
+        "texto": "Los que requieran menos funcionarios.",
+        "fallo": "El artículo 71.1 no atiende al número de funcionarios, sino al carácter del medio empleado."
+      }
+    ],
+    "explicacion": "Las medidas de seguridad se rigen por los principios de **necesidad y proporcionalidad**, con respeto a la dignidad. A igual eficacia, se prefieren los medios **electrónicos**."
+  },
+  {
+    "tema": 33,
+    "ley": "RP",
+    "art": "72",
+    "prueba": "Cuando se aplique la medida de aislamiento provisional el interno será visitado diariamente por el Médico.",
+    "enunciado": "Según el artículo 72.2 del Reglamento Penitenciario, cuando se aplique a un interno el medio coercitivo de aislamiento provisional, será visitado:",
+    "opciones": [
+      {
+        "texto": "Diariamente por el Médico."
+      },
+      {
+        "texto": "Diariamente por el Psicólogo.",
+        "fallo": "La frecuencia es correcta, pero el artículo 72.2 encomienda la visita a otro profesional."
+      },
+      {
+        "texto": "Cada doce horas por el Médico.",
+        "fallo": "El profesional es correcto, pero el artículo 72.2 establece una frecuencia distinta."
+      },
+      {
+        "texto": "Diariamente por el Director.",
+        "fallo": "El Director autoriza el medio y comunica al Juez su adopción y cese (artículo 72.3), pero la visita diaria no le corresponde a él."
+      }
+    ],
+    "explicacion": "El aislamiento provisional es el único medio coercitivo para el que el artículo 72.2 prevé una **visita diaria del Médico**, como garantía de la salud del interno mientras dure la medida."
+  },
+  {
+    "tema": 33,
+    "ley": "RP",
+    "art": "72",
+    "prueba": "el Director con carácter provisional podrá recabar el auxilio de las Fuerzas de Seguridad de guardia en el Establecimiento",
+    "enunciado": "Se produce una grave alteración del orden con peligro inminente para las personas. Según el artículo 72.5 del Reglamento Penitenciario, ¿quién podrá recabar, con carácter provisional, el auxilio de las Fuerzas de Seguridad de guardia en el establecimiento?",
+    "opciones": [
+      {
+        "texto": "El Director."
+      },
+      {
+        "texto": "El Jefe de Servicios.",
+        "fallo": "Es quien autoriza el cacheo con desnudo integral (artículo 68.2), pero el artículo 72.5 no le atribuye esta facultad."
+      },
+      {
+        "texto": "El Centro Directivo.",
+        "fallo": "El artículo 72.5 reserva esta petición de auxilio a un órgano del propio establecimiento."
+      },
+      {
+        "texto": "El Juez de Vigilancia.",
+        "fallo": "El Juez recibe la comunicación de la adopción y cese de los medios coercitivos (artículo 72.3), pero no pide el auxilio."
+      }
+    ],
+    "explicacion": "Ante **graves alteraciones del orden** con peligro inminente para las personas o las instalaciones, el **Director** puede pedir provisionalmente el auxilio de las Fuerzas de Seguridad de guardia."
+  },
+  {
+    "tema": 33,
+    "ley": "LOGP",
+    "art": "45",
+    "prueba": "En el desempeño de sus funciones de vigilancia los funcionarios de instituciones penitenciarias no podrán utilizar armas de fuego.",
+    "enunciado": "En relación con los medios coercitivos, señale la afirmación INCORRECTA según el artículo 45 de la Ley Orgánica General Penitenciaria:",
+    "opciones": [
+      {
+        "texto": "Los funcionarios podrán usar armas de fuego en sus funciones de vigilancia."
+      },
+      {
+        "texto": "Podrán utilizarse para evitar daños de los internos a sí mismos.",
+        "fallo": "Es una afirmación correcta: es el supuesto de la letra b) del artículo 45.1, junto al daño a otras personas o cosas."
+      },
+      {
+        "texto": "Podrán utilizarse para vencer la resistencia pasiva a las órdenes del personal.",
+        "fallo": "Es una afirmación correcta: la letra c) del artículo 45.1 incluye tanto la resistencia activa como la pasiva."
+      },
+      {
+        "texto": "Su uso solo subsistirá el tiempo estrictamente necesario.",
+        "fallo": "Es una afirmación correcta: lo ordena el artículo 45.3, que lo vincula al restablecimiento de la normalidad."
+      }
+    ],
+    "explicacion": "El artículo 45.4 de la LOGP **prohíbe** a los funcionarios de Instituciones Penitenciarias utilizar **armas de fuego** en sus funciones de vigilancia. Las demás afirmaciones reproducen los apartados 1 y 3."
+  },
+  {
+    "tema": 34,
+    "ley": "LOGP",
+    "art": "11",
+    "prueba": "a) Centros hospitalarios. b) Centros psiquiátricos. c) Centros de rehabilitación social, para la ejecución de medidas penales",
+    "enunciado": "Según el artículo 11 de la Ley Orgánica General Penitenciaria, los establecimientos especiales son aquellos en los que prevalece el carácter asistencial. ¿Cuál de los siguientes NO figura entre sus tipos?",
+    "opciones": [
+      {
+        "texto": "Los centros de inserción social."
+      },
+      {
+        "texto": "Los centros psiquiátricos.",
+        "fallo": "Sí figuran: son el tipo recogido en la letra b) del artículo 11 de la LOGP."
+      },
+      {
+        "texto": "Los centros hospitalarios.",
+        "fallo": "Sí figuran: son el tipo recogido en la letra a) del artículo 11 de la LOGP."
+      },
+      {
+        "texto": "Los centros de rehabilitación social.",
+        "fallo": "Sí figuran, en la letra c), para la ejecución de medidas penales; conviene no confundirlos con los de inserción social."
+      }
+    ],
+    "explicacion": "Los establecimientos especiales son de tres tipos: **hospitalarios, psiquiátricos y de rehabilitación social**. Los Centros de Inserción Social son establecimientos de **régimen abierto** (artículo 80 del Reglamento)."
+  },
+  {
+    "tema": 34,
+    "ley": "LOGP",
+    "art": "8",
+    "prueba": "Cuando no existan establecimientos de preventivos para mujeres y jóvenes, ocuparán en los de hombres departamentos que constituyan unidades con absoluta separación y con organización y régimen propios.",
+    "enunciado": "Una mujer ingresa como presa preventiva en una provincia donde no existe establecimiento de preventivos para mujeres. Según el artículo 8.3 de la Ley Orgánica General Penitenciaria, le corresponde ocupar:",
+    "opciones": [
+      {
+        "texto": "Un departamento con absoluta separación en el de hombres."
+      },
+      {
+        "texto": "Un departamento mixto, previo consentimiento de los internos.",
+        "fallo": "Los departamentos mixtos son excepcionales y responden a otros fines (artículos 99.3 y 168 del Reglamento), no a esta carencia."
+      },
+      {
+        "texto": "Un establecimiento de cumplimiento para mujeres de otra provincia.",
+        "fallo": "El artículo 8.3 de la LOGP resuelve la carencia dentro del propio establecimiento de preventivos, sin remitir a otra provincia."
+      },
+      {
+        "texto": "Un establecimiento especial en el que prevalezca el carácter asistencial.",
+        "fallo": "Los establecimientos especiales son hospitalarios, psiquiátricos y de rehabilitación social (artículo 11 de la LOGP)."
+      }
+    ],
+    "explicacion": "Si no hay establecimiento de preventivos para mujeres o jóvenes, ocupan en los de hombres departamentos con **absoluta separación** y con **organización y régimen propios** (artículo 8.3 de la LOGP)."
+  },
+  {
+    "tema": 34,
+    "ley": "RP",
+    "art": "13",
+    "prueba": "En los establecimientos especiales y de régimen abierto podrán existir dormitorios colectivos, previa selección adecuada de los internos que los ocupen.",
+    "enunciado": "Conforme al artículo 13.3 del Reglamento Penitenciario, ¿en qué establecimientos podrán existir dormitorios colectivos, previa selección adecuada de los internos?",
+    "opciones": [
+      {
+        "texto": "En los especiales y en los de régimen abierto."
+      },
+      {
+        "texto": "En los especiales y en los de régimen cerrado.",
+        "fallo": "El régimen cerrado se cumple en todo caso en celdas individuales (artículo 90.2 del Reglamento)."
+      },
+      {
+        "texto": "En los de preventivos y en los de régimen abierto.",
+        "fallo": "El artículo 13.3 no menciona los establecimientos de preventivos, a los que se aplica el principio celular."
+      },
+      {
+        "texto": "En los de preventivos y en los de régimen ordinario.",
+        "fallo": "En ellos rige el principio celular, con las excepciones de celda compartida de los apartados 1 y 2 del artículo 13."
+      }
+    ],
+    "explicacion": "El sistema se orienta por el **principio celular**: una celda por interno. Los **dormitorios colectivos** solo se prevén en los establecimientos **especiales** y en los de **régimen abierto**."
+  },
+  {
+    "tema": 34,
+    "ley": "RP",
+    "art": "77",
+    "prueba": "se garantizarán ocho horas de descanso nocturno, un mínimo de dos horas para que el interno pueda dedicarlas a asuntos propios",
+    "enunciado": "Según el artículo 77.2 del Reglamento Penitenciario, el horario de un centro de régimen ordinario garantizará en cualquier caso, para descanso nocturno y para asuntos propios respectivamente:",
+    "opciones": [
+      {
+        "texto": "Ocho horas y un mínimo de dos."
+      },
+      {
+        "texto": "Ocho horas y un mínimo de una.",
+        "fallo": "El descanso nocturno es correcto, pero el tiempo mínimo para asuntos propios es mayor."
+      },
+      {
+        "texto": "Siete horas y un mínimo de dos.",
+        "fallo": "El tiempo para asuntos propios es correcto, pero el descanso nocturno garantizado es mayor."
+      },
+      {
+        "texto": "Nueve horas y un mínimo de tres.",
+        "fallo": "Ambas cifras superan las garantizadas en el artículo 77.2 del Reglamento."
+      }
+    ],
+    "explicacion": "El horario lo aprueba el Consejo de Dirección, pero siempre debe garantizar **ocho horas** de descanso nocturno y al menos **dos horas** para asuntos propios, además de tiempo para actividades y contactos con el exterior."
+  },
+  {
+    "tema": 34,
+    "ley": "RP",
+    "art": "77",
+    "prueba": "será puesto en conocimiento del Centro Directivo para su ratificación o reforma, antes del día quince del mes anterior a aquel a que se refiera",
+    "enunciado": "El Consejo de Dirección de un centro ha aprobado el calendario de actividades del mes de mayo. Según el artículo 77.4 del Reglamento Penitenciario, deberá ponerlo en conocimiento del Centro Directivo:",
+    "opciones": [
+      {
+        "texto": "Antes del día quince de abril."
+      },
+      {
+        "texto": "Antes del día uno de mayo.",
+        "fallo": "No basta con hacerlo antes de que empiece el mes: el artículo 77.4 fija una fecha anterior para que pueda ratificarse o reformarse."
+      },
+      {
+        "texto": "Antes del día veinticinco de abril.",
+        "fallo": "El mes es correcto, pero el artículo 77.4 exige que la comunicación se haga en su primera mitad."
+      },
+      {
+        "texto": "Antes del día quince de mayo.",
+        "fallo": "El día quince se refiere al mes anterior al del calendario, no al propio mes al que corresponde."
+      }
+    ],
+    "explicacion": "El calendario mensual se comunica al Centro Directivo **antes del día quince del mes anterior** al que se refiera. El Centro Directivo puede **ratificarlo o reformarlo**."
+  },
+  {
+    "tema": 34,
+    "ley": "RP",
+    "art": "75",
+    "prueba": "Mediante acuerdo motivado, el Consejo de Dirección, en el caso de los detenidos y presos, o la Junta de Tratamiento, en el caso de penados, propondrán al Centro Directivo el traslado del recluso",
+    "enunciado": "Un preso preventivo tiene limitaciones regimentales para salvaguardar su integridad física y se quiere proponer su traslado a otro centro que permita levantarlas. Según el artículo 75.3 del Reglamento Penitenciario, la propuesta la formula:",
+    "opciones": [
+      {
+        "texto": "El Consejo de Dirección al Centro Directivo."
+      },
+      {
+        "texto": "La Junta de Tratamiento al Centro Directivo.",
+        "fallo": "La Junta de Tratamiento propone el traslado cuando se trata de penados; aquí el interno es preventivo."
+      },
+      {
+        "texto": "El Consejo de Dirección a la autoridad judicial.",
+        "fallo": "A la autoridad judicial de la que depende el preso se le comunica el acuerdo de traslado (artículo 75.4), no la propuesta."
+      },
+      {
+        "texto": "El Director al Juez de Vigilancia Penitenciaria.",
+        "fallo": "El Director acuerda las limitaciones y da cuenta de ellas al Juez de Vigilancia (artículo 75.2), pero no es quien propone el traslado."
+      }
+    ],
+    "explicacion": "El órgano que propone depende de la situación del interno: el **Consejo de Dirección** para detenidos y presos y la **Junta de Tratamiento** para penados. En ambos casos la propuesta se dirige al **Centro Directivo**."
+  },
+  {
+    "tema": 35,
+    "ley": "RP",
+    "art": "87",
+    "prueba": "Cuando los días festivos sean consecutivos al fin de semana, la salida se ampliará en veinticuatro horas por cada día festivo.",
+    "enunciado": "Un interno en régimen abierto disfruta de la salida de fin de semana con el horario general, hasta las ocho horas del lunes. Ese lunes es festivo en la localidad del centro. Según el artículo 87.3 del Reglamento Penitenciario, la salida se ampliará hasta:",
+    "opciones": [
+      {
+        "texto": "Las ocho horas del martes."
+      },
+      {
+        "texto": "Las veinte horas del lunes.",
+        "fallo": "Supondría añadir doce horas, y el artículo 87.3 prevé una ampliación mayor por cada festivo consecutivo."
+      },
+      {
+        "texto": "Las dieciséis horas del lunes.",
+        "fallo": "Las dieciséis horas son la hora de inicio de la salida, el viernes (artículo 87.2), no la del regreso."
+      },
+      {
+        "texto": "Las dieciséis horas del martes.",
+        "fallo": "La ampliación es de veinticuatro horas por cada festivo, y esta opción sumaría treinta y dos."
+      }
+    ],
+    "explicacion": "La salida general va de las **dieciséis horas del viernes a las ocho horas del lunes**. Cada festivo consecutivo al fin de semana añade **veinticuatro horas**, por lo que el regreso pasa al martes a la misma hora."
+  },
+  {
+    "tema": 35,
+    "ley": "RP",
+    "art": "94",
+    "prueba": "Los internos disfrutarán, como mínimo, de cuatro horas diarias de vida en común. Este horario podrá aumentarse hasta tres horas más para la realización de actividades previamente programadas.",
+    "enunciado": "Un penado en primer grado está destinado en un módulo cerrado, no en un departamento especial. Según el artículo 94 del Reglamento Penitenciario, ¿qué horario diario de vida en común le corresponde como mínimo y cuánto puede aumentarse para actividades programadas?",
+    "opciones": [
+      {
+        "texto": "Cuatro horas, con aumento de hasta tres más."
+      },
+      {
+        "texto": "Tres horas, con aumento de hasta tres más.",
+        "fallo": "Ese es el régimen de salida al patio en los departamentos especiales (artículo 93.1), más restrictivo."
+      },
+      {
+        "texto": "Cuatro horas, con aumento de hasta dos más.",
+        "fallo": "El mínimo es correcto, pero el artículo 94 permite una ampliación mayor para actividades programadas."
+      },
+      {
+        "texto": "Dos horas, con aumento de hasta cuatro más.",
+        "fallo": "El artículo 94 garantiza un mínimo superior y limita la ampliación a tres horas."
+      }
+    ],
+    "explicacion": "En **módulos o centros cerrados** el mínimo es de **cuatro horas** de vida en común; en **departamentos especiales**, de tres horas de patio. En los dos casos cabe ampliar hasta **tres horas más** para actividades programadas."
+  },
+  {
+    "tema": 35,
+    "ley": "RP",
+    "art": "93",
+    "prueba": "En las salidas al patio no podrán permanecer, en ningún caso, más de dos internos juntos. Este número podrá aumentarse hasta un máximo de cinco para la ejecución de actividades programadas.",
+    "enunciado": "Conforme al artículo 93.1 del Reglamento Penitenciario, en los departamentos especiales el número de internos que pueden permanecer juntos podrá aumentarse, para la ejecución de actividades programadas, hasta un máximo de:",
+    "opciones": [
+      {
+        "texto": "Cinco."
+      },
+      {
+        "texto": "Dos.",
+        "fallo": "Dos es el límite ordinario en las salidas al patio, antes de aplicar el aumento por actividades programadas."
+      },
+      {
+        "texto": "Tres.",
+        "fallo": "Tres es el número de horas diarias mínimas de patio en estos departamentos, no el de internos."
+      },
+      {
+        "texto": "Diez.",
+        "fallo": "El artículo 93.1 fija un máximo inferior, acorde con el mayor control propio de esta modalidad."
+      }
+    ],
+    "explicacion": "En departamentos especiales no puede haber más de **dos internos juntos** en el patio, cifra que sube hasta **cinco** en actividades programadas. En los módulos cerrados, en cambio, cinco es el **mínimo** del grupo (artículo 94)."
+  },
+  {
+    "tema": 35,
+    "ley": "RP",
+    "art": "95",
+    "prueba": "De este acuerdo se dará conocimiento al Juez de Vigilancia Penitenciaria dentro de las setenta y dos horas siguientes a su adopción.",
+    "enunciado": "El Centro Directivo acuerda, con propuesta razonada de la Junta de Tratamiento, el traslado de un penado de un centro ordinario a uno de régimen cerrado. Según el artículo 95.1 del Reglamento Penitenciario, se dará conocimiento del acuerdo al Juez de Vigilancia dentro de:",
+    "opciones": [
+      {
+        "texto": "Las setenta y dos horas siguientes."
+      },
+      {
+        "texto": "Las veinticuatro horas siguientes.",
+        "fallo": "Veinticuatro horas es el plazo para notificar al interno preventivo su pase a régimen cerrado (artículo 97.2)."
+      },
+      {
+        "texto": "Las cuarenta y ocho horas siguientes.",
+        "fallo": "El artículo 95 no utiliza este plazo ni para el Juez de Vigilancia ni para la notificación al penado."
+      },
+      {
+        "texto": "Los catorce días siguientes.",
+        "fallo": "Catorce días es el plazo para dictar la resolución clasificatoria cuando el traslado se anticipa por motín o hechos similares (artículo 95.3)."
+      }
+    ],
+    "explicacion": "El traslado ordinario de un penado a régimen cerrado se comunica al Juez de Vigilancia en **setenta y dos horas**, y en el **mismo plazo** se notifica al penado. Solo en los supuestos del artículo 95.3 se da cuenta inmediatamente."
+  },
+  {
+    "tema": 35,
+    "ley": "RP",
+    "art": "80",
+    "prueba": "La Sección Abierta depende administrativamente de un Establecimiento penitenciario polivalente, del que constituye la parte destinada a internos clasificados en tercer grado de tratamiento.",
+    "enunciado": "Según el artículo 80.3 del Reglamento Penitenciario, la Sección Abierta depende administrativamente de:",
+    "opciones": [
+      {
+        "texto": "Un Establecimiento penitenciario polivalente."
+      },
+      {
+        "texto": "Un Centro Abierto o de Inserción Social.",
+        "fallo": "El Centro Abierto es otro tipo de establecimiento de régimen abierto (artículo 80.1.a), no aquel del que depende la Sección."
+      },
+      {
+        "texto": "El Centro Directivo, de forma inmediata.",
+        "fallo": "La Sección Abierta no es autónoma: se integra en un establecimiento concreto, del que forma parte."
+      },
+      {
+        "texto": "La entidad pública o privada colaboradora.",
+        "fallo": "La colaboración de entidades públicas o privadas caracteriza a las Unidades Dependientes (artículo 80.4)."
+      }
+    ],
+    "explicacion": "El régimen abierto tiene tres tipos de establecimiento: Centros Abiertos o de Inserción Social, **Secciones Abiertas** y Unidades Dependientes. La Sección Abierta es la parte de un **establecimiento polivalente** destinada a penados en tercer grado."
+  },
+  {
+    "tema": 35,
+    "ley": "RP",
+    "art": "90",
+    "prueba": "En ningún caso, el régimen de vida para estos internos podrá establecer limitaciones regimentales iguales o superiores a las fijadas para el régimen de cumplimiento de la sanción de aislamiento en celda.",
+    "enunciado": "Respecto de las características del régimen cerrado, señale la afirmación INCORRECTA según el artículo 90 del Reglamento Penitenciario:",
+    "opciones": [
+      {
+        "texto": "Sus limitaciones podrán ser iguales a las de la sanción de aislamiento en celda."
+      },
+      {
+        "texto": "Se cumplirá en todo caso en celdas individuales.",
+        "fallo": "Es una afirmación correcta: el artículo 90.2 impone la celda individual en todo caso."
+      },
+      {
+        "texto": "Se caracteriza por limitar las actividades en común de los internos.",
+        "fallo": "Es una afirmación correcta: el artículo 90.2 une esa limitación a un mayor control y vigilancia."
+      },
+      {
+        "texto": "Se cumplirá con absoluta separación del resto de la población reclusa.",
+        "fallo": "Es una afirmación correcta: así lo exige el artículo 90.1 del Reglamento."
+      }
+    ],
+    "explicacion": "El régimen cerrado es más estricto, pero no es una sanción. Por eso sus limitaciones no pueden ser **ni iguales ni superiores** a las del **aislamiento en celda** (artículo 90.2)."
+  },
+  {
+    "tema": 36,
+    "ley": "RP",
+    "art": "99",
+    "prueba": "Los jóvenes menores de veintiún años sólo podrán ser trasladados a los departamentos de adultos cuando así lo autorice la Junta de Tratamiento, poniéndolo en conocimiento del Juez de Vigilancia.",
+    "enunciado": "Se plantea trasladar a un interno de diecinueve años a un departamento de adultos del mismo centro. Según el artículo 99.4 del Reglamento Penitenciario, ese traslado lo autoriza:",
+    "opciones": [
+      {
+        "texto": "La Junta de Tratamiento."
+      },
+      {
+        "texto": "El Juez de Vigilancia Penitenciaria.",
+        "fallo": "Al Juez de Vigilancia se le pone en conocimiento el traslado, pero no es quien lo autoriza."
+      },
+      {
+        "texto": "El Consejo de Dirección.",
+        "fallo": "El artículo 99.4 no menciona a este órgano; la separación por edad se confía al que asume las tareas de tratamiento."
+      },
+      {
+        "texto": "El Centro Directivo.",
+        "fallo": "El Centro Directivo decide el destino entre establecimientos (artículo 31), no este cambio de departamento."
+      }
+    ],
+    "explicacion": "Los menores de **veintiún años** están separados de los adultos. Solo pasan a sus departamentos si lo autoriza la **Junta de Tratamiento**, que lo pone **en conocimiento** del Juez de Vigilancia."
+  },
+  {
+    "tema": 36,
+    "ley": "RP",
+    "art": "102",
+    "prueba": "Comisión de infracciones disciplinarias calificadas de muy graves o graves, de manera reiterada y sostenida en el tiempo.",
+    "enunciado": "El artículo 102.5 del Reglamento Penitenciario enumera factores que se ponderan para clasificar a un interno en primer grado. Señale la opción INCORRECTA, por no ajustarse a esos factores:",
+    "opciones": [
+      {
+        "texto": "La comisión aislada de una infracción disciplinaria grave."
+      },
+      {
+        "texto": "La participación activa en motines, plantes o agresiones físicas.",
+        "fallo": "Es un factor previsto en la letra d) del artículo 102.5, que incluye también amenazas y coacciones."
+      },
+      {
+        "texto": "La introducción de armas de fuego en el establecimiento.",
+        "fallo": "Es un factor previsto en la letra f) del artículo 102.5, junto a la posesión de tales armas."
+      },
+      {
+        "texto": "La pertenencia a una banda armada sin signos de haberla abandonado.",
+        "fallo": "Es un factor previsto en la letra c) del artículo 102.5, mientras no haya signos inequívocos de desvinculación."
+      }
+    ],
+    "explicacion": "Las infracciones disciplinarias graves o muy graves solo cuentan como factor de primer grado cuando se cometen **de manera reiterada y sostenida en el tiempo** (letra e). Una infracción aislada no encaja en ese factor."
+  },
+  {
+    "tema": 36,
+    "ley": "RP",
+    "art": "104",
+    "prueba": "Si un penado estuviese ya clasificado y le fuera decretada prisión preventiva por otra u otras causas, quedará sin efecto dicha clasificación, dando cuenta al Centro Directivo.",
+    "enunciado": "A un penado ya clasificado en segundo grado se le decreta prisión preventiva por otra causa. Según el artículo 104.2 del Reglamento Penitenciario, su clasificación:",
+    "opciones": [
+      {
+        "texto": "Queda sin efecto, dando cuenta al Centro Directivo."
+      },
+      {
+        "texto": "Se mantiene hasta que recaiga sentencia en la otra causa.",
+        "fallo": "Es lo contrario de lo previsto: la nueva situación de preventivo afecta de inmediato a la clasificación existente."
+      },
+      {
+        "texto": "Se sustituye por una regresión provisional a primer grado.",
+        "fallo": "El artículo 104.2 no prevé regresión alguna; el primer grado exige peligrosidad extrema o inadaptación manifiesta y grave."
+      },
+      {
+        "texto": "Se revisa por la Junta de Tratamiento en el plazo de dos meses.",
+        "fallo": "Dos meses es el plazo para formular la propuesta de clasificación inicial (artículo 103.2), no una consecuencia de esta situación."
+      }
+    ],
+    "explicacion": "La clasificación es incompatible con tener una causa pendiente en prisión preventiva. Si el penado **ya estaba clasificado**, la clasificación **queda sin efecto**; si no lo estaba, no se formula propuesta mientras dure esa situación (artículo 104.1)."
+  },
+  {
+    "tema": 36,
+    "ley": "RP",
+    "art": "104",
+    "prueba": "podrán ser clasificados en tercer grado por razones humanitarias y de dignidad personal, atendiendo a la dificultad para delinquir y a su escasa peligrosidad",
+    "enunciado": "Un penado padece, según informe médico, una enfermedad muy grave e incurable. ¿Qué permite para él el artículo 104.4 del Reglamento Penitenciario, con independencia de las variables intervinientes en el proceso de clasificación?",
+    "opciones": [
+      {
+        "texto": "Su clasificación en tercer grado por razones humanitarias."
+      },
+      {
+        "texto": "Su puesta en libertad definitiva por razones humanitarias.",
+        "fallo": "La libertad definitiva la aprueba el Tribunal sentenciador al extinguirse la condena (artículo 24), no deriva del artículo 104.4."
+      },
+      {
+        "texto": "Su clasificación en segundo grado con traslado a un hospital.",
+        "fallo": "El artículo 104.4 contempla un grado distinto, vinculado al régimen de semilibertad."
+      },
+      {
+        "texto": "La suspensión de su clasificación hasta que reciba el alta médica.",
+        "fallo": "El artículo 104 deja sin clasificación a quien tiene causas en situación de preventivo, no a los enfermos."
+      }
+    ],
+    "explicacion": "Los penados **muy graves con padecimientos incurables** pueden acceder al **tercer grado** por razones humanitarias y de dignidad personal. Se atiende a su dificultad para delinquir y a su **escasa peligrosidad**."
+  },
+  {
+    "tema": 36,
+    "ley": "RP",
+    "art": "105",
+    "prueba": "Cada seis meses como máximo, los internos deberán ser estudiados individualmente para evaluar y reconsiderar, en su caso, todos los aspectos establecidos en el modelo individualizado de tratamiento",
+    "enunciado": "Según el artículo 105.1 del Reglamento Penitenciario, los internos ya clasificados deberán ser estudiados individualmente, para evaluar y reconsiderar en su caso los aspectos de su modelo individualizado de tratamiento, como máximo cada:",
+    "opciones": [
+      {
+        "texto": "Seis meses."
+      },
+      {
+        "texto": "Tres meses.",
+        "fallo": "Tres meses es el plazo máximo para revisar la modalidad de vida en régimen cerrado (artículo 92.3), no el de este estudio."
+      },
+      {
+        "texto": "Dos meses.",
+        "fallo": "Dos meses es el plazo para formular y para resolver la propuesta de clasificación inicial (artículo 103)."
+      },
+      {
+        "texto": "Doce meses.",
+        "fallo": "El artículo 105.1 impone una periodicidad menor, coincidente con la del artículo 65.4 de la LOGP."
+      }
+    ],
+    "explicacion": "La clasificación no es definitiva: cada **seis meses como máximo** se estudia individualmente al interno. Si la Junta no propone cambio de grado, se lo notifica motivadamente y él puede pedir que resuelva el Centro Directivo."
+  },
+  {
+    "tema": 36,
+    "ley": "RP",
+    "art": "107",
+    "prueba": "se notificarán, junto con el informe de la Junta de Tratamiento, al Ministerio Fiscal dentro de los tres días hábiles siguientes a la fecha de su adopción",
+    "enunciado": "De acuerdo con el artículo 107 del Reglamento Penitenciario, las resoluciones de clasificación o progresión a tercer grado adoptadas por el Centro Directivo se notificarán al Ministerio Fiscal dentro de los:",
+    "opciones": [
+      {
+        "texto": "Tres días hábiles siguientes a su adopción."
+      },
+      {
+        "texto": "Tres días naturales siguientes a su adopción.",
+        "fallo": "El número de días es correcto, pero el artículo 107 los computa de otra forma."
+      },
+      {
+        "texto": "Cinco días hábiles siguientes a su adopción.",
+        "fallo": "El cómputo en días hábiles es correcto, pero el artículo 107 concede menos días."
+      },
+      {
+        "texto": "Diez días hábiles siguientes a su adopción.",
+        "fallo": "El cómputo en días hábiles es correcto, pero el plazo del artículo 107 es mucho más breve."
+      }
+    ],
+    "explicacion": "Toda resolución de **tercer grado**, sea del Centro Directivo o por acuerdo unánime de la Junta de Tratamiento, se notifica al **Ministerio Fiscal** en **tres días hábiles**, junto con el informe de la Junta."
+  },
+  {
+    "tema": 36,
+    "ley": "RP",
+    "art": "108",
+    "prueba": "se le clasificará provisionalmente en segundo grado, en espera de efectuar la reclasificación correspondiente cuando vuelva a ingresar en un Centro penitenciario",
+    "enunciado": "Un interno en tercer grado no regresa al centro tras disfrutar de un permiso de salida. Según el artículo 108.1 del Reglamento Penitenciario, mientras no reingrese:",
+    "opciones": [
+      {
+        "texto": "Se le clasificará provisionalmente en segundo grado."
+      },
+      {
+        "texto": "Se le clasificará provisionalmente en primer grado.",
+        "fallo": "El artículo 108.1 prevé la regresión provisional a un solo grado inferior, no al régimen cerrado."
+      },
+      {
+        "texto": "Se mantendrá su tercer grado hasta que sea oído.",
+        "fallo": "La norma no espera a oír al interno: la regresión provisional opera desde que no regresa."
+      },
+      {
+        "texto": "Quedará sin clasificación hasta que sea detenido.",
+        "fallo": "La clasificación queda sin efecto cuando se decreta prisión preventiva por otra causa (artículo 104.2), no en este supuesto."
+      }
+    ],
+    "explicacion": "Si no vuelve de un permiso u otra salida autorizada, el interno pasa **provisionalmente a segundo grado**. Cuando reingresa, el Director acuerda como medida cautelar el régimen ordinario **hasta la reclasificación**."
+  },
+  {
+    "tema": 36,
+    "ley": "LOGP",
+    "art": "62",
+    "prueba": "En general será complejo, exigiendo la integración de varios de los métodos citados en una dirección de conjunto y en el marco del régimen adecuado.",
+    "enunciado": "El artículo 62 de la Ley Orgánica General Penitenciaria recoge los principios en que se inspira el tratamiento. Señale la afirmación INCORRECTA:",
+    "opciones": [
+      {
+        "texto": "En general será simple, con un único método para cada interno."
+      },
+      {
+        "texto": "Será individualizado, en relación con la personalidad del interno.",
+        "fallo": "Es una afirmación correcta: es el principio de la letra c), que prevé la variable utilización de métodos."
+      },
+      {
+        "texto": "Será programado, con un plan general para su ejecución.",
+        "fallo": "Es una afirmación correcta: la letra e) exige fijar el plan general, la intensidad y el reparto de quehaceres."
+      },
+      {
+        "texto": "Será continuo y dinámico, según la evolución del interno.",
+        "fallo": "Es una afirmación correcta: es el principio de la letra f), ligado a las incidencias en la evolución de su personalidad."
+      }
+    ],
+    "explicacion": "El tratamiento es **científico, individualizado, complejo, programado, continuo y dinámico**. Ser complejo significa que integra **varios métodos** en una dirección de conjunto."
+  },
+  {
+    "tema": 36,
+    "ley": "LOGP",
+    "art": "72",
+    "prueba": "Las penas privativas de libertad se ejecutarán según el sistema de individualización científica, separado en grados, el último de los cuales será el de libertad condicional",
+    "enunciado": "Según el artículo 72.1 de la Ley Orgánica General Penitenciaria, el sistema de individualización científica está separado en grados, el último de los cuales será el de:",
+    "opciones": [
+      {
+        "texto": "Libertad condicional."
+      },
+      {
+        "texto": "Régimen abierto.",
+        "fallo": "El régimen abierto corresponde al tercer grado (artículo 72.2 de la LOGP), que no es el último del sistema."
+      },
+      {
+        "texto": "Libertad definitiva.",
+        "fallo": "La libertad definitiva supone haber extinguido la condena, por lo que ya no es un grado de ejecución."
+      },
+      {
+        "texto": "Régimen ordinario.",
+        "fallo": "El régimen ordinario corresponde al segundo grado (artículo 72.2 de la LOGP)."
+      }
+    ],
+    "explicacion": "La LOGP separa la ejecución en grados y sitúa como **último** el de **libertad condicional**. Es también el único en el que no se puede situar inicialmente a un interno (artículo 72.3)."
+  },
+  {
+    "tema": 37,
+    "ley": "RP",
+    "art": "117",
+    "prueba": "La duración de cada salida diaria no excederá de ocho horas, y el programa del que forme parte requerirá la autorización del Juez de Vigilancia.",
+    "enunciado": "Un penado en segundo grado, de baja peligrosidad social, va a acudir cada día a una institución exterior para seguir un programa de atención especializada. Según el artículo 117.3 del Reglamento Penitenciario, ¿cuánto podrá durar cada salida y quién autoriza el programa?",
+    "opciones": [
+      {
+        "texto": "Ocho horas como máximo, y autoriza el Juez de Vigilancia."
+      },
+      {
+        "texto": "Ocho horas como máximo, y autoriza el Centro Directivo.",
+        "fallo": "El Centro Directivo autoriza cuando el programa exige salidas puntuales o irregulares, no cuando son diarias."
+      },
+      {
+        "texto": "Doce horas como máximo, y autoriza el Juez de Vigilancia.",
+        "fallo": "Doce horas es el límite del permiso extraordinario para consulta ambulatoria (artículo 155.4), no el de estas salidas."
+      },
+      {
+        "texto": "Seis horas como máximo, y autoriza la Junta de Tratamiento.",
+        "fallo": "La Junta planifica la medida y se coordina con la institución, pero no autoriza el programa; tampoco es ese el límite horario."
+      }
+    ],
+    "explicacion": "En las salidas **diarias** del artículo 117 el límite es de **ocho horas** y el programa lo autoriza el **Juez de Vigilancia**. Si las salidas son puntuales o irregulares, autoriza el Centro Directivo."
+  },
+  {
+    "tema": 37,
+    "ley": "RP",
+    "art": "116",
+    "prueba": "El seguimiento de estos programas será siempre voluntario y no podrá suponer la marginación de los internos afectados en los Centros penitenciarios.",
+    "enunciado": "A un interno condenado por un delito contra la libertad sexual se le ofrece un programa específico de tratamiento y lo rechaza. Según el artículo 116.4 del Reglamento Penitenciario, ¿se le puede imponer?",
+    "opciones": [
+      {
+        "texto": "No, porque su seguimiento es siempre voluntario."
+      },
+      {
+        "texto": "No, salvo que esté clasificado en primer grado.",
+        "fallo": "El artículo 116.4 no exceptúa a los internos en primer grado: la regla es la misma en todos los casos."
+      },
+      {
+        "texto": "Sí, porque deriva de la naturaleza del delito cometido.",
+        "fallo": "El tipo de delito justifica que se ofrezca el programa, según el diagnóstico previo, pero no lo hace obligatorio."
+      },
+      {
+        "texto": "Sí, si lo acuerda la Junta de Tratamiento motivadamente.",
+        "fallo": "El Reglamento no atribuye a la Junta la facultad de imponer estos programas, ni siquiera de forma motivada."
+      }
+    ],
+    "explicacion": "Los programas específicos para condenados por delitos contra la libertad sexual son **siempre voluntarios**. Además, seguirlos no puede suponer la **marginación** del interno en el centro."
+  },
+  {
+    "tema": 37,
+    "ley": "RP",
+    "art": "114",
+    "prueba": "Como regla general, la duración de las salidas programadas no será superior a dos días y, en ningún caso, se computarán dentro de los límites establecidos para los permisos ordinarios en el artículo 154.",
+    "enunciado": "Según el artículo 114.5 del Reglamento Penitenciario, ¿cuál es, como regla general, la duración máxima de las salidas programadas y cómo afecta a los límites de los permisos ordinarios?",
+    "opciones": [
+      {
+        "texto": "Dos días, sin computar en esos límites."
+      },
+      {
+        "texto": "Dos días, computando en esos límites.",
+        "fallo": "La duración es correcta, pero el artículo 114.5 excluye en todo caso el cómputo como permiso ordinario."
+      },
+      {
+        "texto": "Siete días, sin computar en esos límites.",
+        "fallo": "Siete días es la duración máxima de cada permiso ordinario (artículo 154.1), no la de las salidas programadas."
+      },
+      {
+        "texto": "Siete días, computando en esos límites.",
+        "fallo": "Confunde la salida programada con el permiso ordinario, tanto en la duración como en el cómputo."
+      }
+    ],
+    "explicacion": "La salida programada es una actividad de tratamiento, no un permiso. Dura como regla general **hasta dos días** y **nunca** se descuenta de los límites anuales de los permisos ordinarios."
+  },
+  {
+    "tema": 37,
+    "ley": "RP",
+    "art": "121",
+    "prueba": "El Centro Directivo podrá conceder, previo informe de la Junta de Tratamiento, traslados de Establecimiento por motivos educativos",
+    "enunciado": "Una interna solicita con antelación el traslado a otro establecimiento para cursar unos estudios que no se imparten en el suyo. Según el artículo 121.1 del Reglamento Penitenciario, podrá concederlo:",
+    "opciones": [
+      {
+        "texto": "El Centro Directivo, previo informe de la Junta de Tratamiento."
+      },
+      {
+        "texto": "La Junta de Tratamiento, previo informe del Equipo Técnico.",
+        "fallo": "La Junta informa la solicitud, pero la decisión sobre el traslado corresponde a otro órgano."
+      },
+      {
+        "texto": "El Consejo de Dirección, previo informe de la Unidad Educativa.",
+        "fallo": "El Consejo determina las actividades del centro (artículo 118.1), pero no concede traslados a otro establecimiento."
+      },
+      {
+        "texto": "El Director, previa autorización del Juez de Vigilancia Penitenciaria.",
+        "fallo": "El traslado de un penado se notifica al Juez de Vigilancia (artículo 31.3); no hay una autorización previa suya en este supuesto."
+      }
+    ],
+    "explicacion": "Los traslados por motivos educativos los concede el **Centro Directivo**, previo **informe de la Junta de Tratamiento**. Se exige solicitud con la debida antelación y que no haya razones de seguridad en contra."
+  },
+  {
+    "tema": 37,
+    "ley": "LOGP",
+    "art": "56",
+    "prueba": "los convenios aludidos en el párrafo anterior se suscribirán, preferentemente, con la Universidad Nacional de Educación a Distancia",
+    "enunciado": "Según el artículo 56.2 de la Ley Orgánica General Penitenciaria, los convenios para el acceso de los internos a la educación universitaria se suscribirán preferentemente con:",
+    "opciones": [
+      {
+        "texto": "La Universidad Nacional de Educación a Distancia."
+      },
+      {
+        "texto": "La universidad pública más próxima a cada centro penitenciario.",
+        "fallo": "La cercanía no es criterio: la ley atiende a la movilidad de los reclusos y al carácter no presencial de los estudios."
+      },
+      {
+        "texto": "Las universidades privadas que ofrezcan enseñanza no presencial.",
+        "fallo": "El artículo 56.2 se refiere a convenios con universidades públicas, no con las privadas."
+      },
+      {
+        "texto": "Las universidades del ámbito de cada Administración penitenciaria.",
+        "fallo": "Las Administraciones competentes pueden celebrar convenios con ellas, pero la ley no les da carácter preferente."
+      }
+    ],
+    "explicacion": "La movilidad de la población reclusa y el carácter **no presencial** de los estudios explican la preferencia por la **UNED**. Caben también convenios con otras universidades del ámbito de la Administración competente."
+  },
+  {
+    "tema": 37,
+    "ley": "LOGP",
+    "art": "66 bis",
+    "prueba": "Las Juntas de Tratamiento valorarán, en las progresiones de grado, concesión de permisos y concesión de la libertad condicional, el seguimiento y aprovechamiento de dichos programas específicos",
+    "enunciado": "El artículo 66 bis de la Ley Orgánica General Penitenciaria ordena a las Juntas de Tratamiento valorar el aprovechamiento de los programas para condenados por violencia contra la infancia y la adolescencia. ¿En qué decisión NO menciona ese artículo tal valoración?",
+    "opciones": [
+      {
+        "texto": "La concesión de recompensas."
+      },
+      {
+        "texto": "La concesión de permisos.",
+        "fallo": "El artículo 66 bis.2 menciona expresamente la concesión de permisos entre las decisiones afectadas."
+      },
+      {
+        "texto": "La progresión de grado.",
+        "fallo": "El artículo 66 bis.2 cita en primer lugar las progresiones de grado."
+      },
+      {
+        "texto": "La concesión de la libertad condicional.",
+        "fallo": "El artículo 66 bis.2 incluye expresamente la concesión de la libertad condicional."
+      }
+    ],
+    "explicacion": "El seguimiento y aprovechamiento de estos programas se valora en **tres momentos**: progresiones de grado, permisos y libertad condicional. El artículo 66 bis no menciona las recompensas."
+  },
+  {
+    "tema": 38,
+    "ley": "RDLAB",
+    "art": "7",
+    "prueba": "La relación laboral especial penitenciaria se formalizará con la inscripción del interno en el correspondiente Libro de Matrícula, con efectos desde la fecha en que se produzca el alta efectiva en el puesto de trabajo.",
+    "enunciado": "Según el artículo 7.1 del Real Decreto 782/2001, la relación laboral especial penitenciaria se formaliza mediante:",
+    "opciones": [
+      {
+        "texto": "La inscripción del interno en el Libro de Matrícula."
+      },
+      {
+        "texto": "La firma de un contrato escrito con la Administración.",
+        "fallo": "El artículo 7.1 no exige contrato escrito: la formalización se produce por una inscripción registral."
+      },
+      {
+        "texto": "La resolución de adjudicación de la Junta de Tratamiento.",
+        "fallo": "La Junta adjudica el puesto (artículo 3.2), pero ese acto no es el que formaliza la relación laboral."
+      },
+      {
+        "texto": "La anotación del puesto en el protocolo del interno.",
+        "fallo": "El protocolo recoge el programa de tratamiento; la relación laboral se formaliza en un libro específico."
+      }
+    ],
+    "explicacion": "La relación se formaliza con la inscripción en el **Libro de Matrícula** y produce efectos desde el **alta efectiva** en el puesto. En ese libro se anotan también la extinción y la suspensión por traslado de hasta dos meses."
+  },
+  {
+    "tema": 38,
+    "ley": "RDLAB",
+    "art": "14",
+    "prueba": "los internos que hubiesen desempeñado un puesto de trabajo en un centro penitenciario por un período superior a un año, siempre que este desempeño haya sido valorado positivamente por el centro de procedencia, tendrán prioridad",
+    "enunciado": "Un interno trabajador es trasladado a otro centro por arraigo familiar, con valoración positiva de su desempeño. Según el artículo 14.1 del Real Decreto 782/2001, tendrá prioridad para acceder a las vacantes del centro de destino si ocupó su puesto anterior durante un período superior a:",
+    "opciones": [
+      {
+        "texto": "Un año."
+      },
+      {
+        "texto": "Dos meses.",
+        "fallo": "Dos meses es la referencia que separa la suspensión de la extinción en caso de traslado (artículos 9 y 10), no la de esta prioridad."
+      },
+      {
+        "texto": "Seis meses.",
+        "fallo": "El artículo 14.1 exige un desempeño más prolongado para reconocer la prioridad en el centro de destino."
+      },
+      {
+        "texto": "Dos años.",
+        "fallo": "El artículo 14.1 reconoce la prioridad con un período de desempeño menor."
+      }
+    ],
+    "explicacion": "La prioridad en el centro de destino exige **más de un año** en el puesto y una **valoración positiva** del centro de procedencia. Busca que la preparación para la inserción laboral no se interrumpa por el traslado."
+  },
+  {
+    "tema": 38,
+    "ley": "RDLAB",
+    "art": "21",
+    "prueba": "En los casos de suspensión de la relación laboral únicamente continuará la obligación de cotizar en las situaciones de maternidad y riesgo durante el embarazo.",
+    "enunciado": "Cuatro internas trabajadoras tienen suspendida su relación laboral especial penitenciaria por causas distintas. Conforme al artículo 21.2 del Real Decreto 782/2001, ¿en qué caso continúa la obligación de cotizar?",
+    "opciones": [
+      {
+        "texto": "En el de riesgo durante el embarazo."
+      },
+      {
+        "texto": "En el de cumplimiento de una sanción de aislamiento.",
+        "fallo": "Es causa de suspensión de empleo y sueldo (artículo 9.2.a), pero durante ella no se mantiene la cotización."
+      },
+      {
+        "texto": "En el de traslado por un tiempo de un mes.",
+        "fallo": "El traslado de hasta dos meses suspende la relación (artículo 9.2.c), sin que continúe la obligación de cotizar."
+      },
+      {
+        "texto": "En el de fuerza mayor temporal.",
+        "fallo": "Es causa de suspensión (artículo 9.1.d), pero no figura entre las que mantienen la cotización."
+      }
+    ],
+    "explicacion": "La obligación de cotizar dura lo que dure la relación laboral. Cuando esta se suspende, solo continúa en dos situaciones: **maternidad** y **riesgo durante el embarazo**."
+  },
+  {
+    "tema": 38,
+    "ley": "RDLAB",
+    "art": "11",
+    "prueba": "En todo caso, el Organismo autónomo u órgano autonómico equivalente no perderá su condición de empleador en relación con los internos trabajadores.",
+    "enunciado": "Un taller penitenciario se organiza en colaboración con una empresa del exterior. Según el artículo 11.2 del Real Decreto 782/2001, ¿quién es el empleador de los internos que trabajan en él?",
+    "opciones": [
+      {
+        "texto": "El Organismo Autónomo Trabajo y Prestaciones Penitenciarias u órgano autonómico equivalente."
+      },
+      {
+        "texto": "La empresa del exterior con la que se haya suscrito el correspondiente acuerdo de colaboración.",
+        "fallo": "La empresa asume obligaciones de prevención y colaboración (artículo 11.5), pero no se convierte en empleadora."
+      },
+      {
+        "texto": "La empresa del exterior y el Organismo Autónomo, que responden de forma solidaria como empleadores.",
+        "fallo": "El artículo 11.2 no contempla un empleador doble: atribuye esa condición en todo caso a uno solo."
+      },
+      {
+        "texto": "El centro penitenciario en el que se encuentre el taller, representado a estos efectos por su Director.",
+        "fallo": "El Director actúa como delegado del Organismo Autónomo (artículos 10.3 y 17.1); el centro no es el empleador."
+      }
+    ],
+    "explicacion": "El trabajo puede organizarse directamente o con **colaboración externa**, pero la condición de **empleador** corresponde siempre al Organismo Autónomo o al órgano autonómico equivalente (artículos 2.2 y 11.2). El artículo conserva el nombre antiguo: hoy es la entidad Trabajo Penitenciario y Formación para el Empleo."
+  },
+  {
+    "tema": 38,
+    "ley": "LOGP",
+    "art": "35",
+    "prueba": "Los liberados que se hayan inscrito en la oficina de empleo dentro de los quince días siguientes a su excarcelación y no hayan recibido una oferta de trabajo adecuada tendrán derecho a la prestación por desempleo",
+    "enunciado": "De acuerdo con el artículo 35 de la Ley Orgánica General Penitenciaria, para tener derecho a la prestación por desempleo el liberado que no reciba una oferta de trabajo adecuada debe haberse inscrito en la oficina de empleo, tras su excarcelación, dentro de los:",
+    "opciones": [
+      {
+        "texto": "Quince días siguientes."
+      },
+      {
+        "texto": "Diez días siguientes.",
+        "fallo": "El artículo 35 de la LOGP concede un plazo algo más amplio para inscribirse."
+      },
+      {
+        "texto": "Treinta días siguientes.",
+        "fallo": "El artículo 35 de la LOGP reduce el plazo a la mitad de este."
+      },
+      {
+        "texto": "Sesenta días siguientes.",
+        "fallo": "El artículo 35 de la LOGP exige una inscripción mucho más próxima a la excarcelación."
+      }
+    ],
+    "explicacion": "La LOGP reconoce el desempleo a los liberados con dos condiciones: **inscribirse en los quince días** siguientes a la excarcelación y **no haber recibido una oferta adecuada**. El resto de las condiciones se remite al reglamento."
+  },
+  {
+    "tema": 38,
+    "ley": "RP",
+    "art": "153",
+    "prueba": "Los trabajos desarrollados en los talleres ocupacionales no se encuadran en la relación laboral de carácter especial regulada en el capítulo anterior, ni gozan de la acción protectora de la Seguridad Social.",
+    "enunciado": "Un interno elabora piezas de cerámica en un taller ocupacional del centro y reclama que se le dé de alta en la Seguridad Social. Según el artículo 153 del Reglamento Penitenciario:",
+    "opciones": [
+      {
+        "texto": "No procede, porque ese trabajo carece de esa acción protectora."
+      },
+      {
+        "texto": "Procede, porque ese trabajo es una relación laboral de carácter especial.",
+        "fallo": "El artículo 153.4 excluye expresamente estos trabajos de la relación laboral especial penitenciaria."
+      },
+      {
+        "texto": "Procede si los productos elaborados en el taller se venden con beneficio.",
+        "fallo": "Los beneficios por la venta se destinan a reponer materiales y a pagar incentivos (artículo 153.3); no generan alta alguna."
+      },
+      {
+        "texto": "No procede hasta que haya permanecido seis meses en el taller ocupacional.",
+        "fallo": "El artículo 153 no prevé que el paso del tiempo convierta la ocupación en trabajo protegido."
+      }
+    ],
+    "explicacion": "El trabajo **ocupacional** no es relación laboral especial ni tiene **protección de la Seguridad Social**. Quien lo realiza puede recibir, eso sí, **incentivos, recompensas o beneficios penitenciarios**."
+  },
+  {
+    "tema": 38,
+    "ley": "RP",
+    "art": "133",
+    "prueba": "c) Los mayores de sesenta y cinco años de edad.",
+    "enunciado": "El artículo 133.2 del Reglamento Penitenciario exceptúa a determinados penados de la obligación de trabajar. Señale la opción INCORRECTA, por no recoger bien una de esas excepciones:",
+    "opciones": [
+      {
+        "texto": "Los mayores de sesenta años de edad."
+      },
+      {
+        "texto": "Los perceptores de prestaciones por jubilación.",
+        "fallo": "Es una excepción correcta, recogida en la letra d) del artículo 133.2."
+      },
+      {
+        "texto": "Los que no puedan trabajar por fuerza mayor.",
+        "fallo": "Es una excepción correcta, recogida en la letra f) del artículo 133.2."
+      },
+      {
+        "texto": "Los que padezcan incapacidad permanente para toda clase de trabajos.",
+        "fallo": "Es una excepción correcta, recogida en la letra b) del artículo 133.2."
+      }
+    ],
+    "explicacion": "La excepción por edad alcanza a los mayores de **sesenta y cinco años**, no a los de sesenta. Quienes quedan exceptuados pueden disfrutar, en su caso, de los **beneficios penitenciarios**."
+  }
+]

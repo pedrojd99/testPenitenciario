@@ -1,0 +1,1550 @@
+[
+  {
+    "tema": 20,
+    "ley": "CP",
+    "art": "76",
+    "prueba": "De 30 años, cuando el sujeto haya sido condenado por dos o más delitos y alguno de ellos esté castigado por la ley con pena de prisión superior a 20 años.",
+    "enunciado": "Una persona es condenada por dos delitos no relacionados con el terrorismo: uno está castigado por la ley con prisión superior a 20 años y el otro, con prisión de hasta 10 años. Según el artículo 76.1 del Código Penal, ¿cuál es el límite máximo excepcional de cumplimiento efectivo?",
+    "opciones": [
+      {
+        "texto": "30 años"
+      },
+      {
+        "texto": "20 años",
+        "fallo": "Es el límite máximo ordinario del artículo 76.1, que cede cuando se da alguno de los supuestos excepcionales de sus letras a) a e)."
+      },
+      {
+        "texto": "25 años",
+        "fallo": "Corresponde a la letra a) del artículo 76.1: alguno de los delitos castigado con prisión de hasta 20 años, no superior."
+      },
+      {
+        "texto": "40 años",
+        "fallo": "Exige que al menos dos de los delitos estén castigados con prisión superior a 20 años, o que se trate de terrorismo (letras c y d del artículo 76.1). Aquí solo lo está uno."
+      }
+    ],
+    "explicacion": "El límite ordinario es el triple de la pena más grave, sin pasar de 20 años. Si hay dos o más delitos y **uno solo supera los 20 años** de prisión, el tope sube a **30 años**; si los superan dos, sube a 40."
+  },
+  {
+    "tema": 20,
+    "ley": "CP",
+    "art": "78 bis",
+    "prueba": "de un mínimo de veintidós años de prisión, cuando el penado lo haya sido por varios delitos y dos o más de ellos estén castigados con una pena de prisión permanente revisable",
+    "enunciado": "Según el artículo 78 bis del Código Penal, fuera de los delitos de terrorismo y de los cometidos en organizaciones criminales, ¿qué cumplimiento mínimo exige la progresión a tercer grado si dos de los delitos por los que se condena están castigados con prisión permanente revisable?",
+    "opciones": [
+      {
+        "texto": "Veintidós años de prisión"
+      },
+      {
+        "texto": "Dieciocho años de prisión",
+        "fallo": "Es el mínimo de la letra a) del artículo 78 bis.1: un solo delito con prisión permanente revisable y otras penas que suman más de cinco años."
+      },
+      {
+        "texto": "Veinte años de prisión",
+        "fallo": "Es el mínimo de la letra b) del artículo 78 bis.1: un solo delito con prisión permanente revisable y otras penas que suman más de quince años."
+      },
+      {
+        "texto": "Treinta años de prisión",
+        "fallo": "Son los años que el artículo 78 bis.2 exige en ese mismo supuesto para suspender la ejecución del resto de la pena, no para el tercer grado."
+      }
+    ],
+    "explicacion": "El artículo 78 bis escalona el acceso al tercer grado en **18, 20 y 22 años** según el resto de condenas. Con **dos o más** delitos castigados con prisión permanente revisable se aplica el mínimo más alto, 22 años. La suspensión del resto de la pena exige entonces 30."
+  },
+  {
+    "tema": 20,
+    "ley": "CP",
+    "art": "47",
+    "prueba": "Cuando la pena impuesta lo fuere por un tiempo superior a dos años comportará la pérdida de vigencia del permiso o licencia que habilite para la conducción o la tenencia y porte, respectivamente.",
+    "enunciado": "Conforme al artículo 47 del Código Penal, la pena de privación del derecho a conducir vehículos a motor y ciclomotores comporta la pérdida de vigencia del permiso desde el momento en que su duración supere:",
+    "opciones": [
+      {
+        "texto": "Dos años"
+      },
+      {
+        "texto": "Un año",
+        "fallo": "Un año es el máximo de esta privación cuando es pena leve (artículo 33.4 a), pero no determina la pérdida del permiso."
+      },
+      {
+        "texto": "Cinco años",
+        "fallo": "Cinco años es la frontera entre pena grave y menos grave para la prisión y las inhabilitaciones especiales (artículo 33), no la del artículo 47."
+      },
+      {
+        "texto": "Ocho años",
+        "fallo": "A partir de ocho años esta privación es pena grave (artículo 33.2 f); la pérdida de vigencia del permiso se produce mucho antes."
+      }
+    ],
+    "explicacion": "La privación inhabilita para conducir durante el tiempo de la sentencia. Si **supera los dos años**, además se **pierde la vigencia del permiso**. La misma regla se aplica a la licencia de armas."
+  },
+  {
+    "tema": 20,
+    "ley": "CP",
+    "art": "53",
+    "prueba": "Esta responsabilidad subsidiaria no se impondrá a los condenados a pena privativa de libertad superior a cinco años.",
+    "enunciado": "Según el artículo 53.3 del Código Penal, la responsabilidad personal subsidiaria por impago de multa queda excluida desde que la pena privativa de libertad a la que se ha condenado supere:",
+    "opciones": [
+      {
+        "texto": "Cinco años"
+      },
+      {
+        "texto": "Un año",
+        "fallo": "Un año es el máximo de la responsabilidad personal subsidiaria en los supuestos de multa proporcional (artículo 53.2)."
+      },
+      {
+        "texto": "Dos años",
+        "fallo": "Dos años es la extensión máxima ordinaria de la pena de multa (artículo 50.3), no el límite de esta exclusión."
+      },
+      {
+        "texto": "Diez años",
+        "fallo": "El artículo 53.3 no exige una pena tan larga: la exclusión opera ya cuando la pena supera los cinco años."
+      }
+    ],
+    "explicacion": "El impago genera un día de privación de libertad por cada dos cuotas. Esa responsabilidad **no se impone** a quien ya está condenado a una pena privativa de libertad **superior a cinco años**."
+  },
+  {
+    "tema": 20,
+    "ley": "CP",
+    "art": "57",
+    "prueba": "lo hará por un tiempo superior entre uno y diez años al de la duración de la pena de prisión impuesta en la sentencia, si el delito fuera grave, y entre uno y cinco años, si fuera menos grave.",
+    "enunciado": "Según el artículo 57.1 del Código Penal, si el condenado lo es a pena de prisión por un delito grave y el tribunal acuerda además la prohibición de aproximarse a la víctima, esta se impondrá por un tiempo superior al de la prisión:",
+    "opciones": [
+      {
+        "texto": "Entre uno y diez años"
+      },
+      {
+        "texto": "Entre uno y cinco años",
+        "fallo": "Es el margen que el mismo artículo 57.1 fija para los delitos menos graves."
+      },
+      {
+        "texto": "Entre tres y cinco años",
+        "fallo": "Es el margen del artículo 156 quinquies para la inhabilitación en actividades con menores, una pena distinta."
+      },
+      {
+        "texto": "Entre cinco y veinte años",
+        "fallo": "Es el margen del artículo 192.3 para la inhabilitación por delitos sexuales graves, no el de las prohibiciones del artículo 48."
+      }
+    ],
+    "explicacion": "La prohibición debe durar más que la prisión para que proteja a la víctima tras la salida: **entre uno y diez años más si el delito es grave** y entre uno y cinco si es menos grave. La prisión y la prohibición se cumplen de forma **simultánea**."
+  },
+  {
+    "tema": 20,
+    "ley": "CP",
+    "art": "60",
+    "prueba": "se aprecie en el penado una situación duradera de trastorno mental grave que le impida conocer el sentido de la pena, el Juez de Vigilancia Penitenciaria suspenderá la ejecución de la pena privativa de libertad que se le hubiera impuesto",
+    "enunciado": "De acuerdo con el artículo 60 del Código Penal, si después de la sentencia firme se aprecia en el penado un trastorno mental grave y duradero que le impide conocer el sentido de la pena, ¿quién suspende la ejecución de la pena privativa de libertad?",
+    "opciones": [
+      {
+        "texto": "El Juez de Vigilancia Penitenciaria"
+      },
+      {
+        "texto": "El Juez o Tribunal sentenciador",
+        "fallo": "Interviene después: restablecida la salud mental, puede dar por extinguida la condena o reducirla por equidad (artículo 60.2)."
+      },
+      {
+        "texto": "El Ministerio Fiscal, previo informe forense",
+        "fallo": "El Fiscal solo recibe la comunicación de la próxima extinción de la pena o medida (artículo 60.1); no suspende penas."
+      },
+      {
+        "texto": "La Administración penitenciaria, con informe médico",
+        "fallo": "Suspender la ejecución de una pena es una decisión judicial que el artículo 60.1 no atribuye a la Administración."
+      }
+    ],
+    "explicacion": "El trastorno sobrevenido tras la sentencia firme lo resuelve el **Juez de Vigilancia Penitenciaria**, que suspende la pena y garantiza la asistencia médica. Puede imponer una medida de seguridad privativa de libertad, nunca **más gravosa** que la pena sustituida."
+  },
+  {
+    "tema": 20,
+    "ley": "CP",
+    "art": "49",
+    "prueba": "Los trabajos en beneficio de la comunidad, que no podrán imponerse sin el consentimiento de la persona condenada, le obligan a prestar su cooperación no retribuida en determinadas actividades de utilidad pública",
+    "enunciado": "Señale la afirmación INCORRECTA sobre los trabajos en beneficio de la comunidad, según el artículo 49 del Código Penal:",
+    "opciones": [
+      {
+        "texto": "Pueden imponerse sin el consentimiento del penado"
+      },
+      {
+        "texto": "Su duración diaria no puede exceder de ocho horas",
+        "fallo": "Es una afirmación correcta: el artículo 49 fija en ocho horas el máximo diario."
+      },
+      {
+        "texto": "Su ejecución la controla el Juez de Vigilancia Penitenciaria",
+        "fallo": "Es una afirmación correcta: lo establece la condición 1.ª del artículo 49."
+      },
+      {
+        "texto": "No se supeditan al logro de intereses económicos",
+        "fallo": "Es una afirmación correcta: es la condición 5.ª del artículo 49."
+      }
+    ],
+    "explicacion": "Esta pena exige siempre el **consentimiento de la persona condenada** y consiste en una cooperación no retribuida en actividades de utilidad pública. La ejecución se desarrolla bajo el control del Juez de Vigilancia Penitenciaria."
+  },
+  {
+    "tema": 21,
+    "ley": "CP",
+    "art": "81",
+    "prueba": "En el caso de que la suspensión hubiera sido acordada de conformidad con lo dispuesto en el apartado 5 del artículo anterior, el plazo de suspensión será de tres a cinco años.",
+    "enunciado": "A un condenado a cuatro años de prisión se le suspende la ejecución de la pena por la vía del artículo 80.5 del Código Penal, al haber delinquido a causa de su drogodependencia y estar en tratamiento. Conforme al artículo 81, el plazo de suspensión será:",
+    "opciones": [
+      {
+        "texto": "De tres a cinco años"
+      },
+      {
+        "texto": "De dos a cinco años",
+        "fallo": "Es el plazo general del artículo 81 para las penas privativas de libertad no superiores a dos años."
+      },
+      {
+        "texto": "De tres meses a un año",
+        "fallo": "Es el plazo que el artículo 81 reserva a las penas leves."
+      },
+      {
+        "texto": "De cinco a diez años",
+        "fallo": "Es el plazo de suspensión de la prisión permanente revisable (artículo 92.3)."
+      }
+    ],
+    "explicacion": "La vía del artículo 80.5 permite suspender penas de hasta cinco años cuando el delito se cometió por la dependencia. A cambio, el plazo mínimo de suspensión sube: **de tres a cinco años**, en lugar de los dos a cinco generales."
+  },
+  {
+    "tema": 21,
+    "ley": "CP",
+    "art": "86",
+    "prueba": "Prorrogar el plazo de suspensión, sin que en ningún caso pueda exceder de la mitad de la duración del que hubiera sido inicialmente fijado.",
+    "enunciado": "Según el artículo 86.2 del Código Penal, si el incumplimiento de las condiciones de la suspensión no ha sido grave ni reiterado, el juez o tribunal podrá prorrogar el plazo de suspensión, sin que la prórroga pueda exceder de:",
+    "opciones": [
+      {
+        "texto": "La mitad del plazo inicialmente fijado"
+      },
+      {
+        "texto": "Dos años, cualquiera que fuera el plazo inicial",
+        "fallo": "Dos años es el máximo de la prórroga por continuación del tratamiento de deshabituación (artículo 87.2)."
+      },
+      {
+        "texto": "La duración íntegra del plazo inicialmente fijado",
+        "fallo": "El artículo 86.2 b) no permite duplicar el plazo; limita la prórroga a una fracción del inicial."
+      },
+      {
+        "texto": "Un quinto de la duración de la pena impuesta",
+        "fallo": "El quinto de la pena se usa en el artículo 80.3 para calcular la multa o los trabajos mínimos en la suspensión excepcional."
+      }
+    ],
+    "explicacion": "El incumplimiento **grave o reiterado** lleva a la revocación. Si no lo es, el juez puede imponer nuevas condiciones, modificar las existentes o **prorrogar el plazo hasta la mitad** del inicialmente fijado."
+  },
+  {
+    "tema": 21,
+    "ley": "CP",
+    "art": "90",
+    "prueba": "Que se encuentren cumpliendo su primera condena de prisión y que ésta no supere los tres años de duración.",
+    "enunciado": "El artículo 90.3 del Código Penal permite conceder excepcionalmente la libertad condicional a quien ha extinguido la mitad de su condena. Entre otros requisitos, exige que se trate de la primera condena de prisión y que esta no supere:",
+    "opciones": [
+      {
+        "texto": "Los tres años de duración"
+      },
+      {
+        "texto": "Los dos años de duración",
+        "fallo": "Dos años es el límite general de las penas que pueden suspenderse antes de ingresar en prisión (artículo 80.1)."
+      },
+      {
+        "texto": "Los cinco años de duración",
+        "fallo": "Cinco años es el límite de la suspensión para penados drogodependientes (artículo 80.5)."
+      },
+      {
+        "texto": "Un año de duración",
+        "fallo": "Un año es el máximo al que puede ampliarse el plazo para volver a pedir la libertad condicional denegada (artículo 90.7)."
+      }
+    ],
+    "explicacion": "La modalidad del artículo 90.3 se dirige a primarios con penas cortas: **primera condena, no superior a tres años, y mitad cumplida**. No se aplica a los condenados por delitos contra la libertad e indemnidad sexuales."
+  },
+  {
+    "tema": 21,
+    "ley": "CP",
+    "art": "90",
+    "prueba": "El tiempo transcurrido en libertad condicional no será computado como tiempo de cumplimiento de la condena.",
+    "enunciado": "Conforme al artículo 90.6 del Código Penal, si se revoca la suspensión de la ejecución del resto de la pena y la libertad condicional, el tiempo transcurrido en libertad condicional:",
+    "opciones": [
+      {
+        "texto": "No se computa como cumplimiento de la condena"
+      },
+      {
+        "texto": "Se computa íntegramente como cumplimiento de la condena",
+        "fallo": "El artículo 90.6 establece lo contrario, porque la libertad condicional es una suspensión de la ejecución del resto de la pena."
+      },
+      {
+        "texto": "Se computa por mitad como cumplimiento de la condena",
+        "fallo": "El artículo 90.6 no prevé ningún cómputo parcial del tiempo pasado en libertad condicional."
+      },
+      {
+        "texto": "Se computa salvo que la revocación se deba a un nuevo delito",
+        "fallo": "El artículo 90.6 no distingue según la causa: la regla es la misma en toda revocación."
+      }
+    ],
+    "explicacion": "La libertad condicional es una forma de **suspensión de la ejecución** del resto de la pena. Por eso, si se revoca, se ejecuta toda la parte pendiente y el tiempo pasado en libertad **no descuenta**."
+  },
+  {
+    "tema": 21,
+    "ley": "CP",
+    "art": "92",
+    "prueba": "La suspensión de la ejecución tendrá una duración de cinco a diez años.",
+    "enunciado": "¿Qué duración tendrá la suspensión de la ejecución de la pena de prisión permanente revisable, según el artículo 92.3 del Código Penal?",
+    "opciones": [
+      {
+        "texto": "De cinco a diez años"
+      },
+      {
+        "texto": "De dos a cinco años",
+        "fallo": "Es el plazo de suspensión del resto de la pena en la libertad condicional ordinaria (artículo 90.5)."
+      },
+      {
+        "texto": "De tres a cinco años",
+        "fallo": "Es el plazo de suspensión en los supuestos de drogodependencia del artículo 80.5 (artículo 81)."
+      },
+      {
+        "texto": "De uno a cinco años",
+        "fallo": "Es la duración de la libertad vigilada por delitos sexuales menos graves (artículo 192.1), que es una medida y no una suspensión."
+      }
+    ],
+    "explicacion": "Cumplidos los requisitos del artículo 92, el tribunal suspende la pena por un plazo de **cinco a diez años**, que se computa desde la **puesta en libertad** del penado. Es más largo que el de la libertad condicional ordinaria, de dos a cinco."
+  },
+  {
+    "tema": 21,
+    "ley": "CP",
+    "art": "133",
+    "prueba": "A los 20, las de inhabilitación por más de 10 años y las de prisión por más de 10 y menos de 15.",
+    "enunciado": "Un penado se fuga tras ser condenado por sentencia firme a doce años de prisión por un delito no exceptuado de prescripción. Conforme al artículo 133 del Código Penal, esa pena prescribirá a los:",
+    "opciones": [
+      {
+        "texto": "20 años"
+      },
+      {
+        "texto": "10 años",
+        "fallo": "Es el plazo de las restantes penas graves, es decir, las que no tienen un plazo propio en el artículo 133.1."
+      },
+      {
+        "texto": "15 años",
+        "fallo": "Corresponde a las penas de prisión de más de cinco años que no excedan de 10."
+      },
+      {
+        "texto": "25 años",
+        "fallo": "Corresponde a las penas de prisión de 15 o más años que no excedan de 20."
+      }
+    ],
+    "explicacion": "La prescripción de la pena atiende a la **pena impuesta en sentencia firme**. Doce años está en el tramo de **más de 10 y menos de 15**, que prescribe a los 20 años. No debe confundirse con la prescripción del delito del artículo 131."
+  },
+  {
+    "tema": 21,
+    "ley": "CP",
+    "art": "134",
+    "prueba": "El tiempo de la prescripción de la pena se computará desde la fecha de la sentencia firme, o desde el quebrantamiento de la condena, si ésta hubiese comenzado a cumplirse.",
+    "enunciado": "Según el artículo 134.1 del Código Penal, cuando la condena ya hubiese comenzado a cumplirse, el tiempo de la prescripción de la pena se computará desde:",
+    "opciones": [
+      {
+        "texto": "El quebrantamiento de la condena"
+      },
+      {
+        "texto": "La fecha de la sentencia firme",
+        "fallo": "Es el momento inicial cuando la condena no ha comenzado a cumplirse (artículo 134.1)."
+      },
+      {
+        "texto": "El día de comisión del delito",
+        "fallo": "Es el inicio del cómputo de la prescripción del delito (artículo 132.1), no de la pena."
+      },
+      {
+        "texto": "La emisión de la orden de busca",
+        "fallo": "El artículo 134.1 no vincula el inicio del cómputo a las órdenes de busca del penado."
+      }
+    ],
+    "explicacion": "La pena prescribe desde la **sentencia firme** si no se ha empezado a cumplir y desde el **quebrantamiento** si ya se estaba cumpliendo. El plazo queda en suspenso durante la suspensión de la ejecución y durante el cumplimiento de otras penas cuando se aplica el artículo 75."
+  },
+  {
+    "tema": 21,
+    "ley": "CP",
+    "art": "103",
+    "prueba": "En este supuesto, la propuesta a que se refiere el artículo 98 de este Código deberá hacerse al terminar cada curso o grado de enseñanza.",
+    "enunciado": "En la medida de internamiento en centro educativo especial del artículo 103 del Código Penal, ¿cuándo debe hacerse la propuesta de mantenimiento, cese, sustitución o suspensión a que se refiere el artículo 98?",
+    "opciones": [
+      {
+        "texto": "Al terminar cada curso o grado de enseñanza"
+      },
+      {
+        "texto": "Al menos una vez al año, como regla general",
+        "fallo": "Es la periodicidad general del artículo 98.1; para el centro educativo especial, el artículo 103.3 fija una regla propia."
+      },
+      {
+        "texto": "Al menos una vez cada tres meses",
+        "fallo": "La periodicidad trimestral es la de ciertos informes de los servicios de gestión de penas sobre la suspensión (artículo 83.4)."
+      },
+      {
+        "texto": "Al menos una vez cada dos años",
+        "fallo": "Cada dos años se verifican los requisitos de libertad condicional en la prisión permanente revisable (artículo 92.4)."
+      }
+    ],
+    "explicacion": "La regla general del artículo 98 obliga al Juez de Vigilancia Penitenciaria a elevar propuesta **al menos anualmente**. En el internamiento en **centro educativo especial** se adapta al calendario formativo: **al terminar cada curso o grado de enseñanza**."
+  },
+  {
+    "tema": 21,
+    "ley": "CP",
+    "art": "80",
+    "prueba": "A tal efecto no se tendrán en cuenta las anteriores condenas por delitos imprudentes o por delitos leves",
+    "enunciado": "Señale la afirmación INCORRECTA sobre la suspensión de la ejecución de las penas privativas de libertad, según el artículo 80 del Código Penal:",
+    "opciones": [
+      {
+        "texto": "Una condena anterior por delito imprudente impide apreciar que se delinque por primera vez"
+      },
+      {
+        "texto": "La pena derivada del impago de la multa no se incluye en el cómputo del límite de dos años",
+        "fallo": "Es una afirmación correcta: así lo dice la condición 2.ª del artículo 80.2."
+      },
+      {
+        "texto": "El compromiso de satisfacer la responsabilidad civil puede bastar para cumplir ese requisito",
+        "fallo": "Es una afirmación correcta: el artículo 80.2.3.ª lo admite si es razonable esperar que se cumpla."
+      },
+      {
+        "texto": "En los delitos perseguibles solo previa denuncia o querella se oirá al ofendido",
+        "fallo": "Es una afirmación correcta: el artículo 80.6 obliga a oírlo antes de conceder la suspensión."
+      }
+    ],
+    "explicacion": "Para considerar que se delinque **por primera vez** no cuentan las condenas por delitos **imprudentes** ni, como regla, por delitos leves, ni los antecedentes cancelados o cancelables. Tampoco los que carezcan de relevancia para valorar el riesgo de nuevos delitos."
+  },
+  {
+    "tema": 22,
+    "ley": "CP",
+    "art": "142",
+    "prueba": "El que por imprudencia grave causare la muerte de otro, será castigado, como reo de homicidio imprudente, con la pena de prisión de uno a cuatro años.",
+    "enunciado": "Según el artículo 142.1 del Código Penal, el que por imprudencia grave causare la muerte de otro será castigado con la pena de prisión de:",
+    "opciones": [
+      {
+        "texto": "Uno a cuatro años"
+      },
+      {
+        "texto": "Dos a cinco años",
+        "fallo": "Es la pena de la cooperación necesaria al suicidio (artículo 143.2)."
+      },
+      {
+        "texto": "Cuatro a ocho años",
+        "fallo": "Es la pena de la inducción al suicidio (artículo 143.1)."
+      },
+      {
+        "texto": "Tres meses a tres años",
+        "fallo": "Es la pena de prisión del tipo básico de lesiones dolosas (artículo 147.1)."
+      }
+    ],
+    "explicacion": "El homicidio por **imprudencia grave** se castiga con prisión de **uno a cuatro años**. Si la imprudencia es menos grave, la pena es de multa de tres a dieciocho meses. Puede añadirse la privación del permiso, de las armas o la inhabilitación profesional."
+  },
+  {
+    "tema": 22,
+    "ley": "CP",
+    "art": "234",
+    "prueba": "Se impondrá la pena de multa de uno a tres meses si la cuantía de lo sustraído no excediese de 400 euros, salvo si concurriere alguna de las circunstancias del artículo 235.",
+    "enunciado": "Una persona sin antecedentes toma de una tienda, sin fuerza ni violencia y sin inutilizar alarmas, ropa valorada en 350 euros para quedársela. No concurre ninguna circunstancia del artículo 235. Según el artículo 234 del Código Penal, le corresponde:",
+    "opciones": [
+      {
+        "texto": "Multa de uno a tres meses"
+      },
+      {
+        "texto": "Multa de tres a doce meses",
+        "fallo": "Es la pena de quien sustrae su propia cosa a quien la tiene legítimamente en su poder (artículo 236.1)."
+      },
+      {
+        "texto": "Prisión de seis a dieciocho meses",
+        "fallo": "Es la pena del hurto cuando lo sustraído excede de 400 euros (artículo 234.1)."
+      },
+      {
+        "texto": "Prisión de uno a tres años",
+        "fallo": "Es la pena del hurto cuando concurre alguna circunstancia del artículo 235, descartada en el enunciado."
+      }
+    ],
+    "explicacion": "La frontera está en los **400 euros**. Si no se supera y no concurren circunstancias del artículo 235, el hurto se castiga con **multa de uno a tres meses**. Cambia si el culpable tiene al menos tres condenas por delitos de la misma naturaleza, uno de ellos leve."
+  },
+  {
+    "tema": 22,
+    "ley": "CP",
+    "art": "241",
+    "prueba": "Se considera casa habitada todo albergue que constituya morada de una o más personas, aunque accidentalmente se encuentren ausentes de ella cuando el robo tenga lugar.",
+    "enunciado": "Señale la afirmación INCORRECTA sobre el robo en casa habitada o local abierto al público, según el artículo 241 del Código Penal:",
+    "opciones": [
+      {
+        "texto": "La ausencia accidental de los moradores excluye la consideración de casa habitada"
+      },
+      {
+        "texto": "El garaje cercado, contiguo y comunicado por el interior, que forma unidad física con la casa, es dependencia",
+        "fallo": "Es una afirmación correcta: lo recoge el artículo 241.3 junto a los patios y demás departamentos."
+      },
+      {
+        "texto": "El robo en casa habitada se castiga con prisión de dos a cinco años",
+        "fallo": "Es una afirmación correcta: es la pena del párrafo primero del artículo 241.1."
+      },
+      {
+        "texto": "En establecimiento abierto al público, fuera de horas de apertura, la prisión es de uno a cinco años",
+        "fallo": "Es una afirmación correcta: es la pena del párrafo segundo del artículo 241.1."
+      }
+    ],
+    "explicacion": "Es casa habitada todo albergue que constituya **morada**, aunque sus moradores estén **accidentalmente ausentes** cuando se comete el robo. Lo decisivo es el destino del lugar, no que haya alguien dentro."
+  },
+  {
+    "tema": 22,
+    "ley": "CP",
+    "art": "242",
+    "prueba": "Cuando el robo se cometa en casa habitada, edificio o local abiertos al público o en cualquiera de sus dependencias, se impondrá la pena de prisión de tres años y seis meses a cinco años.",
+    "enunciado": "Conforme al artículo 242.2 del Código Penal, el robo con violencia o intimidación en las personas cometido en casa habitada se castigará con la pena de prisión de:",
+    "opciones": [
+      {
+        "texto": "Tres años y seis meses a cinco años"
+      },
+      {
+        "texto": "Dos años a cinco años",
+        "fallo": "Es la pena del tipo básico de robo con violencia o intimidación (artículo 242.1)."
+      },
+      {
+        "texto": "Dos años a seis años",
+        "fallo": "Es la pena del robo con fuerza en casa habitada de especial gravedad (artículo 241.4)."
+      },
+      {
+        "texto": "Un año a cinco años",
+        "fallo": "Es la pena del robo con fuerza en establecimiento abierto al público fuera de las horas de apertura (artículo 241.1)."
+      }
+    ],
+    "explicacion": "El robo violento parte de **dos a cinco años**. Si se comete en **casa habitada o local abierto al público**, el mínimo se eleva a **tres años y seis meses**. El uso de armas lleva la pena a su mitad superior."
+  },
+  {
+    "tema": 22,
+    "ley": "CP",
+    "art": "169",
+    "prueba": "Con la pena de prisión de seis meses a dos años, cuando la amenaza no haya sido condicional.",
+    "enunciado": "Durante una discusión, una persona amenaza seriamente a un vecino con causarle lesiones graves constitutivas de delito, sin exigirle nada ni imponerle condición alguna. No se trata de una amenaza leve. Según el artículo 169 del Código Penal, la pena de prisión será de:",
+    "opciones": [
+      {
+        "texto": "Seis meses a dos años"
+      },
+      {
+        "texto": "Uno a cinco años",
+        "fallo": "Es la pena de la amenaza condicional cuando el culpable consigue su propósito (artículo 169.1.º)."
+      },
+      {
+        "texto": "Seis meses a tres años",
+        "fallo": "Es la pena de la amenaza condicional cuando no se consigue el propósito (artículo 169.1.º)."
+      },
+      {
+        "texto": "Tres meses a un año",
+        "fallo": "Es la pena de prisión de la amenaza condicional de un mal que no constituye delito (artículo 171.1)."
+      }
+    ],
+    "explicacion": "La clave es si hay **condición**. La amenaza de un mal constitutivo de delito, **sin condición**, se castiga con prisión de **seis meses a dos años**. Con condición, la pena depende de que el culpable logre o no su propósito."
+  },
+  {
+    "tema": 22,
+    "ley": "CP",
+    "art": "369",
+    "prueba": "Se impondrán las penas superiores en grado a las señaladas en el artículo anterior y multa del tanto al cuádruplo cuando concurran alguna de las siguientes circunstancias",
+    "enunciado": "Un interno vende droga a otros reclusos en el interior del centro penitenciario, sin que concurra ninguna otra circunstancia agravante o atenuatoria. Respecto de las penas del tipo básico del artículo 368, el artículo 369.1 del Código Penal prevé imponer:",
+    "opciones": [
+      {
+        "texto": "Las superiores en grado y multa del tanto al cuádruplo"
+      },
+      {
+        "texto": "Las superiores en uno o dos grados y multa del tanto al triplo",
+        "fallo": "El aumento de uno o dos grados es propio del artículo 370: uso de menores, jefes de organizaciones o extrema gravedad."
+      },
+      {
+        "texto": "Las mismas en su mitad superior y multa del tanto al duplo",
+        "fallo": "El artículo 369.1 eleva la pena en grado, no a su mitad superior; el tanto al duplo es la multa del tipo básico para sustancias que no causan grave daño."
+      },
+      {
+        "texto": "Las inferiores en grado, por la escasa entidad del hecho",
+        "fallo": "Es la facultad del párrafo segundo del artículo 368, y el enunciado descarta circunstancias que atenúen la pena."
+      }
+    ],
+    "explicacion": "Realizar la conducta en **establecimientos penitenciarios** o en sus proximidades es la circunstancia 7.ª del artículo 369.1. Conlleva la **pena superior en grado** y **multa del tanto al cuádruplo**."
+  },
+  {
+    "tema": 22,
+    "ley": "CP",
+    "art": "167",
+    "prueba": "En todos los casos en los que los hechos a que se refiere este artículo hubieran sido cometidos por autoridad o funcionario público, se les impondrá, además, la pena de inhabilitación absoluta por tiempo de ocho a doce años.",
+    "enunciado": "Al funcionario público que, fuera de los casos permitidos por la ley y sin mediar causa por delito, comete una detención ilegal, el artículo 167.3 del Código Penal le impone además la pena de:",
+    "opciones": [
+      {
+        "texto": "Inhabilitación absoluta de ocho a doce años"
+      },
+      {
+        "texto": "Inhabilitación absoluta de seis a doce años",
+        "fallo": "Es la prevista, por ejemplo, para el funcionario que solicita sexualmente a una persona sujeta a su guarda (artículo 443.2)."
+      },
+      {
+        "texto": "Inhabilitación especial de cuatro a ocho años",
+        "fallo": "Es la pena del artículo 530, que exige que medie causa por delito y se violen los plazos o garantías."
+      },
+      {
+        "texto": "Inhabilitación especial de dos a seis años",
+        "fallo": "Es la pena del artículo 531 por incomunicación indebida mediando causa por delito."
+      }
+    ],
+    "explicacion": "Lo que separa el artículo 167.1 del 530 es la **causa por delito**. Si no media, el funcionario responde por detención ilegal con la pena en su mitad superior y, además, con **inhabilitación absoluta de ocho a doce años**."
+  },
+  {
+    "tema": 22,
+    "ley": "CP",
+    "art": "172 ter",
+    "prueba": "Cuando el ofendido fuere alguna de las personas a las que se refiere el apartado 2 del artículo 173, se impondrá una pena de prisión de uno a dos años, o trabajos en beneficio de la comunidad de sesenta a ciento veinte días. En este caso no será necesaria la denuncia a que se refiere el apartado 4 de este artículo.",
+    "enunciado": "Señale la afirmación INCORRECTA sobre el delito de acoso del artículo 172 ter del Código Penal:",
+    "opciones": [
+      {
+        "texto": "Requiere denuncia de la persona agraviada aunque sea la esposa del autor"
+      },
+      {
+        "texto": "Requiere una conducta insistente y reiterada que altere la vida cotidiana de la víctima",
+        "fallo": "Es una afirmación correcta: son elementos del tipo del artículo 172 ter.1."
+      },
+      {
+        "texto": "Puede cometerse contratando servicios mediante el uso indebido de datos de la víctima",
+        "fallo": "Es una afirmación correcta: es la conducta 3.ª del artículo 172 ter.1."
+      },
+      {
+        "texto": "Se castiga sin perjuicio de las penas por los delitos en que se concreten los actos",
+        "fallo": "Es una afirmación correcta: lo dispone el artículo 172 ter.3."
+      }
+    ],
+    "explicacion": "Como regla, el acoso solo se persigue mediante **denuncia de la persona agraviada** o de su representante legal. No hace falta cuando la víctima es una de las personas del **artículo 173.2**, entre ellas el cónyuge o la pareja."
+  },
+  {
+    "tema": 23,
+    "ley": "CP",
+    "art": "174",
+    "prueba": "El culpable de tortura será castigado con la pena de prisión de dos a seis años si el atentado fuera grave, y de prisión de uno a tres años si no lo es.",
+    "enunciado": "Según el artículo 174.1 del Código Penal, el culpable de tortura será castigado, si el atentado fuera grave, con la pena de prisión de:",
+    "opciones": [
+      {
+        "texto": "Dos a seis años"
+      },
+      {
+        "texto": "Uno a tres años",
+        "fallo": "Es la pena de la tortura cuando el atentado no es grave (artículo 174.1)."
+      },
+      {
+        "texto": "Dos a cuatro años",
+        "fallo": "Es la pena del atentado grave contra la integridad moral cometido por funcionario fuera de los casos de tortura (artículo 175)."
+      },
+      {
+        "texto": "Tres a seis años",
+        "fallo": "No está prevista para la tortura; coincide, por ejemplo, con la prisión de la falsedad documental de funcionario (artículo 390.1)."
+      }
+    ],
+    "explicacion": "La tortura **grave** se castiga con prisión de **dos a seis años** y la no grave, con uno a tres. En ambos casos se añade **inhabilitación absoluta** de ocho a doce años. Las mismas penas se aplican al funcionario de instituciones penitenciarias que la cometa sobre internos."
+  },
+  {
+    "tema": 23,
+    "ley": "CP",
+    "art": "175",
+    "prueba": "Se impondrá, en todo caso, al autor, además de las penas señaladas, la de inhabilitación especial para empleo o cargo público de dos a cuatro años.",
+    "enunciado": "El funcionario público que, abusando de su cargo y fuera de los casos de tortura, atenta contra la integridad moral de una persona será castigado en todo caso, además de con prisión, según el artículo 175 del Código Penal, con:",
+    "opciones": [
+      {
+        "texto": "Inhabilitación especial de dos a cuatro años"
+      },
+      {
+        "texto": "Inhabilitación absoluta de ocho a doce años",
+        "fallo": "Es la pena que acompaña siempre a la tortura (artículo 174.1), supuesto que el enunciado excluye."
+      },
+      {
+        "texto": "Inhabilitación especial de dos a seis años",
+        "fallo": "Es la pena del funcionario penitenciario que impone sanciones indebidas o usa rigor innecesario (artículo 533)."
+      },
+      {
+        "texto": "Suspensión de empleo de seis meses a dos años",
+        "fallo": "Es la pena de la privación de libertad o incomunicación indebidas por imprudencia grave (artículo 532)."
+      }
+    ],
+    "explicacion": "Los artículos 174 y 175 se distinguen también por la pena accesoria. La **tortura** lleva **inhabilitación absoluta** de ocho a doce años; el atentado contra la integridad moral del **artículo 175**, **inhabilitación especial** de dos a cuatro."
+  },
+  {
+    "tema": 23,
+    "ley": "CP",
+    "art": "215",
+    "prueba": "El perdón de la persona ofendida extingue la acción penal, sin perjuicio de lo dispuesto en el artículo 130.1.5.º, párrafo segundo de este Código.",
+    "enunciado": "Señale la afirmación INCORRECTA sobre los delitos de calumnia e injuria, según los artículos 205 a 216 del Código Penal:",
+    "opciones": [
+      {
+        "texto": "El perdón de la persona ofendida no extingue, como regla, la acción penal"
+      },
+      {
+        "texto": "El acusado de calumnia queda exento de pena si prueba el hecho criminal imputado",
+        "fallo": "Es una afirmación correcta: lo establece el artículo 207."
+      },
+      {
+        "texto": "La retractación ante la autoridad judicial conlleva la pena inferior en grado",
+        "fallo": "Es una afirmación correcta: lo establece el artículo 214 si se reconoce la falsedad o falta de certeza."
+      },
+      {
+        "texto": "Las vertidas en juicio exigen licencia previa del Juez o Tribunal para accionar",
+        "fallo": "Es una afirmación correcta: lo establece el artículo 215.2."
+      }
+    ],
+    "explicacion": "En calumnias e injurias el **perdón de la persona ofendida extingue la acción penal**, al contrario que en los delitos contra la libertad sexual (artículo 191.2). La excepción afecta a menores y a personas con discapacidad necesitadas de especial protección."
+  },
+  {
+    "tema": 23,
+    "ley": "CP",
+    "art": "391",
+    "prueba": "La autoridad o funcionario público que por imprudencia grave incurriere en alguna de las falsedades previstas en el artículo anterior o diere lugar a que otro las cometa, será castigado con la pena de multa de seis a doce meses y suspensión de empleo o cargo público por tiempo de seis meses a un año.",
+    "enunciado": "Según el artículo 391 del Código Penal, el funcionario público que por imprudencia grave incurre en una falsedad documental de las previstas en el artículo 390 será castigado con:",
+    "opciones": [
+      {
+        "texto": "Multa de seis a doce meses y suspensión de seis meses a un año"
+      },
+      {
+        "texto": "Prisión de tres a seis años, multa e inhabilitación especial de dos a seis años",
+        "fallo": "Son las penas de la falsedad dolosa del funcionario (artículo 390.1), no de la imprudente."
+      },
+      {
+        "texto": "Suspensión de seis meses a dos años, sin pena de multa",
+        "fallo": "Es la pena de librar certificación falsa con escasa trascendencia en el tráfico jurídico (artículo 398)."
+      },
+      {
+        "texto": "Multa de tres a doce meses, sin pena de suspensión",
+        "fallo": "Es la pena del facultativo que libra un certificado falso (artículo 397)."
+      }
+    ],
+    "explicacion": "La falsedad del funcionario también se castiga por **imprudencia grave**, incluso si solo da lugar a que otro la cometa. Las penas son **multa de seis a doce meses y suspensión de empleo o cargo público de seis meses a un año**, sin prisión."
+  },
+  {
+    "tema": 23,
+    "ley": "CP",
+    "art": "392",
+    "prueba": "Se impondrá la pena de prisión de seis meses a un año y multa de tres a seis meses al que hiciere uso, a sabiendas, de un documento de identidad falso.",
+    "enunciado": "Para acceder a una comunicación, un visitante exhibe un documento de identidad que sabe falso. No participó en su falsificación ni trafica con él. Conforme al artículo 392.2 del Código Penal, le corresponde:",
+    "opciones": [
+      {
+        "texto": "Prisión de seis meses a un año y multa de tres a seis meses"
+      },
+      {
+        "texto": "Prisión de seis meses a tres años y multa de seis a doce meses",
+        "fallo": "Es la pena del particular que falsifica el documento o trafica con un documento de identidad falso (artículo 392)."
+      },
+      {
+        "texto": "Prisión de seis meses a dos años, sin pena de multa",
+        "fallo": "Es la pena de la falsedad en documento privado para perjudicar a otro (artículo 395)."
+      },
+      {
+        "texto": "Multa de tres a seis meses, sin pena de prisión",
+        "fallo": "Es la pena del particular que falsifica o usa una certificación falsa (artículo 399)."
+      }
+    ],
+    "explicacion": "El artículo 392 separa a quien **falsifica o trafica** de quien solo **usa a sabiendas** el documento de identidad falso. El mero uso tiene la pena menor: **prisión de seis meses a un año y multa de tres a seis meses**."
+  },
+  {
+    "tema": 23,
+    "ley": "CP",
+    "art": "402",
+    "prueba": "El que ilegítimamente ejerciere actos propios de una autoridad o funcionario público atribuyéndose carácter oficial, será castigado con la pena de prisión de uno a tres años.",
+    "enunciado": "El que ilegítimamente ejerciere actos propios de una autoridad o funcionario público atribuyéndose carácter oficial será castigado, según el artículo 402 del Código Penal, con la pena de prisión de:",
+    "opciones": [
+      {
+        "texto": "Uno a tres años"
+      },
+      {
+        "texto": "Seis meses a tres años",
+        "fallo": "Es la pena de la usurpación del estado civil de otro (artículo 401)."
+      },
+      {
+        "texto": "Seis meses a dos años",
+        "fallo": "Es la pena del intrusismo agravado (artículo 403.2), por ejemplo si se atribuye públicamente la cualidad de profesional."
+      },
+      {
+        "texto": "Dos a cuatro años",
+        "fallo": "El artículo 402 no llega a esa pena; coincide con el atentado grave contra la integridad moral del artículo 175."
+      }
+    ],
+    "explicacion": "La **usurpación de funciones públicas** exige ejercer actos propios de la autoridad y **atribuirse carácter oficial**. Se castiga con prisión de **uno a tres años**. El simple uso indebido de uniforme se castiga solo con multa (artículo 402 bis)."
+  },
+  {
+    "tema": 24,
+    "ley": "CP",
+    "art": "408",
+    "prueba": "dejare intencionadamente de promover la persecución de los delitos de que tenga noticia o de sus responsables, incurrirá en la pena de inhabilitación especial para empleo o cargo público por tiempo de seis meses a dos años.",
+    "enunciado": "La autoridad o funcionario que, faltando a la obligación de su cargo, dejare intencionadamente de promover la persecución de los delitos de que tenga noticia incurrirá, según el artículo 408 del Código Penal, en la pena de:",
+    "opciones": [
+      {
+        "texto": "Inhabilitación especial de seis meses a dos años"
+      },
+      {
+        "texto": "Inhabilitación especial de uno a tres años",
+        "fallo": "Es la pena de quien abandona su destino para no perseguir delitos distintos de los de los Títulos XXI a XXIV (artículo 407.1)."
+      },
+      {
+        "texto": "Suspensión de empleo de seis meses a dos años",
+        "fallo": "Acompaña a la multa en la denegación de auxilio a la Administración de Justicia (artículo 412.1)."
+      },
+      {
+        "texto": "Prisión de uno a cuatro años e inhabilitación absoluta",
+        "fallo": "Es la pena del abandono de destino para no perseguir delitos de los Títulos XXI a XXIV (artículo 407.1)."
+      }
+    ],
+    "explicacion": "El artículo 408 castiga la **omisión intencionada** del deber de perseguir delitos, sin abandono del destino. Su única pena es la **inhabilitación especial de seis meses a dos años**."
+  },
+  {
+    "tema": 24,
+    "ley": "CP",
+    "art": "413",
+    "prueba": "La autoridad o funcionario público que, a sabiendas, sustrajere, destruyere, inutilizare u ocultare, total o parcialmente, documentos cuya custodia le esté encomendada por razón de su cargo, incurrirá en las penas de prisión de uno a cuatro años",
+    "enunciado": "El funcionario público que, a sabiendas, destruye documentos cuya custodia le está encomendada por razón de su cargo será castigado, según el artículo 413 del Código Penal, con la pena de prisión de:",
+    "opciones": [
+      {
+        "texto": "Uno a cuatro años"
+      },
+      {
+        "texto": "Seis meses a un año",
+        "fallo": "Es la prisión de quien inutiliza los medios puestos para impedir el acceso a documentos restringidos (artículo 414.1)."
+      },
+      {
+        "texto": "Uno a tres años",
+        "fallo": "Es la prisión por revelar secretos cuando resulta grave daño para la causa pública o para tercero (artículo 417.1)."
+      },
+      {
+        "texto": "Dos a cuatro años",
+        "fallo": "Es la prisión del funcionario que revela secretos de un particular (artículo 417.2)."
+      }
+    ],
+    "explicacion": "El artículo 413 castiga **sustraer, destruir, inutilizar u ocultar** los documentos custodiados, total o parcialmente. La pena es de **prisión de uno a cuatro años**, junto a multa e inhabilitación especial de tres a seis años."
+  },
+  {
+    "tema": 24,
+    "ley": "CP",
+    "art": "420",
+    "prueba": "para realizar un acto propio de su cargo, incurrirá en la pena de prisión de dos a cuatro años, multa de doce a veinticuatro meses e inhabilitación especial",
+    "enunciado": "Conforme al artículo 420 del Código Penal, la autoridad o funcionario público que, en provecho propio, solicitare dádiva para realizar un acto propio de su cargo incurrirá en la pena de prisión de:",
+    "opciones": [
+      {
+        "texto": "Dos a cuatro años"
+      },
+      {
+        "texto": "Tres a seis años",
+        "fallo": "Es la pena cuando la dádiva se solicita para realizar un acto contrario a los deberes del cargo (artículo 419)."
+      },
+      {
+        "texto": "Seis meses a un año",
+        "fallo": "Es la pena de quien admite dádiva o regalo ofrecidos en consideración a su cargo o función (artículo 422)."
+      },
+      {
+        "texto": "Dos a seis años",
+        "fallo": "Es la prisión del tipo básico de malversación por apropiación (artículo 432.1), no de cohecho."
+      }
+    ],
+    "explicacion": "La pena del cohecho depende del acto. Si es **contrario a los deberes del cargo**, prisión de tres a seis años (artículo 419). Si es un **acto propio del cargo**, de **dos a cuatro** (artículo 420)."
+  },
+  {
+    "tema": 24,
+    "ley": "CP",
+    "art": "422",
+    "prueba": "dádiva o regalo que le fueren ofrecidos en consideración a su cargo o función, incurrirá en la pena de prisión de seis meses a un año y suspensión de empleo y cargo público de uno a tres años.",
+    "enunciado": "Un funcionario acepta un reloj de alto valor que le ofrece un proveedor únicamente en consideración a su cargo, sin que se le pida ni prometa acto alguno. Según el artículo 422 del Código Penal, incurrirá en:",
+    "opciones": [
+      {
+        "texto": "Prisión de seis meses a un año y suspensión de uno a tres años"
+      },
+      {
+        "texto": "Prisión de dos a cuatro años e inhabilitación especial de cinco a nueve años",
+        "fallo": "Corresponden, junto con la multa, a la dádiva para realizar un acto propio del cargo (artículo 420)."
+      },
+      {
+        "texto": "Prisión de tres a seis años e inhabilitación especial de nueve a doce años",
+        "fallo": "Corresponden, junto con la multa, a la dádiva para un acto contrario a los deberes del cargo (artículo 419)."
+      },
+      {
+        "texto": "Prisión de seis meses a dos años e inhabilitación especial de cinco a nueve años",
+        "fallo": "Corresponden, junto con la multa, al tráfico de influencias del funcionario (artículo 428)."
+      }
+    ],
+    "explicacion": "Basta con **admitir** el regalo ofrecido **en consideración al cargo**, aunque no se pida nada a cambio. Es la modalidad de cohecho menos castigada: **prisión de seis meses a un año y suspensión de uno a tres años**."
+  },
+  {
+    "tema": 24,
+    "ley": "CP",
+    "art": "432 bis",
+    "prueba": "Si el culpable no reintegrara los mismos elementos del patrimonio público distraídos dentro de los diez días siguientes al de la incoación del proceso, se le impondrán las penas del artículo anterior.",
+    "enunciado": "El funcionario que, sin ánimo de apropiárselo, destina a usos privados el patrimonio público a su cargo será castigado con las penas del artículo 432 si no reintegra los mismos elementos en el plazo que señala el artículo 432 bis del Código Penal, que es de:",
+    "opciones": [
+      {
+        "texto": "Diez días desde la incoación del proceso"
+      },
+      {
+        "texto": "Dos meses desde la fecha de los hechos",
+        "fallo": "Es el plazo del particular para denunciar el cohecho y quedar exento de pena (artículo 426)."
+      },
+      {
+        "texto": "Cinco días desde la apertura del juicio oral",
+        "fallo": "El artículo 432 bis no toma como referencia la apertura del juicio oral ni fija un plazo de cinco días."
+      },
+      {
+        "texto": "Veinte días desde la firmeza de la sentencia",
+        "fallo": "El reintegro del artículo 432 bis debe hacerse al comienzo del proceso, no tras la sentencia firme."
+      }
+    ],
+    "explicacion": "El uso privado temporal tiene una pena menor que la apropiación. Para mantenerla, hay que **reintegrar los mismos elementos en los diez días siguientes a la incoación del proceso**; de lo contrario se aplican las penas de la malversación por apropiación."
+  },
+  {
+    "tema": 24,
+    "ley": "CP",
+    "art": "410",
+    "prueba": "no incurrirán en responsabilidad criminal las autoridades o funcionarios por no dar cumplimiento a un mandato que constituya una infracción manifiesta, clara y terminante de un precepto de Ley o de cualquier otra disposición general.",
+    "enunciado": "Señale la afirmación INCORRECTA sobre la desobediencia y la denegación de auxilio, según los artículos 410 a 412 del Código Penal:",
+    "opciones": [
+      {
+        "texto": "El funcionario responde penalmente si incumple un mandato que infringe de forma manifiesta, clara y terminante la ley"
+      },
+      {
+        "texto": "Negarse abiertamente a cumplir una resolución judicial debidamente dictada se castiga con multa e inhabilitación especial",
+        "fallo": "Es una afirmación correcta: son las penas del artículo 410.1."
+      },
+      {
+        "texto": "Desobedecer una orden cuya suspensión ha sido desaprobada por el superior puede ser constitutivo de delito",
+        "fallo": "Es una afirmación correcta: es la conducta del artículo 411."
+      },
+      {
+        "texto": "No prestar el auxilio debido a la Administración de Justicia, requerido por autoridad competente, es delito",
+        "fallo": "Es una afirmación correcta: es la conducta del artículo 412.1."
+      }
+    ],
+    "explicacion": "El deber de obediencia tiene un límite. El artículo 410.2 **excluye la responsabilidad criminal** de quien no cumple un mandato que constituye una **infracción manifiesta, clara y terminante** de una ley o disposición general."
+  },
+  {
+    "tema": 24,
+    "ley": "CP",
+    "art": "443",
+    "prueba": "que solicitara sexualmente a una persona sujeta a su guarda, será castigado con la pena de prisión de uno a cuatro años e inhabilitación absoluta por tiempo de seis a doce años.",
+    "enunciado": "Según el artículo 443.2 del Código Penal, el funcionario de Instituciones Penitenciarias que solicitara sexualmente a una persona sujeta a su guarda será castigado con:",
+    "opciones": [
+      {
+        "texto": "Prisión de uno a cuatro años e inhabilitación absoluta de seis a doce años"
+      },
+      {
+        "texto": "Prisión de uno a dos años e inhabilitación absoluta de seis a doce años",
+        "fallo": "Es la pena del artículo 443.1, cuando la persona solicitada tiene pretensiones pendientes de resolución del funcionario."
+      },
+      {
+        "texto": "Prisión de uno a dos años e inhabilitación especial de dieciocho a veinticuatro meses",
+        "fallo": "Es la pena del acoso sexual cometido en centros de custodia (artículo 184.3), que se aplica sin perjuicio del artículo 443.2."
+      },
+      {
+        "texto": "Prisión de dos a seis años e inhabilitación absoluta de ocho a doce años",
+        "fallo": "Es la pena de la tortura grave (artículo 174.1)."
+      }
+    ],
+    "explicacion": "La relación de **guarda** agrava la respuesta penal: la prisión pasa de uno a dos años a **uno a cuatro**. Se impone sin perjuicio de las penas por los delitos contra la libertad sexual efectivamente cometidos (artículo 444)."
+  },
+  {
+    "tema": 25,
+    "ley": "CP",
+    "art": "470",
+    "prueba": "Si se tratara de alguna de las personas citadas en el artículo 454, se les castigará con la pena de multa de tres a seis meses",
+    "enunciado": "La hermana de un preso le proporciona la evasión del centro, sin emplear violencia, intimidación, fuerza en las cosas ni soborno. Al ser una de las personas citadas en el artículo 454 del Código Penal, el artículo 470 prevé para ella:",
+    "opciones": [
+      {
+        "texto": "Multa de tres a seis meses"
+      },
+      {
+        "texto": "Exención total de pena por parentesco",
+        "fallo": "La exención por parentesco es la del encubrimiento (artículo 454); en la evasión solo se atenúa la pena (artículo 470.3)."
+      },
+      {
+        "texto": "Prisión de seis meses a cuatro años",
+        "fallo": "Es la pena del particular que emplea violencia, intimidación, fuerza en las cosas o soborno (artículo 470.2)."
+      },
+      {
+        "texto": "Prisión de seis meses a un año y multa",
+        "fallo": "Es la pena del particular que proporciona la evasión sin tener ese parentesco (artículo 470.1)."
+      }
+    ],
+    "explicacion": "El artículo 470.3 atenúa la pena de los parientes citados en el artículo 454, pero **no los exime**: **multa de tres a seis meses**. El Juez puede imponer solo las penas por los daños, amenazas o violencias cometidos."
+  },
+  {
+    "tema": 25,
+    "ley": "CP",
+    "art": "471",
+    "prueba": "El funcionario será castigado, además, con la pena de inhabilitación especial para empleo o cargo público de seis a diez años si el fugitivo estuviera condenado por sentencia ejecutoria, y con la inhabilitación especial para empleo o cargo público de tres a seis años en los demás casos.",
+    "enunciado": "Según el artículo 471 del Código Penal, al funcionario encargado de la custodia que proporciona la evasión de un preso que aún no ha sido condenado por sentencia ejecutoria se le impondrá, además de la pena superior en grado, inhabilitación especial de:",
+    "opciones": [
+      {
+        "texto": "Tres a seis años"
+      },
+      {
+        "texto": "Seis a diez años",
+        "fallo": "Es la inhabilitación prevista cuando el fugitivo está condenado por sentencia ejecutoria (artículo 471)."
+      },
+      {
+        "texto": "Cuatro a ocho años",
+        "fallo": "Es la inhabilitación por privar indebidamente de libertad mediando causa por delito (artículo 530)."
+      },
+      {
+        "texto": "Dos a seis años",
+        "fallo": "Es la inhabilitación por imponer sanciones indebidas o usar rigor innecesario con los reclusos (artículo 533)."
+      }
+    ],
+    "explicacion": "El funcionario que custodia responde con la pena superior en grado y una inhabilitación especial que depende del fugitivo. Es de **seis a diez años** si estaba **condenado por sentencia ejecutoria** y de **tres a seis** en los demás casos."
+  },
+  {
+    "tema": 25,
+    "ley": "CP",
+    "art": "530",
+    "prueba": "prolongare cualquier privación de libertad de un detenido, preso o sentenciado, con violación de los plazos o demás garantías constitucionales o legales, será castigado con la pena de inhabilitación especial para empleo o cargo público por tiempo de cuatro a ocho años.",
+    "enunciado": "La autoridad o funcionario público que, mediando causa por delito, prolongare dolosamente la privación de libertad de un preso con violación de los plazos legales será castigado, según el artículo 530 del Código Penal, con la pena de:",
+    "opciones": [
+      {
+        "texto": "Inhabilitación especial de cuatro a ocho años"
+      },
+      {
+        "texto": "Inhabilitación especial de dos a seis años",
+        "fallo": "Es la pena por la incomunicación indebida del detenido, preso o sentenciado (artículo 531)."
+      },
+      {
+        "texto": "Inhabilitación absoluta de ocho a doce años",
+        "fallo": "Se impone en la detención ilegal cometida por funcionario sin mediar causa por delito (artículo 167)."
+      },
+      {
+        "texto": "Suspensión de empleo de seis meses a dos años",
+        "fallo": "Es la pena si los hechos se cometen por imprudencia grave (artículo 532)."
+      }
+    ],
+    "explicacion": "El artículo 530 parte de que **media causa por delito**, pero se vulneran plazos o garantías. La pena es **inhabilitación especial de cuatro a ocho años**, el doble de mínimo que la incomunicación indebida del artículo 531."
+  },
+  {
+    "tema": 25,
+    "ley": "CP",
+    "art": "532",
+    "prueba": "Si los hechos descritos en los dos artículos anteriores fueran cometidos por imprudencia grave, se castigarán con la pena de suspensión de empleo o cargo público por tiempo de seis meses a dos años.",
+    "enunciado": "Si el funcionario prolonga indebidamente la incomunicación de un preso, mediando causa por delito, por imprudencia grave, el artículo 532 del Código Penal prevé la pena de:",
+    "opciones": [
+      {
+        "texto": "Suspensión de empleo o cargo de seis meses a dos años"
+      },
+      {
+        "texto": "Inhabilitación especial para empleo o cargo de dos a seis años",
+        "fallo": "Es la pena de ese mismo hecho cuando se comete de forma dolosa (artículo 531)."
+      },
+      {
+        "texto": "Suspensión de empleo o cargo de uno a tres años",
+        "fallo": "Es la suspensión prevista, por ejemplo, para quien se arroga atribuciones judiciales (artículo 508.1)."
+      },
+      {
+        "texto": "Inhabilitación especial para empleo o cargo de dos a cuatro años",
+        "fallo": "Acompaña a la multa cuando se obstaculiza el derecho a la asistencia de abogado (artículo 537)."
+      }
+    ],
+    "explicacion": "Los delitos de los artículos 530 y 531 admiten la comisión por **imprudencia grave**. En ese caso la inhabilitación especial se sustituye por **suspensión de empleo o cargo público de seis meses a dos años**."
+  },
+  {
+    "tema": 25,
+    "ley": "CP",
+    "art": "537",
+    "prueba": "no le informe de forma inmediata y de modo que le sea comprensible de sus derechos y de las razones de su detención, será castigado con la pena de multa de cuatro a diez meses e inhabilitación especial para empleo o cargo público de dos a cuatro años.",
+    "enunciado": "Según el artículo 537 del Código Penal, el funcionario público que no informe al detenido, de forma inmediata y comprensible, de sus derechos y de las razones de su detención será castigado con:",
+    "opciones": [
+      {
+        "texto": "Multa de cuatro a diez meses e inhabilitación especial de dos a cuatro años"
+      },
+      {
+        "texto": "Multa de seis a doce meses e inhabilitación especial de dos a seis años",
+        "fallo": "Es la pena por entrar en un domicilio sin respetar las garantías, mediando causa por delito (artículo 534.1)."
+      },
+      {
+        "texto": "Multa de seis a nueve meses e inhabilitación especial de cuatro a ocho años",
+        "fallo": "Es la pena por prohibir o disolver una reunión pacífica fuera de los casos permitidos (artículo 540)."
+      },
+      {
+        "texto": "Multa de seis a doce meses e inhabilitación especial de uno a cuatro años",
+        "fallo": "Es la pena por expropiar bienes fuera de los casos permitidos y sin los requisitos legales (artículo 541)."
+      }
+    ],
+    "explicacion": "El artículo 537 protege la **asistencia de abogado** y la **información de derechos**. Castiga impedirla u obstaculizarla, favorecer la renuncia y no informar. La pena es **multa de cuatro a diez meses e inhabilitación especial de dos a cuatro años**."
+  },
+  {
+    "tema": 25,
+    "ley": "CP",
+    "art": "462",
+    "prueba": "se retracte en tiempo y forma, manifestando la verdad para que surta efecto antes de que se dicte sentencia en el proceso de que se trate.",
+    "enunciado": "Conforme al artículo 462 del Código Penal, quien prestó falso testimonio en causa criminal, sin que por ello se produjera privación de libertad, queda exento de pena si se retracta y manifiesta la verdad para que surta efecto antes de que:",
+    "opciones": [
+      {
+        "texto": "Se dicte sentencia en el proceso"
+      },
+      {
+        "texto": "La sentencia adquiera firmeza",
+        "fallo": "Es demasiado tarde: el artículo 462 exige que la verdad surta efecto antes de dictarse sentencia, no antes de su firmeza."
+      },
+      {
+        "texto": "Se acuerde la apertura del juicio oral",
+        "fallo": "El artículo 462 no adelanta el límite a esa fase; cabe retractarse después, si aún no hay sentencia."
+      },
+      {
+        "texto": "Se abra el proceso por falso testimonio",
+        "fallo": "El artículo 462 se refiere al proceso en que se declaró, no al que pueda seguirse contra el testigo."
+      }
+    ],
+    "explicacion": "La retractación útil exime de pena si la verdad surte efecto **antes de que se dicte sentencia**. Si el falso testimonio llegó a causar una **privación de libertad**, no hay exención, sino pena inferior en grado."
+  },
+  {
+    "tema": 25,
+    "ley": "CP",
+    "art": "454",
+    "prueba": "con la sola excepción de los encubridores que se hallen comprendidos en el supuesto del número 1.º del artículo 451.",
+    "enunciado": "Señale la afirmación INCORRECTA sobre el encubrimiento, según los artículos 451 a 454 del Código Penal:",
+    "opciones": [
+      {
+        "texto": "El cónyuge queda exento de pena también si auxilia al autor a beneficiarse del provecho del delito"
+      },
+      {
+        "texto": "Se castiga aunque el autor del hecho encubierto esté personalmente exento de pena",
+        "fallo": "Es una afirmación correcta: lo dispone el artículo 453."
+      },
+      {
+        "texto": "La pena privativa de libertad no puede exceder de la señalada al delito encubierto",
+        "fallo": "Es una afirmación correcta: lo dispone el artículo 452."
+      },
+      {
+        "texto": "Exige no haber intervenido en el delito encubierto como autor o cómplice",
+        "fallo": "Es una afirmación correcta: es un elemento del artículo 451."
+      }
+    ],
+    "explicacion": "El artículo 454 exime a quien encubre a su cónyuge, pareja estable o parientes cercanos. La **única excepción** es el supuesto del artículo 451.1.º: **auxiliar a los autores o cómplices para que se beneficien** del provecho, producto o precio del delito."
+  },
+  {
+    "tema": 26,
+    "ley": "LECRIM",
+    "art": "495",
+    "prueba": "No se podrá detener por la presunta comisión de delitos leves, a no ser que el presunto reo no tuviese domicilio conocido ni diese fianza bastante, a juicio de la autoridad o agente que intente detenerle.",
+    "enunciado": "Según el artículo 495 de la Ley de Enjuiciamiento Criminal, por la presunta comisión de un delito leve solo se podrá detener al presunto reo cuando:",
+    "opciones": [
+      {
+        "texto": "No tenga domicilio conocido ni dé fianza bastante"
+      },
+      {
+        "texto": "Tenga antecedentes penales no cancelados por delito doloso",
+        "fallo": "Los antecedentes por delito doloso se valoran para la prisión provisional (artículo 503.1), no para detener por delito leve."
+      },
+      {
+        "texto": "Lo solicite la víctima en el momento de denunciar",
+        "fallo": "La Ley no condiciona la detención por delito leve a la petición de la víctima."
+      },
+      {
+        "texto": "Haya sido sorprendido in fraganti por un agente",
+        "fallo": "La detención in fraganti del artículo 490 cede ante la regla especial del artículo 495 para los delitos leves."
+      }
+    ],
+    "explicacion": "La regla en los delitos leves es que **no cabe la detención**. La excepción exige dos datos a la vez: que el presunto reo **no tenga domicilio conocido** y que **no dé fianza bastante**, a juicio de la autoridad o agente."
+  },
+  {
+    "tema": 26,
+    "ley": "LECRIM",
+    "art": "504",
+    "prueba": "Cuando la prisión provisional se hubiere acordado en virtud de lo previsto en el apartado 1.3.º b) del artículo anterior, su duración no podrá exceder de seis meses.",
+    "enunciado": "Un juez decreta la prisión provisional de un investigado únicamente para evitar que destruya fuentes de prueba (artículo 503.1.3.º b). El delito está castigado con hasta cuatro años de prisión. Según el artículo 504 de la Ley de Enjuiciamiento Criminal, la medida no podrá exceder de:",
+    "opciones": [
+      {
+        "texto": "Seis meses"
+      },
+      {
+        "texto": "Un año",
+        "fallo": "Es el límite por riesgo de fuga, protección de la víctima o reiteración si la pena es igual o inferior a tres años (artículo 504.2)."
+      },
+      {
+        "texto": "Dos años",
+        "fallo": "Es el límite por esos mismos fines si la pena supera los tres años (artículo 504.2), pero aquí el fin es proteger la prueba."
+      },
+      {
+        "texto": "Treinta días",
+        "fallo": "Es el plazo máximo para resolver el recurso contra el auto de prisión (artículo 507.1)."
+      }
+    ],
+    "explicacion": "La duración máxima depende primero del **fin** de la medida. Si es **evitar la destrucción de pruebas**, el tope es de **seis meses** sea cual sea la pena. Los límites de uno y dos años se aplican a los demás fines."
+  },
+  {
+    "tema": 26,
+    "ley": "LECRIM",
+    "art": "141",
+    "prueba": "Llámase ejecutoria el documento público y solemne en que se consigna una sentencia firme.",
+    "enunciado": "Conforme al artículo 141 de la Ley de Enjuiciamiento Criminal, el documento público y solemne en que se consigna una sentencia firme se denomina:",
+    "opciones": [
+      {
+        "texto": "Ejecutoria"
+      },
+      {
+        "texto": "Providencia",
+        "fallo": "Es la resolución sobre cuestiones procesales reservadas al Juez que no requieren legalmente la forma de auto (artículo 141)."
+      },
+      {
+        "texto": "Mandamiento",
+        "fallo": "Es, por ejemplo, la orden que se expide al director del establecimiento para llevar a efecto el auto de prisión (artículo 511)."
+      },
+      {
+        "texto": "Auto",
+        "fallo": "Es la resolución que decide, entre otras cuestiones, la prisión o libertad provisional (artículo 141)."
+      }
+    ],
+    "explicacion": "La **sentencia firme** es aquella contra la que no cabe recurso ordinario ni extraordinario, salvo los de revisión y rehabilitación. La **ejecutoria** es el documento público y solemne que la recoge."
+  },
+  {
+    "tema": 26,
+    "ley": "LECRIM",
+    "art": "511",
+    "prueba": "Los directores de los establecimientos no recibirán a ninguna persona en condición de preso sin que se les entregue mandamiento de prisión.",
+    "enunciado": "Señale la afirmación INCORRECTA sobre la prisión provisional, según la Ley de Enjuiciamiento Criminal:",
+    "opciones": [
+      {
+        "texto": "El director del establecimiento puede recibir a un preso sin mandamiento y reclamarlo después"
+      },
+      {
+        "texto": "Las resoluciones sobre la situación personal del investigado adoptan la forma de auto",
+        "fallo": "Es una afirmación correcta: lo establece el artículo 506.1."
+      },
+      {
+        "texto": "El preso incomunicado puede pedir ser reconocido por un segundo médico forense",
+        "fallo": "Es una afirmación correcta: es un derecho reconocido en el artículo 510.4."
+      },
+      {
+        "texto": "Todas las diligencias de prisión provisional se sustancian en pieza separada",
+        "fallo": "Es una afirmación correcta: lo establece el artículo 519."
+      }
+    ],
+    "explicacion": "El artículo 511 prevé **dos mandamientos**: uno a quien ejecuta la prisión y otro al director del establecimiento. Sin que se le **entregue el mandamiento**, el director **no puede recibir** a nadie en condición de preso."
+  },
+  {
+    "tema": 27,
+    "ley": "LOHC",
+    "art": "7",
+    "prueba": "En el plazo de veinticuatro horas, contadas desde que sea dictado el auto de incoación, los Jueces practicarán todas las actuaciones a que se refiere este artículo y dictarán la resolución que proceda.",
+    "enunciado": "Según el artículo séptimo de la Ley Orgánica 6/1984, reguladora del procedimiento de Habeas Corpus, el Juez practicará las actuaciones y dictará la resolución que proceda en el plazo, contado desde el auto de incoación, de:",
+    "opciones": [
+      {
+        "texto": "Veinticuatro horas"
+      },
+      {
+        "texto": "Doce horas",
+        "fallo": "La Ley Orgánica 6/1984 no prevé este plazo para resolver el procedimiento."
+      },
+      {
+        "texto": "Cuarenta y ocho horas",
+        "fallo": "Es la prolongación máxima de la detención en los delitos del artículo 384 bis (artículo 520 bis de la Ley de Enjuiciamiento Criminal)."
+      },
+      {
+        "texto": "Setenta y dos horas",
+        "fallo": "Es el plazo máximo de la detención preventiva ordinaria (artículo 520.1 de la Ley de Enjuiciamiento Criminal)."
+      }
+    ],
+    "explicacion": "El Habeas Corpus es un procedimiento urgente. Desde que se dicta el **auto de incoación**, el Juez dispone de **veinticuatro horas** para oír a los interesados, practicar las pruebas y resolver."
+  },
+  {
+    "tema": 27,
+    "ley": "LOHC",
+    "art": "4",
+    "prueba": "El procedimiento se iniciará, salvo cuando se incoe de oficio, por medio de escrito o comparecencia, no siendo preceptiva la intervención de Abogado ni de Procurador.",
+    "enunciado": "Señale la afirmación INCORRECTA sobre el procedimiento de Habeas Corpus regulado en la Ley Orgánica 6/1984:",
+    "opciones": [
+      {
+        "texto": "La solicitud requiere la intervención de Abogado"
+      },
+      {
+        "texto": "El Defensor del Pueblo puede instar el procedimiento",
+        "fallo": "Es una afirmación correcta: figura entre los legitimados del artículo tercero."
+      },
+      {
+        "texto": "La solicitud puede hacerse mediante comparecencia",
+        "fallo": "Es una afirmación correcta: el artículo cuarto admite tanto el escrito como la comparecencia."
+      },
+      {
+        "texto": "El Juez competente puede iniciarlo de oficio",
+        "fallo": "Es una afirmación correcta: lo permite el último párrafo del artículo tercero."
+      }
+    ],
+    "explicacion": "La Ley busca que la solicitud sea sencilla: basta un **escrito o una comparecencia** y **no es preceptiva** la intervención de Abogado ni de Procurador. También cabe que el Juez competente lo inicie de oficio."
+  },
+  {
+    "tema": 27,
+    "ley": "LOTC",
+    "art": "44",
+    "prueba": "El plazo para interponer el recurso de amparo será de 30 días, a partir de la notificación de la resolución recaída en el proceso judicial.",
+    "enunciado": "Conforme al artículo 44 de la Ley Orgánica del Tribunal Constitucional, ¿cuál es el plazo para interponer recurso de amparo cuando la vulneración tiene su origen inmediato y directo en un acto u omisión de un órgano judicial?",
+    "opciones": [
+      {
+        "texto": "30 días"
+      },
+      {
+        "texto": "20 días",
+        "fallo": "Es el plazo cuando la vulneración procede del Gobierno o de la Administración, agotada la vía judicial (artículo 43.2)."
+      },
+      {
+        "texto": "10 días",
+        "fallo": "Es el plazo para subsanar los defectos de la demanda (artículo 49.4)."
+      },
+      {
+        "texto": "3 meses",
+        "fallo": "Es el plazo para recurrir decisiones o actos sin valor de ley de las Cortes o de las Asambleas legislativas (artículo 42)."
+      }
+    ],
+    "explicacion": "El plazo del amparo depende del origen de la lesión: **tres meses** si es parlamentario, **20 días** si es gubernativo o administrativo y **30 días si es judicial**. En este último caso se cuenta desde la notificación de la resolución recaída en el proceso."
+  },
+  {
+    "tema": 27,
+    "ley": "LECRIM",
+    "art": "520",
+    "prueba": "El abogado designado acudirá al centro de detención con la máxima premura, siempre dentro del plazo máximo de tres horas desde la recepción del encargo.",
+    "enunciado": "Según el artículo 520.5 de la Ley de Enjuiciamiento Criminal, el abogado designado para asistir al detenido acudirá al centro de detención dentro del plazo máximo, desde la recepción del encargo, de:",
+    "opciones": [
+      {
+        "texto": "Tres horas"
+      },
+      {
+        "texto": "Ocho horas",
+        "fallo": "El artículo 520.5 fija un plazo más breve; ocho horas no figura en su redacción vigente."
+      },
+      {
+        "texto": "Veinticuatro horas",
+        "fallo": "Es el plazo del artículo 496 para poner en libertad o entregar al detenido al Juez más próximo."
+      },
+      {
+        "texto": "Setenta y dos horas",
+        "fallo": "Es el plazo máximo de la detención preventiva (artículo 520.1), no el de llegada del abogado."
+      }
+    ],
+    "explicacion": "El abogado debe acudir con la máxima premura y siempre **en tres horas desde que recibe el encargo**. Si no comparece, el Colegio de Abogados designa a otro del turno de oficio, que debe acudir dentro del mismo plazo."
+  },
+  {
+    "tema": 27,
+    "ley": "LECRIM",
+    "art": "766",
+    "prueba": "El recurso de apelación podrá interponerse subsidiariamente con el de reforma o por separado. En ningún caso será necesario interponer previamente el de reforma para presentar la apelación.",
+    "enunciado": "En el procedimiento abreviado, según el artículo 766 de la Ley de Enjuiciamiento Criminal, el recurso de apelación contra los autos del Juez de Instrucción no exceptuados de recurso podrá interponerse:",
+    "opciones": [
+      {
+        "texto": "Sin necesidad de interponer antes el de reforma"
+      },
+      {
+        "texto": "Únicamente después de haberse ejercitado el de reforma",
+        "fallo": "Es la regla del procedimiento ordinario (artículo 222), que el artículo 766.2 excluye en el abreviado."
+      },
+      {
+        "texto": "Únicamente en el mismo escrito que el de reforma",
+        "fallo": "La interposición subsidiaria es una posibilidad, pero el artículo 766.2 también permite apelar por separado."
+      },
+      {
+        "texto": "Únicamente si se ha inadmitido antes el de queja",
+        "fallo": "La queja procede, entre otros casos, contra la denegación de la apelación (artículo 218); no es un trámite previo a ella."
+      }
+    ],
+    "explicacion": "En el sumario ordinario la apelación exige haber ejercitado antes la reforma. En el **abreviado** se puede apelar **directamente** o de forma subsidiaria a la reforma: **nunca es necesaria la reforma previa**."
+  },
+  {
+    "tema": 27,
+    "ley": "LECRIM",
+    "art": "302",
+    "prueba": "declararlo, mediante auto, total o parcialmente secreto para todas las partes personadas, por tiempo no superior a un mes cuando resulte necesario",
+    "enunciado": "Según el artículo 302 de la Ley de Enjuiciamiento Criminal, el Juez de Instrucción podrá declarar secreto el procedimiento para las partes personadas, si el delito fuere público, por tiempo no superior a:",
+    "opciones": [
+      {
+        "texto": "Un mes"
+      },
+      {
+        "texto": "Diez días",
+        "fallo": "Es la antelación mínima con la que debe alzarse el secreto antes de la conclusión del sumario (artículo 302)."
+      },
+      {
+        "texto": "Tres meses",
+        "fallo": "El artículo 302 fija un máximo inferior; ese plazo no aparece en su texto."
+      },
+      {
+        "texto": "Seis meses",
+        "fallo": "Es la duración máxima de cada prórroga de la investigación judicial (artículo 324.1)."
+      }
+    ],
+    "explicacion": "El secreto se declara **mediante auto** para evitar un riesgo grave para otra persona o proteger la investigación. No puede superar **un mes** y debe alzarse al menos **diez días antes** de concluir el sumario."
+  },
+  {
+    "tema": 27,
+    "ley": "LECRIM",
+    "art": "787",
+    "prueba": "Que la pena más grave solicitada no exceda de dos años de privación de libertad",
+    "enunciado": "En un procedimiento abreviado, el único acusado, citado personalmente, no acude al juicio sin justificación. El Fiscal pide celebrarlo y solicita una sola pena, de prisión. Según el artículo 787.1 de la Ley de Enjuiciamiento Criminal, para juzgarlo en su ausencia esa pena no puede exceder de:",
+    "opciones": [
+      {
+        "texto": "Dos años"
+      },
+      {
+        "texto": "Cinco años",
+        "fallo": "Es el límite de la suma total de las penas privativas de libertad solicitadas, no el de la pena más grave (artículo 787.1 b)."
+      },
+      {
+        "texto": "Seis años",
+        "fallo": "Es el límite cuando la pena solicitada es de naturaleza distinta a la privación de libertad (artículo 787.1 a)."
+      },
+      {
+        "texto": "Nueve años",
+        "fallo": "Es el límite que marca el ámbito de aplicación del procedimiento abreviado (artículo 757)."
+      }
+    ],
+    "explicacion": "El juicio en ausencia exige citación correcta, petición de la acusación, audiencia de la defensa y elementos suficientes. Además, la pena más grave solicitada **no puede superar dos años de privación de libertad** y la suma de todas, cinco."
+  },
+  {
+    "tema": 28,
+    "ley": "L23",
+    "art": "51",
+    "prueba": "Contra este auto podrá interponerse recurso de apelación directo ante la Sala de lo penal de la Audiencia Nacional, en los términos previstos en la Ley de Enjuiciamiento Criminal, el cual tendrá carácter preferente.",
+    "enunciado": "Según el artículo 51 de la Ley 23/2014, si la persona reclamada por una orden europea de detención y entrega no consiente la entrega, contra el auto del Juez Central de Instrucción que resuelve tras la vista cabe:",
+    "opciones": [
+      {
+        "texto": "Recurso de apelación ante la Sala de lo Penal de la Audiencia Nacional"
+      },
+      {
+        "texto": "Recurso de reforma ante el propio Juez Central de Instrucción",
+        "fallo": "El artículo 51.8 prevé una apelación directa, sin pasar por el órgano que dictó el auto."
+      },
+      {
+        "texto": "Recurso de casación ante la Sala Segunda del Tribunal Supremo",
+        "fallo": "El artículo 51.8 atribuye el recurso a la Audiencia Nacional, no al Tribunal Supremo."
+      },
+      {
+        "texto": "Ningún recurso, al ser una decisión firme desde que se dicta",
+        "fallo": "Es la regla del auto que acuerda la entrega cuando la persona reclamada la ha consentido (artículo 51.4)."
+      }
+    ],
+    "explicacion": "El consentimiento cambia el régimen de recursos. Si la persona **consiente**, el auto que acuerda la entrega es **irrecurrible**. Si **no consiente**, cabe **apelación directa y preferente** ante la Sala de lo Penal de la Audiencia Nacional."
+  },
+  {
+    "tema": 28,
+    "ley": "L23",
+    "art": "64",
+    "prueba": "Son autoridades competentes para la transmisión de una resolución por la que se impone una pena o medida privativa de libertad los Jueces de Vigilancia Penitenciaria",
+    "enunciado": "Conforme al artículo 64 de la Ley 23/2014, ¿qué autoridad española es competente para transmitir a otro Estado miembro la resolución que impone una pena de prisión a un adulto que ya ha iniciado su cumplimiento?",
+    "opciones": [
+      {
+        "texto": "El Juez de Vigilancia Penitenciaria"
+      },
+      {
+        "texto": "El Juez Central de lo Penal",
+        "fallo": "Es competente para reconocer y acordar la ejecución en España de las resoluciones que llegan de otros Estados (artículo 64.2)."
+      },
+      {
+        "texto": "El tribunal que dictó la sentencia",
+        "fallo": "Lo es solo cuando no se ha dado inicio al cumplimiento de la condena (artículo 64.1)."
+      },
+      {
+        "texto": "El Ministerio de Justicia",
+        "fallo": "Es la autoridad central que auxilia a las autoridades judiciales (artículo 6.3) y solo recibe copia de los certificados."
+      }
+    ],
+    "explicacion": "Para **transmitir** la pena es competente el **Juez de Vigilancia Penitenciaria**, o el tribunal sentenciador si el cumplimiento no ha empezado. Para **reconocer** en España una resolución extranjera lo es el Juez Central de lo Penal."
+  },
+  {
+    "tema": 28,
+    "ley": "L23",
+    "art": "73",
+    "prueba": "El plazo para hacer efectivo este traslado no podrá superar los treinta días desde la adopción por el Estado de ejecución de la resolución firme sobre el reconocimiento y la ejecución",
+    "enunciado": "Según el artículo 73 de la Ley 23/2014, aceptada por otro Estado miembro la ejecución de una pena privativa de libertad, el traslado del condenado que se encuentre en España no podrá superar, desde la resolución firme de reconocimiento, el plazo de:",
+    "opciones": [
+      {
+        "texto": "Treinta días"
+      },
+      {
+        "texto": "Diez días",
+        "fallo": "Es el plazo desde la nueva fecha acordada cuando el traslado no pudo hacerse a tiempo por circunstancias imprevistas (artículo 73.2)."
+      },
+      {
+        "texto": "Veinte días",
+        "fallo": "Es el plazo del Juez Central de lo Penal para contestar las solicitudes de información del Estado de emisión (artículo 78.1)."
+      },
+      {
+        "texto": "Sesenta días",
+        "fallo": "Es el plazo máximo para resolver una orden europea de detención y entrega sin consentimiento (artículo 54.3)."
+      }
+    ],
+    "explicacion": "El traslado debe hacerse en **treinta días desde la resolución firme** del Estado de ejecución. Si lo impiden circunstancias imprevistas, se acuerda una nueva fecha y el traslado se realiza en los diez días siguientes a ella."
+  },
+  {
+    "tema": 28,
+    "ley": "L23",
+    "art": "67",
+    "prueba": "no será necesario su consentimiento cuando el Estado de ejecución sea: a) El Estado de nacionalidad del condenado en que posea vínculos atendiendo a su residencia habitual y a sus lazos familiares, laborales o profesionales.",
+    "enunciado": "Un ciudadano francés, con residencia habitual y familia en Francia, cumple condena en España. Se plantea transmitir la resolución a Francia para que se ejecute allí. Según el artículo 67 de la Ley 23/2014, su consentimiento:",
+    "opciones": [
+      {
+        "texto": "No es necesario, al tener vínculos en el Estado de su nacionalidad"
+      },
+      {
+        "texto": "No es necesario, al bastar la autorización del Ministerio de Justicia",
+        "fallo": "El artículo 67 no prevé que una autorización ministerial sustituya al consentimiento del condenado."
+      },
+      {
+        "texto": "Es necesario en todo caso, con asistencia de abogado",
+        "fallo": "Es la regla general del artículo 67.1, pero el apartado 2 establece tres excepciones y aquí concurre una."
+      },
+      {
+        "texto": "Es necesario, salvo que le quede menos de un año por cumplir",
+        "fallo": "El artículo 67.2 no incluye el tiempo pendiente de cumplimiento entre las excepciones al consentimiento."
+      }
+    ],
+    "explicacion": "La regla general exige el consentimiento, pero **no hace falta** si el Estado de ejecución es el de **nacionalidad y vínculos** del condenado, aquel al que será expulsado o aquel al que ha huido o regresado. En todo caso se le da la oportunidad de expresar su opinión."
+  },
+  {
+    "tema": 28,
+    "ley": "L23",
+    "art": "47",
+    "prueba": "cuya duración máxima sea, al menos, de tres años, se acordará la entrega de la persona reclamada sin control de la doble tipificación de los hechos.",
+    "enunciado": "Según el artículo 47.1 de la Ley 23/2014, si la orden europea de detención y entrega se emite por un delito de las categorías del artículo 20.1, se acordará la entrega sin control de la doble tipificación cuando la pena privativa de libertad en el Estado de emisión tenga una duración máxima de, al menos:",
+    "opciones": [
+      {
+        "texto": "Tres años"
+      },
+      {
+        "texto": "Cuatro meses",
+        "fallo": "Es la condena mínima cuando se reclama a la persona para cumplir una pena en los restantes supuestos (artículo 47.2)."
+      },
+      {
+        "texto": "Doce meses",
+        "fallo": "Es la duración exigida en los restantes supuestos, en los que la entrega puede supeditarse a la doble tipificación (artículo 47.2)."
+      },
+      {
+        "texto": "Cinco años",
+        "fallo": "La Ley usa cinco años para la residencia legal continuada del condenado (artículo 71.2 d), no para este control."
+      }
+    ],
+    "explicacion": "Para prescindir de la **doble tipificación** se exigen dos requisitos: que el delito esté en la **lista del artículo 20.1** y que se castigue en el Estado de emisión con un máximo de **al menos tres años**."
+  },
+  {
+    "tema": 28,
+    "ley": "L23",
+    "art": "71",
+    "prueba": "La resolución por la que se impone una pena o medida privativa de libertad se transmitirá a un único Estado de ejecución.",
+    "enunciado": "Señale la afirmación INCORRECTA sobre la transmisión por España de una resolución que impone una pena privativa de libertad, según la Ley 23/2014:",
+    "opciones": [
+      {
+        "texto": "Puede transmitirse a la vez a varios Estados de ejecución"
+      },
+      {
+        "texto": "La solicitud del condenado no obliga a transmitirla",
+        "fallo": "Es una afirmación correcta: lo dispone el artículo 65.1, también para la solicitud del Estado de ejecución."
+      },
+      {
+        "texto": "El certificado puede retirarse antes de comenzar la ejecución",
+        "fallo": "Es una afirmación correcta: el artículo 74.1 lo permite en los casos que enumera."
+      },
+      {
+        "texto": "Si el condenado se fuga, la ejecución puede reanudarse en España",
+        "fallo": "Es una afirmación correcta: es la reversión prevista en el artículo 76."
+      }
+    ],
+    "explicacion": "La pena se ejecuta en un solo lugar, por eso la resolución se transmite a **un único Estado de ejecución**. Puede ser el de nacionalidad y residencia, el de expulsión u otro que consienta o que haya declarado que no exige ese consentimiento."
+  },
+  {
+    "tema": 28,
+    "prueba": "exige un mecanismo nacional de prevención. En España lo ejerce el Defensor del Pueblo",
+    "enunciado": "El Protocolo Facultativo de la Convención de las Naciones Unidas contra la Tortura exige que cada Estado parte cuente con un mecanismo nacional de prevención. En España, esa función la ejerce:",
+    "opciones": [
+      {
+        "texto": "El Defensor del Pueblo"
+      },
+      {
+        "texto": "El Consejo General del Poder Judicial",
+        "fallo": "Es el órgano de gobierno del Poder Judicial; no tiene atribuida la función de mecanismo nacional de prevención."
+      },
+      {
+        "texto": "El Comité Europeo para la Prevención de la Tortura",
+        "fallo": "Es un órgano del Consejo de Europa creado por el Convenio de 1987, no un mecanismo nacional."
+      },
+      {
+        "texto": "El Subcomité para la Prevención de la Tortura",
+        "fallo": "Es el órgano internacional de Naciones Unidas que crea el propio Protocolo, no el mecanismo nacional."
+      }
+    ],
+    "explicacion": "El Protocolo de 2002 combina dos niveles: un órgano internacional, el **Subcomité para la Prevención de la Tortura**, y un **mecanismo nacional** en cada Estado. En España este último es el **Defensor del Pueblo**."
+  }
+]

@@ -57,22 +57,16 @@ async function resend(path, apiKey, body) {
 
 function welcomeHtml() {
   return `
-  <div style="font-family:Arial,Helvetica,sans-serif;max-width:560px;margin:0 auto;color:#0f172a;line-height:1.55">
-    <div style="background:#0C447C;color:#fff;padding:20px 24px;border-radius:10px 10px 0 0">
-      <h1 style="margin:0;font-size:20px">IIAPP</h1>
-      <p style="margin:4px 0 0;opacity:.85;font-size:13px">Preparación IA para Ayudantes de Instituciones Penitenciarias</p>
-    </div>
-    <div style="border:1px solid #e2e8f0;border-top:none;padding:24px;border-radius:0 0 10px 10px">
-      <p>¡Bienvenido/a! Ya estás en la lista de la beta de IIAPP.</p>
-      <p>Mientras tanto puedes:</p>
-      <ul>
-        <li><a href="https://iaiipp.com/recursos/cuaderno-iipp-2026.html">Descargar el Cuaderno IIPP 2026</a> (gratis)</li>
-        <li><a href="https://iaiipp.com/herramientas/simulador-nota.html">Calcular tu nota neta</a> con el simulador</li>
-        <li><a href="https://iaiipp.com/app">Probar la app</a> — tests con explicación, simulacros y tutor IA</li>
-      </ul>
-      <p style="color:#64748b;font-size:13px">Recibirás pocos emails y solo sobre la oposición.
-      Puedes darte de baja en cualquier momento respondiendo a este correo.</p>
-    </div>
+  <div style="font-family:Arial,Helvetica,sans-serif;max-width:560px;margin:0 auto;padding:24px;color:#18212c;line-height:1.55">
+    <h1 style="margin:0 0 16px;font-size:22px">Ya estás en la lista de IIAPP</h1>
+    <p>Te avisaremos cuando se publique la próxima convocatoria de Ayudantes de Instituciones Penitenciarias y si cambia alguna ley del programa.</p>
+    <p>Mientras tanto:</p>
+    <ul>
+      <li><a href="https://iaiipp.com/app#/examenes">Haz el examen de 2026</a> con su reloj y su nota de corte</li>
+      <li><a href="https://iaiipp.com/recursos/cuaderno-iipp-2026.html">Imprime el cuaderno</a> con el programa y las plantillas</li>
+      <li><a href="https://iaiipp.com/herramientas/simulador-nota.html">Calcula tu nota</a></li>
+    </ul>
+    <p style="color:#566270;font-size:13px">Para darte de baja, responde a este correo con la palabra BAJA.</p>
   </div>`;
 }
 
@@ -130,13 +124,14 @@ export default async function handler(req, res) {
     const r = await resend("/emails", apiKey, {
       from,
       to: [email],
-      subject: "Bienvenido a IIAPP — tu preparación para Ayudantes IIPP",
+      subject: "Ya estás en la lista de IIAPP",
       html: welcomeHtml(),
       headers: { "X-Entity-Ref-ID": `sub-${Date.now()}` },
     });
     if (!r.ok) console.error("[subscribe] welcome_email_failed:", r.status, r.data);
   }
 
-  console.log("[subscribe] ok:", email, JSON.stringify(meta));
+  // Sin el correo: los registros de Vercel no son sitio para datos personales.
+  console.log("[subscribe] ok", JSON.stringify(meta));
   return json(res, 200, { ok: true });
 }

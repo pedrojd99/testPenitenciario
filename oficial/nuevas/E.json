@@ -1,0 +1,1972 @@
+[
+ {
+  "tema": 39,
+  "ley": "RP",
+  "art": "161",
+  "prueba": "Los permisos ordinarios a penados de hasta dos días de duración serán autorizados por el Centro Directivo.",
+  "enunciado": "La Junta de Tratamiento acuerda conceder a una penada clasificada en segundo grado un permiso ordinario de dos días. Según el artículo 161 del Reglamento Penitenciario, ¿a quién corresponde autorizarlo?",
+  "opciones": [
+   {
+    "texto": "Al Centro Directivo."
+   },
+   {
+    "texto": "Al Juez de Vigilancia Penitenciaria.",
+    "fallo": "El Juez de Vigilancia autoriza los permisos de penados de segundo grado cuando pasan de dos días (art. 76.2.i LOGP); este no los supera."
+   },
+   {
+    "texto": "Al Director del establecimiento.",
+    "fallo": "El Director solo aparece en el art. 161.4 RP, y para permisos extraordinarios en supuestos de urgencia."
+   },
+   {
+    "texto": "A la propia Junta de Tratamiento.",
+    "fallo": "La Junta de Tratamiento concede el permiso (art. 160.2 RP), pero su acuerdo necesita una autorización posterior."
+   }
+  ],
+  "explicacion": "La Junta concede y otro órgano autoriza. En los permisos ordinarios de penados de **hasta dos días** autoriza siempre el **Centro Directivo**, también si el penado está en segundo grado (art. 161.2 RP)."
+ },
+ {
+  "tema": 39,
+  "ley": "RP",
+  "art": "161",
+  "prueba": "Cuando se trate de internos preventivos será necesaria, en todo caso, la autorización expresa de la Autoridad judicial a cuya disposición se encuentre el interno.",
+  "enunciado": "De acuerdo con el artículo 161.3 del Reglamento Penitenciario, para los permisos de salida de internos preventivos será necesaria, en todo caso, la autorización expresa:",
+  "opciones": [
+   {
+    "texto": "De la autoridad judicial a cuya disposición se encuentren."
+   },
+   {
+    "texto": "Del Centro Directivo, si no superan los dos días de duración.",
+    "fallo": "La regla de los dos días del art. 161.2 RP se refiere a permisos ordinarios de penados, no de preventivos."
+   },
+   {
+    "texto": "Del Juez de Vigilancia Penitenciaria del territorio del centro.",
+    "fallo": "El Juez de Vigilancia interviene en los permisos de penados (art. 161.1 RP); el preventivo depende de otra autoridad judicial."
+   },
+   {
+    "texto": "Del Director del establecimiento, oído el Ministerio Fiscal.",
+    "fallo": "El Director solo puede autorizar permisos extraordinarios urgentes (art. 161.4 RP) y el precepto no prevé oír al Fiscal."
+   }
+  ],
+  "explicacion": "El preventivo está a disposición de un juez o tribunal, y es esa **autoridad judicial** la que debe autorizar expresamente el permiso **en todo caso**, sin importar la duración (arts. 159 y 161.3 RP)."
+ },
+ {
+  "tema": 39,
+  "ley": "RP",
+  "art": "156",
+  "prueba": "resulte probable el quebrantamiento de la condena, la comisión de nuevos delitos o una repercusión negativa de la salida sobre el interno desde la perspectiva de su preparación para la vida en libertad o de su programa individualizado de tratamiento",
+  "enunciado": "Según el artículo 156.1 del Reglamento Penitenciario, el informe del Equipo Técnico sobre un permiso será desfavorable cuando, por las circunstancias del interno, resulte probable alguna de las siguientes consecuencias. Señale la que NO recoge ese apartado:",
+  "opciones": [
+   {
+    "texto": "La alteración del orden regimental a su regreso."
+   },
+   {
+    "texto": "El quebrantamiento de la condena.",
+    "fallo": "Sí figura: es la primera de las consecuencias que cita el art. 156.1 RP."
+   },
+   {
+    "texto": "La comisión de nuevos delitos.",
+    "fallo": "Sí figura: el art. 156.1 RP la menciona tras el quebrantamiento de la condena."
+   },
+   {
+    "texto": "Una repercusión negativa en su programa de tratamiento.",
+    "fallo": "Sí figura: el art. 156.1 RP habla de repercusión negativa desde la perspectiva del programa individualizado de tratamiento."
+   }
+  ],
+  "explicacion": "El informe desfavorable mira a tres riesgos: **quebrantamiento, nuevos delitos y repercusión negativa** en la preparación para la libertad o en el tratamiento. El orden regimental del centro no está entre ellos."
+ },
+ {
+  "tema": 39,
+  "ley": "RP",
+  "art": "157",
+  "prueba": "dichas circunstancias deban valorarse negativamente por el Equipo Técnico para la concesión de futuros permisos ordinarios",
+  "enunciado": "Según el artículo 157.2 del Reglamento Penitenciario, que un interno aproveche un permiso para fugarse es una circunstancia que, para la concesión de futuros permisos ordinarios:",
+  "opciones": [
+   {
+    "texto": "Deberá ser valorada negativamente por el Equipo Técnico."
+   },
+   {
+    "texto": "Impedirá conceder nuevos permisos durante dos años.",
+    "fallo": "El art. 157.2 RP no fija ningún plazo de exclusión; solo ordena una valoración negativa."
+   },
+   {
+    "texto": "Exigirá la autorización del tribunal sentenciador.",
+    "fallo": "La fuga no cambia el órgano que autoriza los permisos; el art. 161 RP no atribuye esa función al tribunal sentenciador."
+   },
+   {
+    "texto": "Se tendrá en cuenta solo si hay condena por quebrantamiento.",
+    "fallo": "El art. 157.2 RP no condiciona la valoración a una condena; basta con haber aprovechado el permiso para fugarse."
+   }
+  ],
+  "explicacion": "La fuga o el nuevo delito dejan **sin efecto** el permiso en curso y, además, el Equipo Técnico debe **valorarlos negativamente** para permisos ordinarios futuros. No hay una prohibición automática por tiempo determinado."
+ },
+ {
+  "tema": 39,
+  "ley": "RP",
+  "art": "158",
+  "prueba": "En ningún caso se concederá un permiso extraordinario cuando el supuesto de hecho o las circunstancias concurrentes permitan su tramitación como permiso ordinario.",
+  "enunciado": "Una penada de segundo grado que ya disfruta de permisos ordinarios pide uno extraordinario para un asunto familiar previsto con meses de antelación, que puede tramitarse como permiso ordinario. Según el artículo 158 del Reglamento Penitenciario, el permiso extraordinario:",
+  "opciones": [
+   {
+    "texto": "No podrá concederse en ningún caso."
+   },
+   {
+    "texto": "Podrá concederse si el Equipo Técnico informa a favor.",
+    "fallo": "El informe favorable no salva la prohibición: el art. 158.2 RP dice «en ningún caso»."
+   },
+   {
+    "texto": "Podrá concederse, pues es compatible con los ordinarios.",
+    "fallo": "La compatibilidad del art. 158.1 RP significa que tener uno no excluye el otro, no que se pueda elegir la vía extraordinaria."
+   },
+   {
+    "texto": "Solo podrá concederse si lo autoriza el Juez de Vigilancia.",
+    "fallo": "El art. 158.2 RP no prevé excepción por autorización judicial."
+   }
+  ],
+  "explicacion": "Permisos ordinarios y extraordinarios son compatibles, pero el extraordinario es **subsidiario**: si el caso puede tramitarse como **ordinario**, no cabe el extraordinario (art. 158.2 RP)."
+ },
+ {
+  "tema": 39,
+  "ley": "RP",
+  "art": "155",
+  "prueba": "podrán concederse en régimen de autogobierno para los penados clasificados en segundo grado que disfruten habitualmente de permisos ordinarios de salida",
+  "enunciado": "Según el artículo 155.5 del Reglamento Penitenciario, los permisos extraordinarios para consulta ambulatoria extrapenitenciaria podrán concederse en régimen de autogobierno a los penados de segundo grado que:",
+  "opciones": [
+   {
+    "texto": "Disfruten habitualmente de permisos ordinarios de salida."
+   },
+   {
+    "texto": "Hayan extinguido la mitad de la condena o condenas impuestas.",
+    "fallo": "El art. 155.5 RP no pide una parte de condena cumplida; la cuarta parte es requisito del permiso ordinario (art. 154.1 RP)."
+   },
+   {
+    "texto": "No tengan sanciones disciplinarias pendientes de cancelación.",
+    "fallo": "La ausencia de sanciones no aparece en el art. 155.5 RP como condición del autogobierno."
+   },
+   {
+    "texto": "Cuenten con la autorización expresa del Juez de Vigilancia.",
+    "fallo": "Esa autorización expresa se exige para permisos extraordinarios de internos en primer grado (art. 155.3 RP)."
+   }
+  ],
+  "explicacion": "En tercer grado estas salidas médicas no llevan, en general, control ni custodia. En **segundo grado** cabe el **autogobierno** si el penado ya **disfruta habitualmente de permisos ordinarios** (art. 155.5 RP)."
+ },
+ {
+  "tema": 39,
+  "ley": "LOGP",
+  "art": "47",
+  "prueba": "siempre que hayan extinguido la cuarta parte de la condena y no observen mala conducta",
+  "enunciado": "Un penado clasificado en segundo grado cumple una única condena de ocho años y observa buena conducta. Atendiendo solo al requisito temporal del artículo 47.2 de la Ley Orgánica General Penitenciaria, podrá obtener permisos ordinarios cuando haya extinguido:",
+  "opciones": [
+   {
+    "texto": "Dos años de condena."
+   },
+   {
+    "texto": "Un año de condena.",
+    "fallo": "Un año es la octava parte de la condena; el art. 47.2 LOGP exige la cuarta parte."
+   },
+   {
+    "texto": "Cuatro años de condena.",
+    "fallo": "Cuatro años es la mitad de la condena, fracción que no exige el art. 47.2 LOGP para los permisos."
+   },
+   {
+    "texto": "Seis años de condena.",
+    "fallo": "Seis años son las tres cuartas partes, requisito general de la libertad condicional (art. 90.1 CP), no de los permisos."
+   }
+  ],
+  "explicacion": "Para los permisos ordinarios hay que extinguir la **cuarta parte** de la condena: la cuarta parte de ocho años son **dos años**. Además se exige segundo o tercer grado y no observar mala conducta."
+ },
+ {
+  "tema": 40,
+  "ley": "RP",
+  "art": "206",
+  "prueba": "para los penados en los que concurran, de modo continuado durante un tiempo mínimo de dos años y en un grado que se pueda calificar de extraordinario, todas y cada una de las siguientes circunstancias",
+  "enunciado": "Un penado lleva dieciocho meses mostrando, en grado extraordinario, buena conducta, trabajo y participación en actividades de reinserción. A la vista del artículo 206 del Reglamento Penitenciario, ¿puede ya la Junta de Tratamiento solicitar la tramitación de un indulto particular?",
+  "opciones": [
+   {
+    "texto": "No, porque se exige un tiempo mínimo de dos años."
+   },
+   {
+    "texto": "Sí, porque basta un tiempo mínimo de un año.",
+    "fallo": "El art. 206.1 RP no habla de un año: exige que las circunstancias se mantengan al menos dos."
+   },
+   {
+    "texto": "No, porque se exige un tiempo mínimo de tres años.",
+    "fallo": "Tres años supera lo previsto: el mínimo del art. 206.1 RP es de dos años."
+   },
+   {
+    "texto": "Sí, porque no se exige ningún tiempo mínimo.",
+    "fallo": "El art. 206.1 RP sí fija un mínimo temporal, y además de modo continuado."
+   }
+  ],
+  "explicacion": "El indulto particular exige buena conducta, actividad laboral normal y participación en actividades de reinserción **a la vez**, en grado extraordinario y de modo continuado durante **dos años como mínimo**."
+ },
+ {
+  "tema": 40,
+  "ley": "RP",
+  "art": "201",
+  "prueba": "cuando el interno reingrese en prisión le será de aplicación el régimen ordinario, hasta que por la Junta de Tratamiento se proceda nuevamente a su clasificación",
+  "enunciado": "Según el artículo 201.3 del Reglamento Penitenciario, revocada la libertad condicional, al interno que reingrese en prisión se le aplicará, hasta que se proceda nuevamente a su clasificación:",
+  "opciones": [
+   {
+    "texto": "El régimen ordinario."
+   },
+   {
+    "texto": "El régimen cerrado.",
+    "fallo": "El régimen cerrado corresponde al primer grado y exige una resolución motivada; la revocación no lo impone."
+   },
+   {
+    "texto": "El régimen abierto.",
+    "fallo": "Aunque venía de tercer grado, el art. 201.3 RP no mantiene el régimen abierto tras la revocación."
+   },
+   {
+    "texto": "El régimen que tenía antes de ser liberado.",
+    "fallo": "El art. 201.3 RP no restablece la situación anterior: fija un régimen provisional propio."
+   }
+  ],
+  "explicacion": "Con la revocación y el reingreso se aplica el **régimen ordinario** de forma provisional, hasta que la **Junta de Tratamiento** vuelva a clasificar al interno (art. 201.3 RP)."
+ },
+ {
+  "tema": 40,
+  "ley": "RP",
+  "art": "25",
+  "prueba": "el Director del centro se abstendrá, en todo caso, de poner en libertad a los penados sin haber recibido orden o mandamiento por escrito del Tribunal sentenciador",
+  "enunciado": "El Director de un centro conoce por la prensa que se ha indultado totalmente a uno de sus penados. Según el artículo 25 del Reglamento Penitenciario, deberá abstenerse de ponerlo en libertad hasta recibir:",
+  "opciones": [
+   {
+    "texto": "La orden o mandamiento por escrito del tribunal sentenciador."
+   },
+   {
+    "texto": "La autorización por escrito del Juez de Vigilancia Penitenciaria.",
+    "fallo": "El Juez de Vigilancia aprueba la libertad condicional (art. 24.1 RP); en las medidas de gracia la orden viene de otro órgano."
+   },
+   {
+    "texto": "La comunicación oficial del Centro Directivo con copia del indulto.",
+    "fallo": "El art. 25 RP no admite como suficiente una comunicación administrativa."
+   },
+   {
+    "texto": "La conformidad del Ministerio Fiscal con la extinción de la pena.",
+    "fallo": "El art. 25 RP no menciona al Ministerio Fiscal; este aparece en el art. 27 RP, sobre penados extranjeros."
+   }
+  ],
+  "explicacion": "La publicación o el conocimiento del indulto no bastan. En la libertad por **medidas de gracia** el Director necesita **en todo caso** la orden o mandamiento **escrito del tribunal sentenciador** (art. 25 RP)."
+ },
+ {
+  "tema": 40,
+  "ley": "LOEX",
+  "art": "57",
+  "prueba": "por una conducta dolosa que constituya en nuestro país delito sancionado con pena privativa de libertad superior a un año, salvo que los antecedentes penales hubieran sido cancelados",
+  "enunciado": "Según el artículo 57.2 de la Ley Orgánica 4/2000, sobre derechos y libertades de los extranjeros en España, es causa de expulsión haber sido condenado por una conducta dolosa que constituya en España un delito sancionado con pena privativa de libertad superior a:",
+  "opciones": [
+   {
+    "texto": "Un año."
+   },
+   {
+    "texto": "Dos años.",
+    "fallo": "Dos años es el límite general de las penas que pueden suspenderse (art. 80.1 CP), no el umbral de esta causa de expulsión."
+   },
+   {
+    "texto": "Cinco años.",
+    "fallo": "Los cinco años aparecen en el art. 89.2 CP, sobre sustitución de penas de prisión por expulsión."
+   },
+   {
+    "texto": "Seis años.",
+    "fallo": "Los seis años figuran en el art. 57.7 de la misma ley, sobre extranjeros procesados o imputados, no condenados."
+   }
+  ],
+  "explicacion": "La condena puede ser **dentro o fuera de España**, pero debe ser por conducta **dolosa** con pena privativa de libertad **superior a un año** en nuestro país. No opera si los antecedentes penales están cancelados."
+ },
+ {
+  "tema": 40,
+  "ley": "RP",
+  "art": "202",
+  "prueba": "Constituyen, por tanto, beneficios penitenciarios el adelantamiento de la libertad condicional y el indulto particular.",
+  "enunciado": "A efectos del artículo 202 del Reglamento Penitenciario, constituyen beneficios penitenciarios:",
+  "opciones": [
+   {
+    "texto": "El adelantamiento de la libertad condicional y el indulto particular."
+   },
+   {
+    "texto": "El adelantamiento de la libertad condicional y los permisos ordinarios.",
+    "fallo": "Los permisos de salida preparan para la vida en libertad, pero no reducen la condena ni el internamiento (arts. 154 y 202 RP)."
+   },
+   {
+    "texto": "La progresión al tercer grado de tratamiento y el indulto particular.",
+    "fallo": "La progresión de grado es una decisión de clasificación, no uno de los beneficios que enumera el art. 202.2 RP."
+   },
+   {
+    "texto": "Las recompensas del régimen disciplinario y la libertad condicional.",
+    "fallo": "Las recompensas se regulan en el art. 263 RP y la libertad condicional ordinaria no es el beneficio: lo es su adelantamiento."
+   }
+  ],
+  "explicacion": "Son beneficios las medidas que reducen la **condena** o el **tiempo efectivo de internamiento**. El Reglamento solo cita dos: **adelantamiento de la libertad condicional** e **indulto particular**."
+ },
+ {
+  "tema": 41,
+  "ley": "RP",
+  "art": "166",
+  "prueba": "Tales normas se fijarán, con la adecuación a las previstas en el apartado siguiente, por los responsables de la Unidad y deberán obtener la aprobación del Consejo de Dirección del Centro penitenciario, previo informe de la Junta de Tratamiento.",
+  "enunciado": "De acuerdo con el artículo 166.2 del Reglamento Penitenciario, las normas de funcionamiento interno de una Unidad Dependiente, fijadas por los responsables de la Unidad, deberán obtener la aprobación:",
+  "opciones": [
+   {
+    "texto": "Del Consejo de Dirección, previo informe de la Junta de Tratamiento."
+   },
+   {
+    "texto": "De la Junta de Tratamiento, previo informe del Consejo de Dirección.",
+    "fallo": "Invierte los papeles: en el art. 166.2 RP la Junta de Tratamiento informa y no aprueba."
+   },
+   {
+    "texto": "Del Centro Directivo, previo informe de la Junta de Tratamiento.",
+    "fallo": "El Centro Directivo aprueba las normas de organización y seguimiento (art. 166.3 RP), que son otras."
+   },
+   {
+    "texto": "Del Director del centro, previo informe del Consejo de Dirección.",
+    "fallo": "El art. 166.2 RP atribuye la aprobación a un órgano colegiado, no al Director."
+   }
+  ],
+  "explicacion": "Hay dos tipos de normas. Las de **funcionamiento interno** las aprueba el **Consejo de Dirección**; las de **organización y seguimiento**, el **Centro Directivo** (art. 166 RP)."
+ },
+ {
+  "tema": 41,
+  "ley": "RP",
+  "art": "165",
+  "prueba": "Los penados en ellas destinados necesitarán estar clasificados en el tercer grado de tratamiento, cumpliendo los requisitos establecidos en la legislación general.",
+  "enunciado": "Señale la afirmación INCORRECTA sobre las Unidades Dependientes, según el artículo 165 del Reglamento Penitenciario:",
+  "opciones": [
+   {
+    "texto": "Pueden destinarse a ellas penados de segundo o de tercer grado."
+   },
+   {
+    "texto": "Dependen administrativamente siempre de un centro penitenciario.",
+    "fallo": "Es cierto: lo establece el art. 165.3 RP."
+   },
+   {
+    "texto": "Se ubican preferentemente en viviendas ordinarias del entorno comunitario.",
+    "fallo": "Es cierto: el art. 165.1 RP las sitúa fuera del recinto, preferentemente en viviendas ordinarias."
+   },
+   {
+    "texto": "No llevan signos de distinción externa relativos a su dedicación.",
+    "fallo": "Es cierto: el art. 165.1 RP exige que no haya ningún signo externo."
+   }
+  ],
+  "explicacion": "A las Unidades Dependientes solo van penados clasificados en **tercer grado** (art. 165.5 RP). Están fuera del recinto, sin signos externos, pero dependen siempre de un centro penitenciario."
+ },
+ {
+  "tema": 41,
+  "ley": "RP",
+  "art": "173",
+  "prueba": "Se considera jóvenes a los internos menores de veintiún años y, excepcionalmente, los que no hayan alcanzado los veinticinco años de edad.",
+  "enunciado": "A efectos de los departamentos para jóvenes, el artículo 173.1 del Reglamento Penitenciario considera jóvenes a los internos menores de:",
+  "opciones": [
+   {
+    "texto": "Veintiún años y, excepcionalmente, a los que no hayan alcanzado los veinticinco."
+   },
+   {
+    "texto": "Dieciocho años y, excepcionalmente, a los que no hayan alcanzado los veintiuno.",
+    "fallo": "La edad de referencia no es la mayoría de edad: el art. 173.1 RP parte de los veintiún años."
+   },
+   {
+    "texto": "Veintiún años y, excepcionalmente, a los que no hayan alcanzado los veintitrés.",
+    "fallo": "Acierta la regla general, pero el límite excepcional del art. 173.1 RP es más alto."
+   },
+   {
+    "texto": "Veinticinco años y, excepcionalmente, a los que no hayan alcanzado los treinta.",
+    "fallo": "Los veinticinco años son el límite excepcional, no el general; los treinta no aparecen en el art. 173 RP."
+   }
+  ],
+  "explicacion": "La regla general son los **menores de veintiún años**; solo por excepción se llega hasta quienes **no han cumplido veinticinco**. En estos departamentos la vida gira en torno a una acción educativa intensa."
+ },
+ {
+  "tema": 41,
+  "ley": "RP",
+  "art": "187",
+  "prueba": "la situación personal del paciente será revisada, al menos, cada seis meses por el Equipo multidisciplinar, emitiendo un informe sobre su estado y evolución",
+  "enunciado": "Según el artículo 187 del Reglamento Penitenciario, la situación personal del paciente internado en un Establecimiento o Unidad Psiquiátrica penitenciaria será revisada por el Equipo multidisciplinar, al menos:",
+  "opciones": [
+   {
+    "texto": "Cada seis meses."
+   },
+   {
+    "texto": "Cada tres meses.",
+    "fallo": "Los tres meses son la frecuencia de informes en la suspensión de condena (art. 18 del RD 840/2011), no la de esta revisión."
+   },
+   {
+    "texto": "Cada año.",
+    "fallo": "Un año dejaría pasar el doble del plazo que fija el art. 187.1 RP para el control judicial del internamiento."
+   },
+   {
+    "texto": "Cada dos años.",
+    "fallo": "Los dos años son la periodicidad con que el tribunal verifica los requisitos en la prisión permanente revisable (art. 92.4 CP)."
+   }
+  ],
+  "explicacion": "El internamiento psiquiátrico exige información periódica para el control judicial: revisión **al menos cada seis meses** por el **Equipo multidisciplinar**, con informe que se remite también al Ministerio Fiscal."
+ },
+ {
+  "tema": 41,
+  "ley": "RP",
+  "art": "181",
+  "prueba": "el Consejo de Dirección, previo informe de la Junta de Tratamiento, lo comunicará a la Autoridad competente en materia de menores para que decida lo que estime procedente",
+  "enunciado": "En una Unidad de Madres se detecta que una interna utiliza a su hijo para introducir sustancias no autorizadas. Conforme al artículo 181 del Reglamento Penitenciario, ¿quién lo comunicará a la autoridad competente en materia de menores?",
+  "opciones": [
+   {
+    "texto": "El Consejo de Dirección, previo informe de la Junta de Tratamiento."
+   },
+   {
+    "texto": "La Junta de Tratamiento, previo informe del Consejo de Dirección.",
+    "fallo": "Los papeles están cambiados: en el art. 181 RP la Junta de Tratamiento emite el informe previo."
+   },
+   {
+    "texto": "El Director del centro, previo informe del Especialista en Educación Infantil.",
+    "fallo": "El Especialista orienta la programación de actividades (art. 178 RP) y no interviene en esta comunicación."
+   },
+   {
+    "texto": "El Juez de Vigilancia Penitenciaria, previo informe del Ministerio Fiscal.",
+    "fallo": "El art. 181 RP encarga la comunicación a un órgano del centro, no al Juez de Vigilancia."
+   }
+  ],
+  "explicacion": "Tanto si hay **malos tratos** como si se usa al menor para introducir o extraer objetos, comunica el **Consejo de Dirección** con informe previo de la **Junta de Tratamiento**. Decide la autoridad de menores."
+ },
+ {
+  "tema": 41,
+  "ley": "RP",
+  "art": "179",
+  "prueba": "la Junta de Tratamiento podrá aprobar un horario adecuado a sus necesidades familiares con el fin de fomentar el contacto con sus hijos en el ambiente familiar, pudiendo pernoctar en el domicilio",
+  "enunciado": "Una interna de tercer grado con dos hijos menores solicita dormir en su domicilio e ingresar en el centro durante las horas diurnas que se determinen. Según el artículo 179 del Reglamento Penitenciario, ese horario podrá aprobarlo:",
+  "opciones": [
+   {
+    "texto": "La Junta de Tratamiento."
+   },
+   {
+    "texto": "El Centro Directivo.",
+    "fallo": "El Centro Directivo autoriza el destino de estas internas a Unidades Dependientes exteriores (art. 180 RP), no el horario flexible."
+   },
+   {
+    "texto": "El Consejo de Dirección.",
+    "fallo": "El Consejo de Dirección fija horarios generales del centro (art. 271 RP), pero este horario individual corresponde a otro órgano."
+   },
+   {
+    "texto": "El Juez de Vigilancia.",
+    "fallo": "El art. 179 RP no exige aprobación judicial para el horario flexible."
+   }
+  ],
+  "explicacion": "Para internas de **tercer grado con hijos menores**, la **Junta de Tratamiento** puede aprobar un horario adaptado, incluso **pernoctando en el domicilio**. Si se trata de destinarlas a una Unidad Dependiente, autoriza el Centro Directivo."
+ },
+ {
+  "tema": 41,
+  "ley": "RDTBC",
+  "art": "13",
+  "prueba": "De estos hechos se levantará acta en la que se indicará expresamente la hora en la que se ha presentado y las razones alegadas por el penado para justificar el retraso, así como las circunstancias concurrentes, en su caso, remitiéndose al órgano jurisdiccional competente para la ejecución.",
+  "enunciado": "Un penado a localización permanente en centro penitenciario se presenta el sábado a las 10:40 horas y alega un atasco. Según el artículo 13 del Real Decreto 840/2011, el establecimiento deberá:",
+  "opciones": [
+   {
+    "texto": "No admitirlo y remitir acta al órgano jurisdiccional competente para la ejecución."
+   },
+   {
+    "texto": "No admitirlo y remitir acta de los hechos al Juez de Vigilancia Penitenciaria.",
+    "fallo": "El art. 13.4 del RD 840/2011 envía el acta al órgano jurisdiccional competente para la ejecución, no al Juez de Vigilancia."
+   },
+   {
+    "texto": "Admitirlo y prolongar su permanencia hasta compensar el tiempo de retraso.",
+    "fallo": "El art. 13.4 del RD 840/2011 fija la salida a las 21 horas y no permite compensar retrasos."
+   },
+   {
+    "texto": "Admitirlo si el Jefe de Servicios considera justificada la causa del retraso.",
+    "fallo": "Las razones alegadas se hacen constar en el acta, pero no permiten la admisión fuera de horario."
+   }
+  ],
+  "explicacion": "El ingreso es **entre las 9 y las 10 horas**. Fuera de ese horario **no se admite** al penado: se levanta acta con la hora y sus razones, y se remite al **órgano jurisdiccional competente para la ejecución**."
+ },
+ {
+  "tema": 41,
+  "ley": "RDTBC",
+  "art": "13",
+  "prueba": "y no podrá recibir comunicaciones, visitas ni paquetes",
+  "enunciado": "Señale la afirmación INCORRECTA sobre el penado que cumple localización permanente en un establecimiento penitenciario, según el artículo 13 del Real Decreto 840/2011:",
+  "opciones": [
+   {
+    "texto": "Tiene derecho a recibir visitas y un paquete por estancia."
+   },
+   {
+    "texto": "Puede disponer, a su costa, de una radio en la celda.",
+    "fallo": "Es cierto: el art. 13.5 del RD 840/2011 permite un pequeño reproductor de música o radio a su costa."
+   },
+   {
+    "texto": "Se procurará que pase al menos cuatro horas diarias fuera de la celda.",
+    "fallo": "Es cierto: el art. 13.5 del RD 840/2011 prevé ese mínimo."
+   },
+   {
+    "texto": "Debe limpiar su celda antes de desalojarla.",
+    "fallo": "Es cierto: lo impone el art. 13.6 del RD 840/2011."
+   }
+  ],
+  "explicacion": "Por la brevedad de estas estancias, el penado puede tener radio, libros y prensa, pero **no recibe comunicaciones, visitas ni paquetes** (art. 13.5 del RD 840/2011)."
+ },
+ {
+  "tema": 41,
+  "ley": "CP",
+  "art": "81",
+  "prueba": "En el caso de que la suspensión hubiera sido acordada de conformidad con lo dispuesto en el apartado 5 del artículo anterior, el plazo de suspensión será de tres a cinco años.",
+  "enunciado": "Según el artículo 81 del Código Penal, cuando la suspensión se acuerda por haber delinquido el penado a causa de su dependencia de las sustancias a que se refiere el artículo 80.5, el plazo de suspensión será de:",
+  "opciones": [
+   {
+    "texto": "Tres a cinco años."
+   },
+   {
+    "texto": "Dos a cinco años.",
+    "fallo": "Es el plazo general del art. 81 CP para penas no superiores a dos años, no el del supuesto de dependencia."
+   },
+   {
+    "texto": "Tres meses a un año.",
+    "fallo": "Es el plazo que el art. 81 CP reserva para las penas leves."
+   },
+   {
+    "texto": "Cinco a diez años.",
+    "fallo": "Es la duración de la suspensión en la prisión permanente revisable (art. 92.3 CP)."
+   }
+  ],
+  "explicacion": "La suspensión por **dependencia de sustancias** (art. 80.5 CP) alcanza penas de hasta cinco años y tiene un plazo propio, más exigente en su mínimo: de **tres a cinco años**."
+ },
+ {
+  "tema": 41,
+  "ley": "CP",
+  "art": "86",
+  "prueba": "Prorrogar el plazo de suspensión, sin que en ningún caso pueda exceder de la mitad de la duración del que hubiera sido inicialmente fijado.",
+  "enunciado": "Una persona con la pena suspendida por un plazo inicial de cuatro años incumple una de las condiciones, sin carácter grave ni reiterado. Según el artículo 86.2 del Código Penal, el juez podrá prorrogar el plazo de suspensión, como máximo:",
+  "opciones": [
+   {
+    "texto": "Dos años."
+   },
+   {
+    "texto": "Un año.",
+    "fallo": "Un año sería la cuarta parte del plazo inicial; el art. 86.2 CP permite llegar a la mitad."
+   },
+   {
+    "texto": "Tres años.",
+    "fallo": "Tres años superan la mitad del plazo inicial de cuatro, que es el tope del art. 86.2 CP."
+   },
+   {
+    "texto": "Cuatro años.",
+    "fallo": "Equivaldría a duplicar el plazo; el art. 86.2 CP solo permite prorrogar hasta la mitad del inicial."
+   }
+  ],
+  "explicacion": "Si el incumplimiento **no es grave ni reiterado**, no se revoca: el juez puede imponer o modificar condiciones, o **prorrogar** el plazo. La prórroga no puede pasar de **la mitad del plazo inicial**; de cuatro años, dos."
+ },
+ {
+  "tema": 41,
+  "ley": "CP",
+  "art": "92",
+  "prueba": "el tribunal deberá verificar, al menos cada dos años, el cumplimiento del resto de requisitos de la libertad condicional",
+  "enunciado": "Extinguida la parte de condena exigida en la prisión permanente revisable, el artículo 92.4 del Código Penal obliga al tribunal a verificar el cumplimiento del resto de requisitos de la libertad condicional, al menos:",
+  "opciones": [
+   {
+    "texto": "Cada dos años."
+   },
+   {
+    "texto": "Cada año.",
+    "fallo": "El año del art. 92.4 CP es el plazo máximo durante el que puede no darse curso a nuevas solicitudes tras un rechazo."
+   },
+   {
+    "texto": "Cada seis meses.",
+    "fallo": "Los seis meses son la revisión del paciente psiquiátrico (art. 187 RP), no la de esta pena."
+   },
+   {
+    "texto": "Cada cinco años.",
+    "fallo": "Los cinco años son el mínimo de duración de la suspensión (art. 92.3 CP), no la frecuencia de la revisión."
+   }
+  ],
+  "explicacion": "La revisión de oficio se hace **al menos cada dos años**. Es distinta del plazo de **hasta un año** que el tribunal puede fijar para no tramitar nuevas peticiones del penado después de rechazar una."
+ },
+ {
+  "tema": 41,
+  "ley": "CP",
+  "art": "49",
+  "prueba": "Se ausenta del trabajo durante al menos dos jornadas laborales, siempre que ello suponga un rechazo voluntario por su parte al cumplimiento de la pena.",
+  "enunciado": "Según la condición 6.ª del artículo 49 del Código Penal, en los trabajos en beneficio de la comunidad se comunicará en todo caso al Juez de Vigilancia Penitenciaria que el penado se ausenta, con rechazo voluntario de la pena, durante al menos:",
+  "opciones": [
+   {
+    "texto": "Dos jornadas laborales."
+   },
+   {
+    "texto": "Una jornada laboral.",
+    "fallo": "Una sola jornada no alcanza el mínimo que cita la letra a) de la condición 6.ª del art. 49 CP."
+   },
+   {
+    "texto": "Tres jornadas laborales.",
+    "fallo": "No hay que esperar a la tercera ausencia: el art. 49 CP fija un mínimo inferior."
+   },
+   {
+    "texto": "Cinco jornadas laborales.",
+    "fallo": "El art. 49 CP no toma como referencia una semana laboral completa."
+   }
+  ],
+  "explicacion": "La ausencia debe reunir dos notas: **al menos dos jornadas** y **rechazo voluntario** de la pena. Si la falta es justificada, no es abandono, aunque el trabajo perdido no se computa (condición 7.ª)."
+ },
+ {
+  "tema": 41,
+  "ley": "CP",
+  "art": "83",
+  "prueba": "con una periodicidad al menos trimestral, en el caso de las reglas 6.ª y 8.ª, y semestral, en el caso de la 7.ª y, en todo caso, a su conclusión",
+  "enunciado": "Según el artículo 83.4 del Código Penal, los servicios de gestión de penas y medidas alternativas informarán sobre el cumplimiento del deber de participar en programas de deshabituación (regla 7.ª) con una periodicidad, al menos:",
+  "opciones": [
+   {
+    "texto": "Semestral."
+   },
+   {
+    "texto": "Mensual.",
+    "fallo": "El art. 83.4 CP no prevé informes mensuales para ninguna de las reglas que controlan estos servicios."
+   },
+   {
+    "texto": "Trimestral.",
+    "fallo": "La periodicidad trimestral es la de las reglas 6.ª (programas formativos y similares) y 8.ª (dispositivos en vehículos)."
+   },
+   {
+    "texto": "Anual.",
+    "fallo": "El art. 83.4 CP no contempla una periodicidad anual en ningún caso."
+   }
+  ],
+  "explicacion": "El art. 83.4 CP distingue: **trimestral** para las reglas 6.ª y 8.ª, y **semestral** para la 7.ª, que es la de **deshabituación** y otros comportamientos adictivos. Siempre se informa además al concluir."
+ },
+ {
+  "tema": 42,
+  "ley": "RP81",
+  "art": "108",
+  "prueba": "La sustracción de materiales o efectos del establecimiento o de las pertenencias de otras personas.",
+  "enunciado": "De las siguientes conductas, ¿cuál constituye falta MUY GRAVE según el artículo 108 del Reglamento Penitenciario aprobado por Real Decreto 1201/1981?",
+  "opciones": [
+   {
+    "texto": "Sustraer pertenencias de otras personas."
+   },
+   {
+    "texto": "Insultar a otros reclusos o maltratarlos de obra.",
+    "fallo": "Es falta grave del art. 109.d); solo la agresión o la coacción grave a otros internos es muy grave (art. 108.c)."
+   },
+   {
+    "texto": "Resistirse pasivamente a cumplir las órdenes recibidas.",
+    "fallo": "Es falta grave del art. 109.b); para ser muy grave la resistencia ha de ser activa y grave (art. 108.d)."
+   },
+   {
+    "texto": "Poseer objetos prohibidos por las normas de régimen interior.",
+    "fallo": "Es falta grave del art. 109.f), aunque el objeto se haya introducido desde fuera."
+   }
+  ],
+  "explicacion": "La **sustracción** de materiales del centro o de pertenencias ajenas es **muy grave**, sin atender a la cuantía (art. 108.g). Insultos, resistencia pasiva y posesión de objetos prohibidos son faltas graves del art. 109."
+ },
+ {
+  "tema": 42,
+  "ley": "RP81",
+  "art": "110",
+  "prueba": "Causar daños graves en las dependencias, materiales o efectos del establecimiento o en las pertenencias de otras personas por falta de diligencia o cuidado.",
+  "enunciado": "Por un simple descuido, sin intención ni temeridad, un interno causa daños graves en el mobiliario de la biblioteca. Según el Reglamento Penitenciario aprobado por Real Decreto 1201/1981, su conducta constituye:",
+  "opciones": [
+   {
+    "texto": "Una falta leve."
+   },
+   {
+    "texto": "Una falta grave.",
+    "fallo": "Los daños graves son falta grave si se causan por negligencia temeraria (art. 109.e), que aquí se descarta."
+   },
+   {
+    "texto": "Una falta muy grave.",
+    "fallo": "Para ser muy grave hace falta inutilizar deliberadamente causando daños de elevada cuantía (art. 108.f)."
+   },
+   {
+    "texto": "Un hecho no sancionable.",
+    "fallo": "La falta de intención no impide sancionar: el art. 110.e) castiga los daños graves por falta de cuidado."
+   }
+  ],
+  "explicacion": "En los daños decide sobre todo la **actitud** del interno. Daños graves por **falta de diligencia o cuidado**: falta **leve**. Por **negligencia temeraria**: grave. Deliberados y de elevada cuantía: muy grave."
+ },
+ {
+  "tema": 42,
+  "ley": "RP",
+  "art": "236",
+  "prueba": "el máximo de cumplimiento no podrá exceder nunca del triplo del tiempo correspondiente a la sanción más grave, ni de cuarenta y dos días consecutivos en caso de aislamiento en celda",
+  "enunciado": "Conforme al artículo 236.2 del Reglamento Penitenciario, cuando varias sanciones de aislamiento en celda deban cumplirse sucesivamente, además del triplo de la más grave, el máximo de cumplimiento no podrá exceder nunca de:",
+  "opciones": [
+   {
+    "texto": "Cuarenta y dos días consecutivos."
+   },
+   {
+    "texto": "Catorce días consecutivos.",
+    "fallo": "Catorce días es el máximo de una sola sanción de aislamiento (art. 42.2 LOGP), no el del cumplimiento sucesivo."
+   },
+   {
+    "texto": "Veintiocho días consecutivos.",
+    "fallo": "Sería el doble de la sanción máxima; el art. 236.2 RP usa como referencia el triplo."
+   },
+   {
+    "texto": "Sesenta días consecutivos.",
+    "fallo": "Rebasa el tope absoluto que fijan el art. 236.2 RP y el art. 42.5 LOGP."
+   }
+  ],
+  "explicacion": "En el cumplimiento sucesivo hay dos topes: el **triplo** de la sanción más grave y, en aislamiento en celda, **cuarenta y dos días consecutivos**. Si se superan catorce días en conjunto, aprueba el Juez de Vigilancia."
+ },
+ {
+  "tema": 42,
+  "ley": "RP",
+  "art": "246",
+  "prueba": "ésta no se adoptase en el plazo de los treinta días siguientes, siempre que la demora no fuera imputable al interesado",
+  "enunciado": "Según el artículo 246.2 del Reglamento Penitenciario, vencidos los tres meses para dictar el acuerdo, y si la demora no es imputable al interesado, el procedimiento se entenderá caducado cuando la resolución no se adopte en el plazo de los:",
+  "opciones": [
+   {
+    "texto": "Treinta días siguientes."
+   },
+   {
+    "texto": "Diez días siguientes.",
+    "fallo": "Diez días es el plazo de práctica de pruebas y el de audiencia (art. 244 RP), no el que lleva a la caducidad."
+   },
+   {
+    "texto": "Quince días siguientes.",
+    "fallo": "El art. 246.2 RP no cita quince días; el margen añadido es mayor."
+   },
+   {
+    "texto": "Sesenta días siguientes.",
+    "fallo": "Duplica el margen que el art. 246.2 RP concede tras vencer los tres meses."
+   }
+  ],
+  "explicacion": "La caducidad no llega el mismo día en que vencen los **tres meses**: hay que dejar pasar **otros treinta días** sin resolución, y la demora no puede ser imputable al interesado. Entonces se archivan las actuaciones."
+ },
+ {
+  "tema": 42,
+  "ley": "RP",
+  "art": "251",
+  "prueba": "se tramitará el procedimiento abreviado, que deberá resolverse en el plazo máximo de un mes desde que se inició",
+  "enunciado": "Según el artículo 251 del Reglamento Penitenciario, el procedimiento abreviado por falta leve deberá resolverse, desde que se inició, en el plazo máximo de:",
+  "opciones": [
+   {
+    "texto": "Un mes."
+   },
+   {
+    "texto": "Diez días.",
+    "fallo": "Diez días es el plazo para aportar alegaciones y pruebas dentro del procedimiento abreviado (art. 251.1.b RP)."
+   },
+   {
+    "texto": "Dos meses.",
+    "fallo": "El art. 251.1 RP no prevé dos meses; ese tiempo es el máximo de la privación de permisos de salida (art. 233.2 RP)."
+   },
+   {
+    "texto": "Tres meses.",
+    "fallo": "Tres meses es el plazo del procedimiento general (art. 246.2 RP)."
+   }
+  ],
+  "explicacion": "El procedimiento **abreviado**, reservado a infracciones calificables como **leves**, se resuelve en **un mes** y lo resuelve el Director. El general dispone de tres meses y resuelve la Comisión Disciplinaria."
+ },
+ {
+  "tema": 42,
+  "ley": "RP",
+  "art": "254",
+  "prueba": "no podrá recibir paquetes del exterior ni adquirir productos del Economato, salvo los autorizados expresamente por el Director",
+  "enunciado": "En relación con el cumplimiento de la sanción de aislamiento en celda, señale la afirmación INCORRECTA según el artículo 254 del Reglamento Penitenciario:",
+  "opciones": [
+   {
+    "texto": "El sancionado puede comprar libremente en el economato."
+   },
+   {
+    "texto": "El sancionado disfruta de dos horas diarias de paseo en solitario.",
+    "fallo": "Es cierto: lo reconoce el art. 254.5 RP."
+   },
+   {
+    "texto": "El Médico vigila diariamente al interno mientras dura el aislamiento.",
+    "fallo": "Es cierto: el art. 254.1 RP impone la vigilancia médica diaria."
+   },
+   {
+    "texto": "La enfermedad del sancionado aplaza la sanción hasta que reciba el alta.",
+    "fallo": "Es cierto: así lo dispone el art. 254.2 RP."
+   }
+  ],
+  "explicacion": "Durante el aislamiento el interno **no recibe paquetes ni compra en el economato**, salvo lo que **autorice expresamente el Director**. Sí conserva dos horas diarias de paseo en solitario y control médico diario."
+ },
+ {
+  "tema": 42,
+  "ley": "RP",
+  "art": "258",
+  "prueba": "las impuestas por faltas leves en el plazo de un año, que comenzarán a correr desde el día siguiente a aquel en que adquiera firmeza administrativa el acuerdo sancionador",
+  "enunciado": "Conforme al artículo 258.3 del Reglamento Penitenciario, las SANCIONES impuestas por faltas leves prescribirán en el plazo de:",
+  "opciones": [
+   {
+    "texto": "Un año."
+   },
+   {
+    "texto": "Un mes.",
+    "fallo": "Un mes es el plazo para cancelar la anotación de una falta leve (art. 260.1.a RP), no el de prescripción."
+   },
+   {
+    "texto": "Seis meses.",
+    "fallo": "A los seis meses prescriben las faltas leves (art. 258.1 RP), no las sanciones impuestas por ellas."
+   },
+   {
+    "texto": "Dos años.",
+    "fallo": "Dos años es el plazo de las faltas graves y de sus sanciones (art. 258 RP)."
+   }
+  ],
+  "explicacion": "En lo muy grave (tres años) y lo grave (dos años), falta y sanción prescriben en el mismo plazo. En lo **leve** no: la **falta** prescribe a los **seis meses** y la **sanción**, al **año**."
+ },
+ {
+  "tema": 42,
+  "ley": "RP",
+  "art": "260",
+  "prueba": "Transcurso de seis meses para las faltas muy graves, tres meses para las graves y un mes para las leves, a contar desde el cumplimiento de la sanción.",
+  "enunciado": "Un interno terminó de cumplir el 1 de marzo la única sanción que tenía, por una falta grave. No ha cometido nuevas faltas ni ha obtenido recompensas. Según el artículo 260 del Reglamento Penitenciario, la anotación podrá cancelarse al transcurrir el plazo que vence el:",
+  "opciones": [
+   {
+    "texto": "1 de junio."
+   },
+   {
+    "texto": "1 de abril.",
+    "fallo": "Un mes es el plazo de cancelación de las faltas leves, no de las graves (art. 260.1.a RP)."
+   },
+   {
+    "texto": "1 de mayo.",
+    "fallo": "El art. 260.1.a RP no prevé un plazo de dos meses para ninguna clase de falta."
+   },
+   {
+    "texto": "1 de septiembre.",
+    "fallo": "Seis meses es el plazo de cancelación de las faltas muy graves (art. 260.1.a RP)."
+   }
+  ],
+  "explicacion": "La cancelación exige **seis meses** en faltas muy graves, **tres en graves** y **uno en leves**, desde el cumplimiento de la sanción, sin nueva falta muy grave o grave. Tres meses desde el 1 de marzo llevan al 1 de junio."
+ },
+ {
+  "tema": 43,
+  "ley": "LOGP",
+  "art": "77",
+  "prueba": "formulando propuestas referentes a la organización y desarrollo de los servicios de vigilancia, a la ordenación de la convivencia interior en los establecimientos, a la organización y actividades de los talleres, escuela, asistencia médica y religiosa",
+  "enunciado": "El artículo 77 de la Ley Orgánica General Penitenciaria permite a los Jueces de Vigilancia formular propuestas a la Dirección General de Instituciones Penitenciarias sobre diversas materias. Entre las que cita expresamente NO se encuentra:",
+  "opciones": [
+   {
+    "texto": "El nombramiento de los directores de los establecimientos."
+   },
+   {
+    "texto": "La organización de los servicios de vigilancia.",
+    "fallo": "Sí se cita: es la primera materia que menciona el art. 77 LOGP."
+   },
+   {
+    "texto": "La ordenación de la convivencia interior en los establecimientos.",
+    "fallo": "Sí se cita: aparece en el art. 77 LOGP tras los servicios de vigilancia."
+   },
+   {
+    "texto": "La organización y actividades de los talleres.",
+    "fallo": "Sí se cita: el art. 77 LOGP habla de talleres, escuela, asistencia médica y religiosa."
+   }
+  ],
+  "explicacion": "El Juez de Vigilancia puede **proponer** mejoras sobre vigilancia, convivencia, talleres, escuela, asistencia médica y religiosa y, en general, régimen, economía y tratamiento. El **nombramiento de cargos** no figura en el precepto."
+ },
+ {
+  "tema": 43,
+  "ley": "LOGP",
+  "art": "78",
+  "prueba": "Los Jueces de Vigilancia tendrán su residencia en el territorio en que radiquen los establecimientos penitenciarios sometidos a su jurisdicción.",
+  "enunciado": "De acuerdo con el artículo 78.2 de la Ley Orgánica General Penitenciaria, los Jueces de Vigilancia tendrán su residencia:",
+  "opciones": [
+   {
+    "texto": "En el territorio en que radiquen los establecimientos sometidos a su jurisdicción."
+   },
+   {
+    "texto": "En la capital de la provincia en la que ejerzan su jurisdicción.",
+    "fallo": "El art. 78.2 LOGP no menciona la capital de provincia, sino el territorio de los establecimientos."
+   },
+   {
+    "texto": "En la localidad en que tenga su sede la Audiencia Provincial correspondiente.",
+    "fallo": "La Audiencia Provincial no es el punto de referencia que toma el art. 78.2 LOGP."
+   },
+   {
+    "texto": "En el partido judicial del último tribunal sentenciador de los internos.",
+    "fallo": "El tribunal sentenciador varía con cada interno y el art. 78.2 LOGP no lo utiliza como criterio."
+   }
+  ],
+  "explicacion": "La ley busca la cercanía del juez a los centros que controla: su residencia está en el **territorio donde radican los establecimientos** de su jurisdicción. Lo orgánico y lo procesal se remite a otras leyes (art. 78.1 LOGP)."
+ },
+ {
+  "tema": 43,
+  "ley": "LOGP",
+  "art": "76",
+  "prueba": "Aprobar las propuestas que formulen los establecimientos sobre beneficios penitenciarios que puedan suponer acortamiento de la condena.",
+  "enunciado": "Un establecimiento formula una propuesta de beneficio penitenciario que puede suponer acortamiento de la condena. En virtud del artículo 76.2 de la Ley Orgánica General Penitenciaria, el Juez de Vigilancia es competente para:",
+  "opciones": [
+   {
+    "texto": "Aprobar la propuesta."
+   },
+   {
+    "texto": "Informar la propuesta antes de que resuelva el Centro Directivo.",
+    "fallo": "El Juez de Vigilancia decide y no se limita a informar; la letra c) no menciona al Centro Directivo."
+   },
+   {
+    "texto": "Elevar la propuesta al tribunal sentenciador.",
+    "fallo": "La letra a) del art. 76.2 LOGP le hace asumir funciones de los tribunales sentenciadores, así que no necesita elevarla."
+   },
+   {
+    "texto": "Conocer de la propuesta solo si el interno recurre.",
+    "fallo": "La vía de recurso se cita para las sanciones y la clasificación (letras e y f), no para los beneficios."
+   }
+  ],
+  "explicacion": "Los verbos del art. 76.2 LOGP se preguntan mucho: **aprueba** las propuestas de beneficios que acortan condena y los aislamientos de más de catorce días; **resuelve** recursos; **autoriza** permisos y **conoce** del paso a régimen cerrado."
+ },
+ {
+  "tema": 43,
+  "ley": "LOGP",
+  "art": "76",
+  "prueba": "Acordar lo que proceda sobre las peticiones o quejas que los internos formulen en relación con el régimen y el tratamiento penitenciario en cuanto afecte a lo derechos fundamentales",
+  "enunciado": "Una penada presenta una queja porque una medida de régimen interior afecta, a su juicio, a uno de sus derechos fundamentales. Según el artículo 76.2.g) de la Ley Orgánica General Penitenciaria, acordar lo que proceda corresponde especialmente:",
+  "opciones": [
+   {
+    "texto": "Al Juez de Vigilancia."
+   },
+   {
+    "texto": "Al tribunal sentenciador.",
+    "fallo": "El tribunal sentenciador aprueba la libertad definitiva (art. 17.3 LOGP), pero no resuelve las quejas sobre régimen."
+   },
+   {
+    "texto": "Al Ministerio Fiscal.",
+    "fallo": "El art. 76.2.g) LOGP no atribuye al Fiscal la decisión sobre las quejas de los internos."
+   },
+   {
+    "texto": "Al Consejo de Dirección.",
+    "fallo": "Es un órgano del propio centro; la decisión sobre quejas que afectan a derechos fundamentales es judicial en el art. 76.2.g) LOGP."
+   }
+  ],
+  "explicacion": "El **Juez de Vigilancia** salvaguarda los derechos de los internos y acuerda sobre sus **peticiones o quejas** de régimen y tratamiento cuando afectan a **derechos fundamentales** o a derechos y beneficios penitenciarios."
+ },
+ {
+  "tema": 44,
+  "ley": "RP",
+  "art": "268",
+  "prueba": "La Junta Económico-Administrativa se reunirá en sesión ordinaria una vez al trimestre y en sesión extraordinaria cuantas veces lo considere necesario su Presidente.",
+  "enunciado": "Según el artículo 268 del Reglamento Penitenciario, ¿qué órgano colegiado se reúne en sesión ordinaria una vez al trimestre?",
+  "opciones": [
+   {
+    "texto": "La Junta Económico-Administrativa."
+   },
+   {
+    "texto": "El Consejo de Dirección.",
+    "fallo": "El Consejo de Dirección se reúne en sesión ordinaria una vez al mes (art. 268.1 RP)."
+   },
+   {
+    "texto": "La Junta de Tratamiento.",
+    "fallo": "La regla para la Junta de Tratamiento es una vez al mes, o con mayor frecuencia (art. 268.2 RP)."
+   },
+   {
+    "texto": "La Comisión Disciplinaria.",
+    "fallo": "La Comisión Disciplinaria se reúne en sesión ordinaria cuatro veces al mes (art. 268.3 RP)."
+   }
+  ],
+  "explicacion": "Periodicidad ordinaria: Consejo de Dirección y Junta de Tratamiento, **una vez al mes**; Comisión Disciplinaria, **cuatro veces al mes**; Junta Económico-Administrativa, **una vez al trimestre**."
+ },
+ {
+  "tema": 44,
+  "ley": "RP",
+  "art": "267",
+  "prueba": "no podrán abstenerse en las votaciones, aunque podrán formular votos particulares que se incorporarán al acuerdo adoptado",
+  "enunciado": "Sobre los miembros de los órganos colegiados de los establecimientos penitenciarios, señale la afirmación INCORRECTA según el artículo 267 del Reglamento Penitenciario:",
+  "opciones": [
+   {
+    "texto": "Pueden abstenerse en la votación si no comparten la propuesta."
+   },
+   {
+    "texto": "Pueden formular votos particulares, que se incorporan al acuerdo.",
+    "fallo": "Es cierto: lo permite el art. 267.3 RP."
+   },
+   {
+    "texto": "Su voto tiene carácter personal e indelegable.",
+    "fallo": "Es cierto: lo establece el art. 267.4 RP, también para el Presidente."
+   },
+   {
+    "texto": "Deben votar en contra del acuerdo para quedar exentos de responsabilidad.",
+    "fallo": "Es cierto: así lo exige el art. 267.6 RP."
+   }
+  ],
+  "explicacion": "Quien discrepa no puede refugiarse en la abstención: debe **votar en contra**, y puede añadir un **voto particular**. Otra cosa son las causas legales de abstención o recusación, que impiden participar (art. 267.5 RP)."
+ },
+ {
+  "tema": 44,
+  "ley": "RP",
+  "art": "266",
+  "prueba": "La eficacia de los acuerdos de los órganos colegiados del Establecimiento, con la excepción de los adoptados por la Comisión Disciplinaria, quedará demorada hasta que se produzca la aprobación por el Director del Centro.",
+  "enunciado": "Conforme al artículo 266.1 del Reglamento Penitenciario, la eficacia de los acuerdos de los órganos colegiados queda demorada hasta su aprobación por el Director, con la excepción de los adoptados por:",
+  "opciones": [
+   {
+    "texto": "La Comisión Disciplinaria."
+   },
+   {
+    "texto": "La Junta de Tratamiento.",
+    "fallo": "Sus acuerdos siguen la regla general y necesitan la aprobación del Director (art. 266.1 RP)."
+   },
+   {
+    "texto": "El Consejo de Dirección.",
+    "fallo": "Aunque lo preside el Director, el art. 266.1 RP no lo exceptúa de la regla general."
+   },
+   {
+    "texto": "La Junta Económico-Administrativa.",
+    "fallo": "El art. 266.1 RP no la menciona como excepción, por lo que sus acuerdos precisan aprobación."
+   }
+  ],
+  "explicacion": "Como regla general, los acuerdos esperan la **aprobación del Director**. La única excepción es la **Comisión Disciplinaria**, cuyos acuerdos se controlan por el Juez de Vigilancia."
+ },
+ {
+  "tema": 44,
+  "ley": "RP",
+  "art": "284",
+  "prueba": "el Director dictará resolución expresa designando suplente de éste entre los funcionarios destinados en el centro, que ejercerá todas sus funciones excepto las del artículo siguiente",
+  "enunciado": "Según el artículo 284.2 del Reglamento Penitenciario, si el Administrador está enfermo y el órgano competente para su nombramiento no designa suplente, lo designará:",
+  "opciones": [
+   {
+    "texto": "El Director, entre los funcionarios destinados en el centro."
+   },
+   {
+    "texto": "El Centro Directivo, entre los Subdirectores del centro.",
+    "fallo": "Esa es la regla para suplir al Director, no al Administrador (art. 284.1 RP)."
+   },
+   {
+    "texto": "El Director, entre los Subdirectores del centro.",
+    "fallo": "Acierta el órgano, pero el art. 284.2 RP amplía la elección a los funcionarios destinados en el centro."
+   },
+   {
+    "texto": "La Junta Económico-Administrativa, entre sus propios miembros.",
+    "fallo": "La Junta Económico-Administrativa no designa suplentes; el art. 284 RP no le atribuye esa función."
+   }
+  ],
+  "explicacion": "Suplencia del **Director**: designa el Centro Directivo entre los Subdirectores. Suplencia del **Administrador**: si no la cubre quien lo nombra, designa el **Director** entre los **funcionarios del centro**, que no hará turnos de incidencias."
+ },
+ {
+  "tema": 44,
+  "ley": "RP",
+  "art": "285",
+  "prueba": "asumirán todas las atribuciones del Director reguladas en el primer artículo de este capítulo, en ausencia de éste, debiendo dar cuenta al mismo en cuanto sea posible",
+  "enunciado": "Un domingo, en ausencia del Director, el Administrador realiza el turno de incidencias y surge un problema regimental. De acuerdo con el artículo 285 del Reglamento Penitenciario, durante ese turno el Administrador asume:",
+  "opciones": [
+   {
+    "texto": "Todas las atribuciones del Director, dándole cuenta en cuanto sea posible."
+   },
+   {
+    "texto": "Solo las atribuciones del Director en materia económica y administrativa.",
+    "fallo": "El art. 285.2 RP no limita la suplencia por materias, aunque quien haga el turno sea el Administrador."
+   },
+   {
+    "texto": "Las atribuciones del Director que le delegue el Jefe de Servicios de guardia.",
+    "fallo": "El Jefe de Servicios coordina el área de vigilancia bajo la dirección de los mandos (art. 283 RP) y no delega atribuciones del Director."
+   },
+   {
+    "texto": "Todas las atribuciones del Director, previa autorización del Centro Directivo.",
+    "fallo": "El art. 285.2 RP no exige autorización previa; basta con dar cuenta después al Director."
+   }
+  ],
+  "explicacion": "Directores, Subdirectores y Administradores hacen turnos de incidencias todos los días del año. Quien está de turno asume, si falta el Director, **todas sus atribuciones** y le **da cuenta** en cuanto puede."
+ },
+ {
+  "tema": 44,
+  "ley": "RP",
+  "art": "278",
+  "prueba": "a) El Administrador. b) El Subdirector Médico o Jefe de los Servicios Médicos. c) El Subdirector de Personal, si lo hubiere. d) El Coordinador de Formación Ocupacional y Producción o el Coordinador de los servicios sociales, cuando sean convocados por el Director. e) Un Jurista del centro.",
+  "enunciado": "Según el artículo 278 del Reglamento Penitenciario, NO es miembro de la Junta Económico-Administrativa:",
+  "opciones": [
+   {
+    "texto": "El Subdirector de Seguridad."
+   },
+   {
+    "texto": "El Administrador.",
+    "fallo": "Sí es miembro (art. 278.1.a RP) y además sustituye al Director en la presidencia."
+   },
+   {
+    "texto": "El Subdirector Médico.",
+    "fallo": "Sí es miembro, él o el Jefe de los Servicios Médicos (art. 278.1.b RP)."
+   },
+   {
+    "texto": "Un Jurista del centro.",
+    "fallo": "Sí es miembro: lo incluye la letra e) del art. 278.1 RP."
+   }
+  ],
+  "explicacion": "El **Subdirector de Seguridad** está en el Consejo de Dirección y en la Comisión Disciplinaria, pero **no en la Junta Económico-Administrativa**. Esta la preside el Director y en ella están el Administrador, el mando médico y un Jurista."
+ },
+ {
+  "tema": 44,
+  "ley": "RP",
+  "art": "271",
+  "prueba": "Elaborar las normas de régimen interior del Centro penitenciario para su aprobación por el Centro Directivo.",
+  "enunciado": "En relación con las normas de régimen interior de un centro penitenciario, el artículo 271 del Reglamento Penitenciario establece que:",
+  "opciones": [
+   {
+    "texto": "Las elabora el Consejo de Dirección y las aprueba el Centro Directivo."
+   },
+   {
+    "texto": "Las elabora el Director y las aprueba el Consejo de Dirección.",
+    "fallo": "El Consejo de Dirección no aprueba, sino que elabora (art. 271.1.b RP)."
+   },
+   {
+    "texto": "Las elabora la Junta de Tratamiento y las aprueba el Consejo de Dirección.",
+    "fallo": "La Junta de Tratamiento no participa en la elaboración prevista en el art. 271.1.b) RP."
+   },
+   {
+    "texto": "Las elabora el Consejo de Dirección y las aprueba el Juez de Vigilancia.",
+    "fallo": "Acierta quién las elabora, pero la aprobación es administrativa y no judicial."
+   }
+  ],
+  "explicacion": "Es una función en dos pasos: el **Consejo de Dirección elabora** las normas de régimen interior y el **Centro Directivo las aprueba** (art. 271.1.b RP)."
+ },
+ {
+  "tema": 45,
+  "ley": "RP",
+  "art": "15",
+  "prueba": "a) Datos identificativos del detenido. b) Delito imputado. c) Que se halla a disposición judicial. d) Hora y día de vencimiento del plazo máximo de detención.",
+  "enunciado": "Según el artículo 15.2 del Reglamento Penitenciario, cuando la orden de detención proceda de la Policía Judicial deberán constar expresamente en ella varios extremos. Entre ellos NO figura:",
+  "opciones": [
+   {
+    "texto": "La identificación de las diligencias de investigación."
+   },
+   {
+    "texto": "El delito imputado.",
+    "fallo": "Sí figura: es la letra b) del art. 15.2 RP."
+   },
+   {
+    "texto": "Que el detenido se halla a disposición judicial.",
+    "fallo": "Sí figura: es la letra c) del art. 15.2 RP."
+   },
+   {
+    "texto": "La hora y el día de vencimiento del plazo máximo de detención.",
+    "fallo": "Sí figura: es la letra d) del art. 15.2 RP."
+   }
+  ],
+  "explicacion": "Los datos de las **diligencias de investigación** se exigen cuando la detención la acuerda el **Ministerio Fiscal** (art. 15.3 RP). En la orden de la Policía Judicial, si falta alguno de sus cuatro extremos, puede denegarse motivadamente el ingreso."
+ },
+ {
+  "tema": 45,
+  "ley": "RP",
+  "art": "20",
+  "prueba": "La estancia de preventivos o penados en el departamento de ingresos será, como máximo, de cinco días y sólo podrá prolongarse por motivos de orden sanitario o para preservar su seguridad.",
+  "enunciado": "De acuerdo con el artículo 20.3 del Reglamento Penitenciario, salvo prolongación por motivos sanitarios o de seguridad del interno, la estancia de preventivos o penados en el departamento de ingresos será, como máximo, de:",
+  "opciones": [
+   {
+    "texto": "Cinco días."
+   },
+   {
+    "texto": "Tres días.",
+    "fallo": "Tres días equivalen a las setenta y dos horas para recibir la documentación del ingreso (arts. 16 y 23 RP), no a este límite."
+   },
+   {
+    "texto": "Siete días.",
+    "fallo": "El art. 20.3 RP fija un máximo inferior a la semana; siete días es el tope de cada permiso ordinario (art. 154 RP)."
+   },
+   {
+    "texto": "Diez días.",
+    "fallo": "El art. 20.3 RP no permite llegar a diez días como regla general."
+   }
+  ],
+  "explicacion": "La estancia en ingresos dura **como máximo cinco días**. Solo se prolonga por razones **sanitarias** o para **preservar la seguridad** del interno, y de ello se da cuenta al Juez de Vigilancia."
+ },
+ {
+  "tema": 45,
+  "ley": "RP",
+  "art": "22",
+  "prueba": "el funcionario encargado de la Oficina de Régimen procederá a realizar una completa revisión del expediente personal del interno, a fin de comprobar que procede su libertad por no estar sujeto a otras responsabilidades",
+  "enunciado": "Según el artículo 22.3 del Reglamento Penitenciario, antes de que el Director extienda la orden de libertad de un detenido o preso, ¿quién revisará por completo su expediente personal para comprobar que no está sujeto a otras responsabilidades?",
+  "opciones": [
+   {
+    "texto": "El funcionario encargado de la Oficina de Régimen."
+   },
+   {
+    "texto": "El funcionario encargado de Ingresos y Salidas.",
+    "fallo": "Esa unidad atiende la salida material del interno y sus pertenencias (art. 319 del Reglamento de 1981), no revisa el expediente."
+   },
+   {
+    "texto": "El Jefe de Servicios que esté de guardia.",
+    "fallo": "El Jefe de Servicios recibe la orden escrita del Director para que se cumplimente (art. 22.2 RP), en un momento posterior."
+   },
+   {
+    "texto": "El Jurista del Equipo Técnico del centro.",
+    "fallo": "El art. 22.3 RP no asigna esta comprobación a un miembro del Equipo Técnico."
+   }
+  ],
+  "explicacion": "Primero la **Oficina de Régimen** revisa el expediente; después el Director da la orden escrita al Jefe de Servicios, y por último se identifica a quien va a salir cotejando sus huellas (art. 22 RP)."
+ },
+ {
+  "tema": 45,
+  "ley": "RP81",
+  "art": "334",
+  "prueba": "Oficina de Equipos de Observación y Tratamiento, en la que se formalizarán los informes y protocolos de los internos, así como toda actividad burocrática derivada de los mismos.",
+  "enunciado": "Según el artículo 334 del Reglamento Penitenciario de 1981, los informes y protocolos de los internos se formalizan en la Oficina de:",
+  "opciones": [
+   {
+    "texto": "Equipos de Observación y Tratamiento."
+   },
+   {
+    "texto": "Régimen.",
+    "fallo": "La Oficina de Régimen lleva los expedientes personales y de libertad condicional, no los protocolos (art. 334.2.ª)."
+   },
+   {
+    "texto": "Dirección.",
+    "fallo": "La Oficina de Dirección tramita lo referente a los funcionarios, las autoridades y los libros de servicio (art. 334.1.ª)."
+   },
+   {
+    "texto": "Servicio Interior.",
+    "fallo": "La Oficina de Servicio Interior redacta los partes reglamentarios al Director (art. 334.5.ª)."
+   }
+  ],
+  "explicacion": "No hay que confundir dos carpetas: el **expediente personal** se lleva en la **Oficina de Régimen** y el **protocolo**, en la de los **Equipos de Observación y Tratamiento** (art. 334 del Reglamento de 1981)."
+ },
+ {
+  "tema": 45,
+  "ley": "RP81",
+  "art": "343",
+  "prueba": "en la hoja de la portada se extenderá una diligencia de apertura suscrita por el Subdirector y visada por el Director",
+  "enunciado": "Conforme al artículo 343 del Reglamento Penitenciario de 1981, los libros oficiales estarán encuadernados y foliados, y llevarán en la portada una diligencia de apertura:",
+  "opciones": [
+   {
+    "texto": "Suscrita por el Subdirector y visada por el Director."
+   },
+   {
+    "texto": "Suscrita por el Director y visada por el Centro Directivo.",
+    "fallo": "El art. 343 no hace intervenir al Centro Directivo en la apertura de los libros."
+   },
+   {
+    "texto": "Suscrita por el Administrador y visada por el Director.",
+    "fallo": "El visado es correcto, pero el art. 343 no encarga la firma al Administrador."
+   },
+   {
+    "texto": "Suscrita por el Jefe de Oficina y visada por el Subdirector.",
+    "fallo": "El Subdirector suscribe, no visa, y el art. 343 no menciona al Jefe de Oficina."
+   }
+  ],
+  "explicacion": "La diligencia de **apertura** la **suscribe el Subdirector** y la **visa el Director**. Al terminar el libro, tras la última anotación, se consigna la diligencia de cierre."
+ },
+ {
+  "tema": 46,
+  "ley": "RP",
+  "art": "50",
+  "prueba": "El número de paquetes que pueden recibir los internos es de dos al mes, salvo en los Establecimientos o departamentos de régimen cerrado, que será de uno al mes.",
+  "enunciado": "Un interno de un departamento de régimen cerrado ya ha recibido este mes un paquete de tres kilogramos. Su hermana intenta entregar otro de dos kilogramos. A la vista del artículo 50 del Reglamento Penitenciario, el segundo paquete:",
+  "opciones": [
+   {
+    "texto": "No se admitirá, por haber recibido ya el único paquete mensual que le corresponde."
+   },
+   {
+    "texto": "Se admitirá, por no superar entre ambos los cinco kilogramos de peso máximo.",
+    "fallo": "El límite de cinco kilogramos es por paquete; aquí falla el número de paquetes (art. 50.5 RP)."
+   },
+   {
+    "texto": "Se admitirá, por tener derecho todos los internos a dos paquetes al mes.",
+    "fallo": "Los dos paquetes son la regla general, de la que se exceptúa el régimen cerrado (art. 50.5 RP)."
+   },
+   {
+    "texto": "No se admitirá, por necesitar en régimen cerrado la autorización del Juez de Vigilancia.",
+    "fallo": "El art. 50 RP no exige autorización judicial para los paquetes; en régimen cerrado solo reduce su número."
+   }
+  ],
+  "explicacion": "Regla general: **dos paquetes al mes**. En **régimen cerrado**, **uno al mes**. Cada paquete pesa como máximo cinco kilogramos, sin contar libros, publicaciones ni ropa (art. 50.5 RP)."
+ },
+ {
+  "tema": 46,
+  "ley": "RP",
+  "art": "45",
+  "prueba": "visitas de convivencia a los internos con su cónyuge o persona ligada por semejante relación de afectividad e hijos que no superen los diez años de edad. Estas comunicaciones, que serán compatibles con las previstas en el artículo 42 y en los apartados 4 y 5 de este artículo, se celebrarán en locales o recintos adecuados y su duración máxima será de seis horas.",
+  "enunciado": "Según el artículo 45.6 del Reglamento Penitenciario, se concederán visitas de convivencia con el cónyuge o pareja y con los hijos que no superen:",
+  "opciones": [
+   {
+    "texto": "Los diez años de edad, y durarán seis horas como máximo."
+   },
+   {
+    "texto": "Los diez años de edad, y durarán tres horas como máximo.",
+    "fallo": "Tres horas es el máximo de las comunicaciones íntimas y familiares (arts. 45.4 y 45.5 RP)."
+   },
+   {
+    "texto": "Los doce años de edad, y durarán seis horas como máximo.",
+    "fallo": "La duración es correcta, pero el art. 45.6 RP fija una edad inferior para los hijos."
+   },
+   {
+    "texto": "Los tres años de edad, y durarán tres horas como máximo.",
+    "fallo": "Los tres años son la edad para que los hijos permanezcan con la madre en el centro (art. 17 RP)."
+   }
+  ],
+  "explicacion": "Las **visitas de convivencia** duran **hasta seis horas** y alcanzan a hijos de **hasta diez años**. Son compatibles con las comunicaciones orales, las íntimas y las familiares."
+ },
+ {
+  "tema": 46,
+  "ley": "RP",
+  "art": "68",
+  "prueba": "Si el resultado del cacheo con desnudo integral fuese infructuoso y persistiese la sospecha, se podrá solicitar por el Director a la Autoridad judicial competente la autorización para la aplicación de otros medios de control adecuados.",
+  "enunciado": "Un cacheo con desnudo integral no da resultado, pero persiste la sospecha de que el interno oculta un objeto peligroso. Según el artículo 68.4 del Reglamento Penitenciario, la autorización para aplicar otros medios de control adecuados se podrá solicitar:",
+  "opciones": [
+   {
+    "texto": "Por el Director a la autoridad judicial competente."
+   },
+   {
+    "texto": "Por el Jefe de Servicios al Director del centro.",
+    "fallo": "El Jefe de Servicios autoriza el cacheo con desnudo integral (art. 68.2 RP); este paso siguiente exige más garantías."
+   },
+   {
+    "texto": "Por el Jefe de Servicios a la autoridad judicial competente.",
+    "fallo": "El destinatario es correcto, pero el art. 68.4 RP encarga la solicitud al Director."
+   },
+   {
+    "texto": "Por el Director al Centro Directivo de la Administración.",
+    "fallo": "Acierta quién la pide, pero el art. 68.4 RP exige una autorización judicial, no administrativa."
+   }
+  ],
+  "explicacion": "Dos escalones: el **cacheo con desnudo integral** lo autoriza el **Jefe de Servicios**; si no da resultado y sigue la sospecha, **otros medios de control** requieren que el **Director** pida autorización a la **autoridad judicial**."
+ },
+ {
+  "tema": 46,
+  "ley": "RP81",
+  "art": "319",
+  "prueba": "Recoger a los ingresados el dinero, alhajas y valores, y custodiarlos hasta que haga su entrega al Administrador, facilitando a los internos el recibo provisional que será canjeado por el definitivo que extienda éste.",
+  "enunciado": "Señale la opción INCORRECTA. Según el artículo 319 del Reglamento Penitenciario de 1981, son obligaciones del funcionario encargado de la Unidad de Ingresos y Salidas:",
+  "opciones": [
+   {
+    "texto": "Custodiar el dinero de los ingresados hasta su puesta en libertad."
+   },
+   {
+    "texto": "Entregar a quien ingrese la cartilla o folleto informativo general.",
+    "fallo": "Es una obligación cierta: figura en la letra k) del art. 319.2."
+   },
+   {
+    "texto": "Acompañar a los que ingresen hasta que se haga cargo de ellos otro funcionario.",
+    "fallo": "Es una obligación cierta: figura en la letra h) del art. 319.2."
+   },
+   {
+    "texto": "Recoger y custodiar las ropas y maletas cuya posesión no se autorice.",
+    "fallo": "Es una obligación cierta: figura en la letra d) del art. 319.2."
+   }
+  ],
+  "explicacion": "El encargado recoge el dinero y da un **recibo provisional**, pero solo lo custodia **hasta entregarlo al Administrador**, que extiende el recibo definitivo. No lo guarda hasta la libertad del interno."
+ },
+ {
+  "tema": 47,
+  "ley": "OINT",
+  "art": "vigésimo segundo",
+  "prueba": "en relación con los contratos cuya cuantía sea igual o inferior a 120.000 euros, salvo los que tengan por objeto las tecnologías de la información y comunicaciones y los de obras por importe superior al del contrato menor",
+  "enunciado": "Según el apartado vigésimo segundo de la Orden INT/985/2005, las personas titulares de las Direcciones de centros penitenciarios ejercen por delegación competencias de contratación, con las excepciones previstas para obras y tecnologías, en contratos de cuantía igual o inferior a:",
+  "opciones": [
+   {
+    "texto": "120.000 euros."
+   },
+   {
+    "texto": "15.000 euros.",
+    "fallo": "Es el límite para aprobar compromisos de gasto como delegados de la Entidad Trabajo Penitenciario y Formación para el Empleo (punto 8.1)."
+   },
+   {
+    "texto": "300.500 euros.",
+    "fallo": "Es el límite que la misma Orden usa para otros órganos, como la Secretaría General Técnica (apartado séptimo)."
+   },
+   {
+    "texto": "500.000 euros.",
+    "fallo": "Es un límite previsto en la Orden para la Dirección General de Protección Civil y Emergencias (apartado undécimo)."
+   }
+  ],
+  "explicacion": "La delegación en las **Direcciones de los centros** llega en contratación hasta **120.000 euros**. Quedan fuera los contratos de tecnologías de la información y las obras que superen el importe del contrato menor."
+ },
+ {
+  "tema": 47,
+  "ley": "RP",
+  "art": "293",
+  "prueba": "Todo acto o decisión económico-administrativa de un Establecimiento penitenciario deberá estar propuesto por el Administrador y autorizado por el Director del centro",
+  "enunciado": "Salvo que se establezca expresamente otro procedimiento, el artículo 293.2 del Reglamento Penitenciario dispone que todo acto o decisión económico-administrativa del establecimiento deberá estar:",
+  "opciones": [
+   {
+    "texto": "Propuesto por el Administrador y autorizado por el Director."
+   },
+   {
+    "texto": "Propuesto por el Director y autorizado por el Centro Directivo.",
+    "fallo": "El art. 293.2 RP resuelve el trámite dentro del centro, sin intervención general del Centro Directivo."
+   },
+   {
+    "texto": "Propuesto por el Administrador y autorizado por la Junta Económico-Administrativa.",
+    "fallo": "La Junta Económico-Administrativa supervisa la gestión (art. 279 RP), pero no autoriza cada acto."
+   },
+   {
+    "texto": "Propuesto por la Junta Económico-Administrativa y autorizado por el Director.",
+    "fallo": "Acierta quién autoriza, pero la propuesta corresponde a un órgano unipersonal, el Administrador."
+   }
+  ],
+  "explicacion": "El reparto es sencillo: el **Administrador propone** y el **Director autoriza**. Los servicios administrativos dependen directamente del Administrador (art. 293.1 RP)."
+ },
+ {
+  "tema": 47,
+  "ley": "RP",
+  "art": "300",
+  "prueba": "Cuando la gestión de los servicios de economato o cafetería se realice por el Organismo Autónomo Trabajo y Prestaciones Penitenciarias, éstos adoptarán la naturaleza de taller productivo. Los beneficios obtenidos corresponderán al citado organismo autónomo.",
+  "enunciado": "Según el artículo 300.2 del Reglamento Penitenciario, cuando el economato sea gestionado por el Organismo Autónomo Trabajo y Prestaciones Penitenciarias, los beneficios obtenidos corresponderán:",
+  "opciones": [
+   {
+    "texto": "Al propio organismo autónomo."
+   },
+   {
+    "texto": "Al Tesoro Público.",
+    "fallo": "Se ingresan en el Tesoro cuando gestiona la propia Administración o una empresa externa (art. 300.4 RP)."
+   },
+   {
+    "texto": "Al fondo de peculio de los internos.",
+    "fallo": "El fondo de peculio se forma con el dinero de los reclusos (art. 319 RP), no con beneficios del economato."
+   },
+   {
+    "texto": "Al presupuesto del centro penitenciario.",
+    "fallo": "El art. 300 RP no asigna los beneficios de forma directa al centro en ningún sistema de gestión."
+   }
+  ],
+  "explicacion": "El destino depende de quién gestiona. Con el **organismo autónomo**, el servicio es **taller productivo** y los beneficios son **suyos**; con la Administración o una empresa externa, van al Tesoro Público."
+ },
+ {
+  "tema": 47,
+  "ley": "RP",
+  "art": "301",
+  "prueba": "Queda prohibido a los internos el uso de dinero de curso legal, salvo en los Establecimientos de régimen abierto o en situaciones excepcionales debidamente autorizadas por el centro directivo.",
+  "enunciado": "El artículo 301.1 del Reglamento Penitenciario prohíbe a los internos el uso de dinero de curso legal, salvo en situaciones excepcionales debidamente autorizadas y en los establecimientos:",
+  "opciones": [
+   {
+    "texto": "De régimen abierto."
+   },
+   {
+    "texto": "De preventivos.",
+    "fallo": "La condición de preventivo no exceptúa de la prohibición del art. 301.1 RP."
+   },
+   {
+    "texto": "De régimen ordinario.",
+    "fallo": "En régimen ordinario se compra con tarjeta u otro sistema análogo; la excepción es otra (art. 301.1 RP)."
+   },
+   {
+    "texto": "De mujeres.",
+    "fallo": "El art. 301.1 RP atiende al régimen del establecimiento, no al sexo de los internos."
+   }
+  ],
+  "explicacion": "La regla es pagar con **tarjeta** o sistema análogo. El dinero de curso legal solo se admite en **régimen abierto** o en situaciones excepcionales autorizadas por el **Centro Directivo**."
+ },
+ {
+  "tema": 47,
+  "ley": "RP",
+  "art": "305",
+  "prueba": "gestionados por una empresa externa adjudicataria del servicio ningún interno podrá desempeñar servicios auxiliares o mecánicos en los mismos, salvo cuando la proposición económica de la empresa adjudicataria contenga expresamente la previsión de la contratación laboral común de internos",
+  "enunciado": "La cafetería de un centro la gestiona una empresa externa cuya proposición económica no previó contratar internos. Según el artículo 305.3 del Reglamento Penitenciario, ¿pueden los internos desempeñar en ella servicios auxiliares?",
+  "opciones": [
+   {
+    "texto": "No, ningún interno podrá desempeñarlos en ese supuesto."
+   },
+   {
+    "texto": "Sí, sin relación laboral y a cambio de recompensas.",
+    "fallo": "Es el régimen de la gestión por la propia Administración penitenciaria (art. 305.1 RP)."
+   },
+   {
+    "texto": "Sí, mediante relación laboral especial penitenciaria.",
+    "fallo": "Es el régimen de la gestión por el organismo autónomo como taller productivo (art. 305.2 RP)."
+   },
+   {
+    "texto": "No, salvo que lo autorice la Junta Económico-Administrativa.",
+    "fallo": "El art. 305.3 RP no prevé esa autorización: solo vale lo previsto en la proposición económica."
+   }
+  ],
+  "explicacion": "Con **empresa externa**, los internos solo pueden trabajar si la **proposición económica** previó expresamente su **contratación laboral común**. Si no lo hizo, no pueden prestar esos servicios."
+ },
+ {
+  "tema": 47,
+  "ley": "RP",
+  "art": "304",
+  "prueba": "En caso de necesidad, apreciada por la Dirección del centro, se podrá autorizar, previa solicitud del interno, la compra en el exterior a costa del recluso de algún producto autorizado no disponible en el economato.",
+  "enunciado": "Conforme al artículo 304 del Reglamento Penitenciario, la compra en el exterior de un producto autorizado no disponible en el economato podrá autorizarse, previa solicitud del interno, en caso de necesidad apreciada:",
+  "opciones": [
+   {
+    "texto": "Por la Dirección del centro, y a costa del interno."
+   },
+   {
+    "texto": "Por el Administrador, y con cargo a los beneficios del economato.",
+    "fallo": "El art. 304 RP no acude al Administrador ni financia la compra con beneficios del economato."
+   },
+   {
+    "texto": "Por la Junta de Tratamiento, y a costa del interno.",
+    "fallo": "El pago es correcto, pero la necesidad no la aprecia la Junta de Tratamiento (art. 304 RP)."
+   },
+   {
+    "texto": "Por la Dirección del centro, y con cargo a la Administración.",
+    "fallo": "Acierta el órgano, pero el art. 304 RP carga el coste al recluso."
+   }
+  ],
+  "explicacion": "Se exigen solicitud del interno, producto **autorizado** y no disponible en el economato, y necesidad apreciada por la **Dirección**. El coste lo asume siempre el **interno** (art. 304 RP)."
+ },
+ {
+  "tema": 47,
+  "ley": "RP",
+  "art": "311",
+  "prueba": "Si algún interno renunciase a su ración, quedará ésta en beneficio de los demás, no de persona determinada, sin que por tal renuncia se le deba indemnización alguna.",
+  "enunciado": "Un interno renuncia a su ración y pide que se entregue a un compañero concreto. De acuerdo con el artículo 311 del Reglamento Penitenciario, la ración:",
+  "opciones": [
+   {
+    "texto": "Quedará en beneficio de los demás, no de persona determinada."
+   },
+   {
+    "texto": "Se entregará al compañero designado, si este lo acepta.",
+    "fallo": "El art. 311 RP excluye que la renuncia beneficie a una persona determinada."
+   },
+   {
+    "texto": "Se descontará del gasto y se abonará al interno en su peculio.",
+    "fallo": "El art. 311 RP niega cualquier indemnización por la renuncia."
+   },
+   {
+    "texto": "Quedará en beneficio de los ingresados en enfermería.",
+    "fallo": "El art. 311 RP habla de los demás en general, sin preferencia por la enfermería."
+   }
+  ],
+  "explicacion": "La ración a la que se renuncia aprovecha **a los demás en general**. No puede cederse a una persona concreta ni genera **indemnización** para quien renuncia (art. 311 RP)."
+ },
+ {
+  "tema": 47,
+  "ley": "RP",
+  "art": "314",
+  "prueba": "No se fijarán plazos mínimos de duración para el utensilio, sino que los Directores de los centros penitenciarios deberán solicitar en cada caso la correspondiente autorización del centro directivo para dar de baja los efectos",
+  "enunciado": "Según el artículo 314 del Reglamento Penitenciario, para dar de baja el utensilio que quede inutilizado por el uso, los Directores de los centros penitenciarios deberán:",
+  "opciones": [
+   {
+    "texto": "Solicitar en cada caso la autorización del Centro Directivo."
+   },
+   {
+    "texto": "Esperar a que venza el plazo mínimo de duración fijado.",
+    "fallo": "La duración mínima se fija para prendas, calzado y equipo (art. 314.1 RP), no para el utensilio."
+   },
+   {
+    "texto": "Solicitar en cada caso el acuerdo del Consejo de Dirección.",
+    "fallo": "El art. 314.3 RP remite a una instancia superior al centro, no a un órgano colegiado propio."
+   },
+   {
+    "texto": "Comunicarlo a la Intervención al cierre de cada ejercicio.",
+    "fallo": "El art. 314 RP no prevé ese trámite para la baja del utensilio."
+   }
+  ],
+  "explicacion": "Hay que separar dos cosas: **prendas, calzado y equipo** tienen una duración mínima fijada; el **utensilio no**, y su baja necesita **autorización del Centro Directivo caso por caso**."
+ },
+ {
+  "tema": 47,
+  "ley": "RP",
+  "art": "322",
+  "prueba": "se le entregará en metálico, de su peculio, una cantidad prudencial para sus gastos. El resto le será remitido por el Administrador del Establecimiento de origen al de destino",
+  "enunciado": "Según el artículo 322.2 del Reglamento Penitenciario, ¿qué se hará con el peculio gestionado por la Administración penitenciaria cuando se traslada al interno a otro establecimiento?",
+  "opciones": [
+   {
+    "texto": "Se le dará una cantidad prudencial en metálico y el resto se remitirá al centro de destino."
+   },
+   {
+    "texto": "Se le entregará el saldo completo en metálico, previa liquidación firmada por el interno.",
+    "fallo": "La liquidación con entrega del saldo se hace al ser puesto en libertad (art. 322.1 RP), no en los traslados."
+   },
+   {
+    "texto": "Se remitirá el saldo completo al centro de destino, sin entregarle cantidad alguna en mano.",
+    "fallo": "El art. 322.2 RP sí prevé darle una cantidad prudencial para sus gastos."
+   },
+   {
+    "texto": "Se conservará el saldo en el centro de origen hasta que lo reclame el de destino.",
+    "fallo": "El art. 322.2 RP ordena al Administrador de origen remitirlo, sin esperar a que se reclame."
+   }
+  ],
+  "explicacion": "En el **traslado** el interno lleva en metálico una **cantidad prudencial** y el Administrador de origen **remite el resto** al de destino. La entrega de todo el saldo queda para la **libertad**."
+ },
+ {
+  "tema": 47,
+  "ley": "RP",
+  "art": "324",
+  "prueba": "Si los fondos de peculio son gestionados por la Administración penitenciaria, los intereses que genere la cuenta fondo de peculio se ingresarán en el Tesoro Público",
+  "enunciado": "Cuando el fondo de peculio es gestionado por la Administración penitenciaria, el artículo 324.2 del Reglamento Penitenciario establece que los intereses que genere la cuenta:",
+  "opciones": [
+   {
+    "texto": "Se ingresarán en el Tesoro Público."
+   },
+   {
+    "texto": "Se repartirán entre los internos según su saldo.",
+    "fallo": "Los intereses solo repercuten en cada interno cuando hay cuentas bancarias individuales (art. 324.1 RP)."
+   },
+   {
+    "texto": "Se destinarán a recompensas en metálico.",
+    "fallo": "Las recompensas en metálico no son el destino previsto en el art. 324 RP."
+   },
+   {
+    "texto": "Se abonarán al organismo autónomo de trabajo.",
+    "fallo": "Al organismo autónomo le corresponden los beneficios de los talleres que gestiona (art. 300.2 RP), no estos intereses."
+   }
+  ],
+  "explicacion": "Con **cuentas individuales** en una entidad financiera, los intereses y gastos son de cada interno. Con gestión por la **Administración**, los intereses van al **Tesoro Público**, para incorporarse después a su presupuesto."
+ },
+ {
+  "tema": 47,
+  "ley": "RP",
+  "art": "317",
+  "prueba": "cuando existan dudas acerca de la legítima procedencia del dinero u objetos de valor intervenidos y se pondrá en conocimiento de la autoridad competente la retención para que se resuelva lo procedente",
+  "enunciado": "Al ingresar, un interno autoriza a su primo para que se haga cargo de las joyas que se le han intervenido, pero hay dudas sobre su legítima procedencia. Según el artículo 317 del Reglamento Penitenciario, procede:",
+  "opciones": [
+   {
+    "texto": "Retenerlas y comunicarlo a la autoridad competente."
+   },
+   {
+    "texto": "Entregarlas al primo, si justifica su personalidad.",
+    "fallo": "Es la regla general de la norma 2.ª del art. 317 RP, que no se aplica si hay dudas sobre la procedencia."
+   },
+   {
+    "texto": "Enajenarlas e ingresar su importe en el peculio.",
+    "fallo": "El art. 317 RP no permite a la Administración vender los objetos de valor intervenidos."
+   },
+   {
+    "texto": "Devolverlas al interno para que acredite su origen.",
+    "fallo": "El interno no puede tener objetos de valor en su poder, salvo en régimen abierto (art. 317 RP)."
+   }
+  ],
+  "explicacion": "El interno puede autorizar a otra persona a recoger lo intervenido, pero esa entrega **no se hace si se duda de la legítima procedencia**: se retiene y se comunica a la **autoridad competente**."
+ },
+ {
+  "tema": 47,
+  "ley": "RP",
+  "art": "300",
+  "prueba": "a) La propia Administración penitenciaria. b) El Organismo Autónomo Trabajo y Prestaciones Penitenciarias, mediante la fórmula de taller productivo. c) Empresas externas adjudicatarias por contrato administrativo de servicios.",
+  "enunciado": "Según el artículo 300.1 del Reglamento Penitenciario, los servicios de economato, cocina y cafetería podrán ser gestionados por varios sujetos. Entre ellos NO se encuentran:",
+  "opciones": [
+   {
+    "texto": "Las asociaciones de internos, mediante convenio con el centro."
+   },
+   {
+    "texto": "Las empresas externas, por contrato administrativo de servicios.",
+    "fallo": "Sí se encuentran: es la letra c) del art. 300.1 RP."
+   },
+   {
+    "texto": "El Organismo Autónomo Trabajo y Prestaciones Penitenciarias.",
+    "fallo": "Sí se encuentra: es la letra b), con la fórmula de taller productivo."
+   },
+   {
+    "texto": "La propia Administración penitenciaria, de forma directa.",
+    "fallo": "Sí se encuentra: es la letra a) del art. 300.1 RP."
+   }
+  ],
+  "explicacion": "Solo hay **tres sistemas de gestión**: la propia **Administración**, el **organismo autónomo** como taller productivo y una **empresa externa** adjudicataria. El Reglamento no incluye a asociaciones de internos."
+ },
+ {
+  "tema": 48,
+  "prueba": "La razón variable produce la tasa más alta y estable.",
+  "enunciado": "Dentro del condicionamiento operante, ¿qué programa de refuerzo intermitente produce la tasa de respuesta más alta y estable?",
+  "opciones": [
+   {
+    "texto": "El de razón variable."
+   },
+   {
+    "texto": "El de razón fija.",
+    "fallo": "También depende del número de respuestas, pero ese número es constante y su tasa es menos estable."
+   },
+   {
+    "texto": "El de intervalo variable.",
+    "fallo": "Depende del tiempo transcurrido desde el último refuerzo, no del número de respuestas."
+   },
+   {
+    "texto": "El de intervalo fijo.",
+    "fallo": "Depende de un tiempo constante desde el último refuerzo y no logra la tasa más alta."
+   }
+  ],
+  "explicacion": "En los programas de **razón** cuenta el número de respuestas y en los de **intervalo**, el tiempo. Cuando ese número cambia de forma imprevisible (**razón variable**), la tasa es la más alta y estable."
+ },
+ {
+  "tema": 48,
+  "prueba": "Para crear conductas nuevas se usan el **moldeamiento** (reforzar aproximaciones sucesivas)",
+  "enunciado": "En un taller, a un interno que nunca ha hablado en público se le refuerza primero por levantar la mano, después por decir una frase y, por último, por exponer una idea completa. ¿Qué técnica operante se está aplicando?",
+  "opciones": [
+   {
+    "texto": "Moldeamiento."
+   },
+   {
+    "texto": "Modelado.",
+    "fallo": "El modelado consiste en aprender observando a otra persona (Bandura), y aquí no hay ningún modelo."
+   },
+   {
+    "texto": "Extinción.",
+    "fallo": "La extinción retira el refuerzo que mantenía una conducta; aquí se refuerza cada avance."
+   },
+   {
+    "texto": "Economía de fichas.",
+    "fallo": "La economía de fichas usa refuerzos canjeables, que el caso no menciona."
+   }
+  ],
+  "explicacion": "El **moldeamiento** crea una conducta nueva reforzando **aproximaciones sucesivas** a la conducta final. No debe confundirse con el **modelado**, que se basa en la observación de un modelo."
+ },
+ {
+  "tema": 48,
+  "prueba": "**Extinción**: deja de darse el refuerzo que mantenía la conducta.",
+  "enunciado": "Un interno golpea la puerta de la celda porque así consigue que le den conversación. El personal, sin sancionarlo ni retirarle nada más, deja de prestarle esa atención y los golpes acaban desapareciendo. Según el condicionamiento operante, se ha producido:",
+  "opciones": [
+   {
+    "texto": "Una extinción."
+   },
+   {
+    "texto": "Un castigo positivo.",
+    "fallo": "El castigo positivo presenta un estímulo aversivo, y al interno no se le ha aplicado ninguno."
+   },
+   {
+    "texto": "Un refuerzo negativo.",
+    "fallo": "El refuerzo negativo aumenta la conducta al retirar algo aversivo; aquí la conducta disminuye."
+   },
+   {
+    "texto": "Un condicionamiento hacia atrás.",
+    "fallo": "Es una modalidad del condicionamiento clásico en la que el estímulo incondicionado precede al condicionado."
+   }
+  ],
+  "explicacion": "La atención era el refuerzo que mantenía los golpes. Al **dejar de darse ese refuerzo**, la conducta decae: es la **extinción** operante. En el castigo se añade algo aversivo o se retira algo agradable tras la conducta."
+ },
+ {
+  "tema": 48,
+  "prueba": "Son rápidos y baratos, pero admiten el engaño, la **deseabilidad social** y la aquiescencia.",
+  "enunciado": "Señale la afirmación INCORRECTA sobre los autoinformes como técnica de evaluación de la conducta:",
+  "opciones": [
+   {
+    "texto": "Tienen como principal ventaja que controlan la deseabilidad social."
+   },
+   {
+    "texto": "Recogen lo que la persona dice de sí misma.",
+    "fallo": "Es correcta: esa es la definición de autoinforme."
+   },
+   {
+    "texto": "Incluyen entrevistas, cuestionarios, inventarios y escalas.",
+    "fallo": "Es correcta: son los instrumentos habituales de esta técnica."
+   },
+   {
+    "texto": "Resultan rápidos y baratos en comparación con otras técnicas.",
+    "fallo": "Es correcta: la rapidez y el bajo coste son sus principales ventajas."
+   }
+  ],
+  "explicacion": "El autoinforme depende de la sinceridad de la persona, por lo que está expuesto al **engaño**, a la **deseabilidad social** y a la **aquiescencia**. Por eso conviene contrastarlo con otras fuentes."
+ },
+ {
+  "tema": 48,
+  "prueba": "**actividad electrodérmica**, sudoración de la piel",
+  "enunciado": "Entre los registros psicofisiológicos, el que mide la sudoración de la piel se denomina:",
+  "opciones": [
+   {
+    "texto": "Actividad electrodérmica."
+   },
+   {
+    "texto": "Electrooculograma.",
+    "fallo": "El electrooculograma (EOG) registra los movimientos oculares."
+   },
+   {
+    "texto": "Electroencefalograma.",
+    "fallo": "El electroencefalograma (EEG) registra la actividad del cerebro."
+   },
+   {
+    "texto": "Electromiograma.",
+    "fallo": "El electromiograma (EMG) registra la actividad de los músculos."
+   }
+  ],
+  "explicacion": "La **actividad electrodérmica** refleja la **sudoración de la piel**. Conviene asociar cada registro con su órgano: EMG, músculos; ECG, corazón; EEG, cerebro; EOG, ojos."
+ },
+ {
+  "tema": 49,
+  "prueba": "observó una **curva en forma de U**: la adhesión a las normas convencionales es mayor al principio y al final de la condena, y menor en la fase intermedia",
+  "enunciado": "Según la curva en forma de U descrita por Wheeler (1961), la adhesión del interno a las normas convencionales es menor:",
+  "opciones": [
+   {
+    "texto": "En la fase intermedia de la condena."
+   },
+   {
+    "texto": "En la fase inicial de la condena.",
+    "fallo": "Al principio la adhesión es alta, porque el interno aún conserva las normas del exterior."
+   },
+   {
+    "texto": "En la fase final de la condena.",
+    "fallo": "Al final la adhesión vuelve a subir, ante la proximidad de la libertad."
+   },
+   {
+    "texto": "Por igual en toda la condena.",
+    "fallo": "La forma de U indica justamente que la adhesión varía según el momento de la condena."
+   }
+  ],
+  "explicacion": "La U representa la **adhesión a las normas convencionales**: alta al ingresar, **baja en la fase intermedia** y alta de nuevo cerca de la salida. Matiza la idea de una prisionización siempre creciente."
+ },
+ {
+  "tema": 49,
+  "prueba": "**Importación** (Irwin y Cressey, 1962): los internos traen de fuera sus valores y pautas.",
+  "enunciado": "La explicación según la cual la subcultura carcelaria procede de los valores y pautas que los internos traen de fuera de la prisión se conoce como modelo de:",
+  "opciones": [
+   {
+    "texto": "Importación, de Irwin y Cressey."
+   },
+   {
+    "texto": "Privación, de Gresham Sykes.",
+    "fallo": "El modelo de privación sostiene lo contrario: la subcultura nace dentro, como respuesta a las carencias del encierro."
+   },
+   {
+    "texto": "Prisionización, de Donald Clemmer.",
+    "fallo": "La prisionización es la asimilación de la cultura de la prisión, no una explicación de su origen exterior."
+   },
+   {
+    "texto": "Institución total, de Erving Goffman.",
+    "fallo": "La institución total describe un tipo de lugar de residencia y trabajo, no el origen de la subcultura."
+   }
+  ],
+  "explicacion": "Hay dos explicaciones clásicas: la **privación** (Sykes) sitúa el origen **dentro** de la prisión y la **importación** (Irwin y Cressey), **fuera**. Los modelos actuales integran ambas."
+ },
+ {
+  "tema": 49,
+  "prueba": "La **densidad** es objetiva: personas por espacio disponible. El **hacinamiento** es la experiencia subjetiva de falta de espacio y control.",
+  "enunciado": "Dos internos comparten celda en idénticas condiciones. Uno vive la situación con agobio por falta de espacio y de control; el otro, no. Desde la distinción entre densidad y hacinamiento, puede afirmarse que:",
+  "opciones": [
+   {
+    "texto": "La densidad es la misma, pero solo el primero experimenta hacinamiento."
+   },
+   {
+    "texto": "El hacinamiento es el mismo, pero solo el primero experimenta densidad.",
+    "fallo": "Invierte los conceptos: la densidad es objetiva y no depende de cómo se viva."
+   },
+   {
+    "texto": "La densidad y el hacinamiento son los mismos para los dos internos.",
+    "fallo": "El hacinamiento es subjetivo, así que puede variar entre personas en igual espacio."
+   },
+   {
+    "texto": "No hay hacinamiento, porque este exige que ambos lo perciban a la vez.",
+    "fallo": "El hacinamiento es una experiencia de cada persona y no requiere que otras la compartan."
+   }
+  ],
+  "explicacion": "La **densidad** es un dato **objetivo**: personas por espacio disponible. El **hacinamiento** es la **vivencia subjetiva** de falta de espacio y control, y puede cambiar de una persona a otra."
+ },
+ {
+  "tema": 49,
+  "prueba": "**Conversión**: asume la visión del personal y representa el papel de interno perfecto.",
+  "enunciado": "Un interno ha hecho suya la visión del personal sobre él y se comporta en todo momento como el interno perfecto. Según las formas de adaptación descritas por Goffman, se trata de:",
+  "opciones": [
+   {
+    "texto": "Conversión."
+   },
+   {
+    "texto": "Colonización.",
+    "fallo": "En la colonización el interno hace de la institución su mundo y busca vivir bien en ella, sin asumir la visión del personal."
+   },
+   {
+    "texto": "Regresión situacional.",
+    "fallo": "En la regresión situacional o retirada, el interno se desentiende de lo que le rodea."
+   },
+   {
+    "texto": "Intransigencia.",
+    "fallo": "En la intransigencia o rechazo, el interno se enfrenta a la institución y no colabora."
+   }
+  ],
+  "explicacion": "La clave de la **conversión** es **asumir el punto de vista del personal** y representar al interno perfecto. En la colonización hay acomodo e interés propio, pero no esa identificación."
+ },
+ {
+  "tema": 49,
+  "prueba": "La favorecen la condena larga, la personalidad inestable, la falta de relaciones con el exterior y la integración en grupos de internos.",
+  "enunciado": "Entre los factores que favorecen la prisionización NO se encuentra:",
+  "opciones": [
+   {
+    "texto": "El mantenimiento de relaciones con el exterior."
+   },
+   {
+    "texto": "La larga duración de la condena.",
+    "fallo": "Sí la favorece: cuanto más larga es la condena, mayor es la exposición a la cultura de la prisión."
+   },
+   {
+    "texto": "La personalidad inestable del interno.",
+    "fallo": "Sí la favorece: figura entre los factores señalados al estudiar el concepto de Clemmer."
+   },
+   {
+    "texto": "La integración en grupos de internos.",
+    "fallo": "Sí la favorece: el grupo transmite los hábitos y normas de la subcultura carcelaria."
+   }
+  ],
+  "explicacion": "Lo que favorece la prisionización es la **falta** de relaciones con el exterior. **Mantenerlas** actúa en sentido contrario, igual que los permisos o el régimen abierto."
+ },
+ {
+  "tema": 50,
+  "prueba": "**Banco de niebla**: reconocer la parte de verdad de una crítica sin cambiar de posición.",
+  "enunciado": "Un interno reprocha a un funcionario: «Eres demasiado estricto con los horarios». Este responde con calma: «Es verdad que soy estricto con los horarios», y mantiene su decisión. ¿Qué técnica asertiva ha empleado?",
+  "opciones": [
+   {
+    "texto": "Banco de niebla."
+   },
+   {
+    "texto": "Disco rayado.",
+    "fallo": "El disco rayado consiste en repetir la petición o la negativa, y aquí no se repite nada."
+   },
+   {
+    "texto": "Interrogación negativa.",
+    "fallo": "La interrogación negativa pide a la otra persona que concrete la crítica; el funcionario no pregunta."
+   },
+   {
+    "texto": "Aplazamiento.",
+    "fallo": "El aplazamiento pospone la respuesta, mientras que el funcionario contesta en el momento."
+   }
+  ],
+  "explicacion": "En el **banco de niebla** se **reconoce la parte de verdad** de la crítica **sin cambiar de posición**. Así se evita la discusión sin ceder ni atacar."
+ },
+ {
+  "tema": 50,
+  "prueba": "**Tolerancia**: hace falta más cantidad para el mismo efecto. Tras la abstinencia disminuye, y aumenta el riesgo de sobredosis al volver a consumir.",
+  "enunciado": "Tras meses de abstinencia en prisión, una persona exconsumidora de heroína sale en libertad. El riesgo de sobredosis si vuelve a consumir la dosis que tomaba antes aumenta porque:",
+  "opciones": [
+   {
+    "texto": "Su tolerancia ha disminuido."
+   },
+   {
+    "texto": "Su tolerancia ha aumentado.",
+    "fallo": "Con mayor tolerancia haría falta más cantidad para el mismo efecto, y el riesgo de esa dosis sería menor."
+   },
+   {
+    "texto": "Su dependencia física ha aumentado.",
+    "fallo": "La dependencia física se expresa en el síndrome de abstinencia y no explica este riesgo tras meses sin consumir."
+   },
+   {
+    "texto": "Su deseo de consumir ha desaparecido.",
+    "fallo": "El deseo intenso de consumir (craving) puede empujar a la recaída, pero su ausencia no aumentaría el riesgo de sobredosis."
+   }
+  ],
+  "explicacion": "La **tolerancia** baja con la abstinencia: la dosis que antes se soportaba puede resultar excesiva. Por eso la vuelta al consumo tras un periodo en prisión es un momento de **alto riesgo de sobredosis**."
+ },
+ {
+  "tema": 50,
+  "prueba": "**Marlatt** desarrolló la **prevención de recaídas**.",
+  "enunciado": "En el tratamiento de la conducta adictiva, la prevención de recaídas fue desarrollada por:",
+  "opciones": [
+   {
+    "texto": "Marlatt."
+   },
+   {
+    "texto": "Prochaska y DiClemente.",
+    "fallo": "Estos autores describieron las etapas del cambio, desde la precontemplación hasta la recaída."
+   },
+   {
+    "texto": "Ross, Fabiano y Garrido.",
+    "fallo": "A estos autores se debe el programa de pensamiento prosocial."
+   },
+   {
+    "texto": "Irwin y Cressey.",
+    "fallo": "Estos autores formularon el modelo de importación de la subcultura carcelaria."
+   }
+  ],
+  "explicacion": "Conviene separar dos aportaciones: las **etapas del cambio** son de **Prochaska y DiClemente** y la **prevención de recaídas**, de **Marlatt**."
+ },
+ {
+  "tema": 50,
+  "prueba": "**Ansiedad condicionada**: se conoce, pero la ansiedad la bloquea.",
+  "enunciado": "Una interna sabe perfectamente cómo pedir una entrevista a su educadora y lo hace bien cuando está tranquila, pero ante ella le sudan las manos, se le acelera el corazón y no consigue hablar. ¿Qué modelo explica mejor este déficit de habilidades sociales?",
+  "opciones": [
+   {
+    "texto": "El de ansiedad condicionada."
+   },
+   {
+    "texto": "El de déficit de habilidades.",
+    "fallo": "Ese modelo supone que la conducta no se ha aprendido, y la interna sí la domina."
+   },
+   {
+    "texto": "El de discriminación errónea.",
+    "fallo": "Ese modelo se refiere a no saber cuándo y cómo emplear la conducta, lo que aquí no sucede."
+   },
+   {
+    "texto": "El de evaluación cognitiva defectuosa.",
+    "fallo": "Ese modelo pone el origen en expectativas negativas o creencias irracionales, que el caso no describe."
+   }
+  ],
+  "explicacion": "La conducta **está aprendida**, pero la **ansiedad la bloquea** en la situación real: es el modelo de **ansiedad condicionada**. Si no la hubiera aprendido, se hablaría de déficit de habilidades."
+ },
+ {
+  "tema": 50,
+  "prueba": "Son **aprendidas**, específicas de cada situación y cultura, y pueden entrenarse.",
+  "enunciado": "Señale la afirmación INCORRECTA sobre las habilidades sociales:",
+  "opciones": [
+   {
+    "texto": "Mejoran poco con el entrenamiento, porque dependen de la cultura."
+   },
+   {
+    "texto": "Son específicas de cada situación y cultura.",
+    "fallo": "Es correcta: una misma conducta puede ser adecuada en un contexto y no en otro."
+   },
+   {
+    "texto": "Tienen componentes conductuales, cognitivos y fisiológicos.",
+    "fallo": "Es correcta: son los tres tipos de componentes que se distinguen en ellas."
+   },
+   {
+    "texto": "Incluyen la expresión de opiniones, deseos y derechos.",
+    "fallo": "Es correcta: Caballo incluye esa expresión en su definición de conducta socialmente habilidosa."
+   }
+  ],
+  "explicacion": "Las habilidades sociales **se aprenden** y, por tanto, **se pueden entrenar**. En esa idea se basan los programas de entrenamiento que se aplican en prisión."
+ }
+]

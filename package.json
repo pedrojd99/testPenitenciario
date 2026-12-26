@@ -1,18 +1,20 @@
 {
   "name": "iaiipp",
   "version": "1.0.0",
-  "description": "Preparación oposición Ayudantes Instituciones Penitenciarias — PWA + tutor IA + simulador entrevista personal",
+  "description": "Preparación oposición Ayudantes Instituciones Penitenciarias — exámenes oficiales, leyes vigentes y tutor",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "vercel dev",
     "deploy": "vercel deploy --prod",
-    "syntax-check": "node --check api/tutor.js && node --check api/tribunal.js && node --check api/subscribe.js"
+    "local": "node pruebas/servidor.mjs",
+    "test": "node --test pruebas/"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.39.0"
+    "@anthropic-ai/sdk": "^1.25.0"
   },
   "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4",
     "vercel": "^39.0.0"
   },
   "engines": {

@@ -1,0 +1,1477 @@
+[
+{
+ "tema": 10,
+ "ley": "LCSP",
+ "art": "15",
+ "prueba": "El derecho de explotación de los servicios implicará la transferencia al concesionario del riesgo operacional",
+ "enunciado": "Según el artículo 15.2 de la Ley 9/2017, de Contratos del Sector Público, en el contrato de concesión de servicios el derecho de explotación de los servicios implicará:",
+ "opciones": [
+  {
+   "texto": "La transferencia al concesionario del riesgo operacional."
+  },
+  {
+   "texto": "La asunción por la Administración del riesgo de demanda.",
+   "fallo": "El riesgo de demanda forma parte del riesgo operacional que se traslada al concesionario (art. 14.4), no a la Administración."
+  },
+  {
+   "texto": "La garantía de que se recuperarán las inversiones hechas.",
+   "fallo": "Es lo contrario: solo hay riesgo operacional cuando no está garantizada esa recuperación (art. 14.4)."
+  },
+  {
+   "texto": "La percepción de un precio, además de la explotación.",
+   "fallo": "El precio es posible, pero no necesario: la contrapartida puede ser únicamente el derecho a explotar los servicios (art. 15.1)."
+  }
+ ],
+ "explicacion": "Lo que distingue la concesión de servicios es la **transferencia del riesgo operacional** al concesionario. Ese riesgo abarca el de demanda, el de suministro o ambos, según el artículo 14.4."
+},
+{
+ "tema": 10,
+ "ley": "LCSP",
+ "art": "106",
+ "prueba": "que no podrá ser superior a un 3 por 100 del presupuesto base de licitación del contrato, excluido el Impuesto sobre el Valor Añadido",
+ "enunciado": "Según el artículo 106.2 de la Ley 9/2017, de Contratos del Sector Público, cuando excepcionalmente se exija garantía provisional en un contrato que no es acuerdo marco ni sistema dinámico de adquisición, su importe no podrá ser superior al:",
+ "opciones": [
+  {
+   "texto": "3 por 100 del presupuesto base de licitación, IVA excluido."
+  },
+  {
+   "texto": "5 por 100 del presupuesto base de licitación, IVA excluido.",
+   "fallo": "El 5 por 100 es el porcentaje de la garantía definitiva (art. 107.1), no el tope de la provisional."
+  },
+  {
+   "texto": "5 por 100 del precio final ofertado, IVA excluido.",
+   "fallo": "Esa es la regla de la garantía definitiva que constituye quien presenta la mejor oferta (art. 107.1)."
+  },
+  {
+   "texto": "3 por 100 del valor estimado del contrato.",
+   "fallo": "El valor estimado sirve de referencia en los acuerdos marco y sistemas dinámicos de adquisición, que el enunciado excluye (art. 106.2, tercer párrafo)."
+  }
+ ],
+ "explicacion": "La garantía provisional es excepcional y su tope es el **3 por 100 del presupuesto base de licitación**, sin IVA. La definitiva, en cambio, es del 5 por 100 del precio final ofertado."
+},
+{
+ "tema": 10,
+ "ley": "LCSP",
+ "art": "119",
+ "prueba": "que dispondrán de un plazo de cinco días para emitir los respectivos informes o cumplimentar los trámites correspondientes",
+ "enunciado": "Según el artículo 119.2 de la Ley 9/2017, de Contratos del Sector Público, en los expedientes de tramitación urgente, ¿de qué plazo disponen inicialmente los órganos que intervienen en la tramitación para emitir sus informes?",
+ "opciones": [
+  {
+   "texto": "Cinco días."
+  },
+  {
+   "texto": "Tres días.",
+   "fallo": "El artículo 119 no contempla un plazo de tres días para los informes: fija cinco, prorrogables hasta diez."
+  },
+  {
+   "texto": "Diez días.",
+   "fallo": "Diez días es el límite de la prórroga cuando la complejidad u otra causa justificada impide cumplir el plazo inicial (art. 119.2.a)."
+  },
+  {
+   "texto": "Quince días.",
+   "fallo": "Los quince días hábiles que menciona el artículo 119.2.b son el período de espera previo a la formalización, no el plazo de los informes."
+  }
+ ],
+ "explicacion": "En la tramitación urgente los informes se emiten en **cinco días**. Si la complejidad del expediente u otra causa justificada lo impide, el plazo queda prorrogado hasta diez días."
+},
+{
+ "tema": 10,
+ "ley": "LCSP",
+ "art": "153",
+ "prueba": "se le exigirá el importe del 3 por ciento del presupuesto base de licitación, IVA excluido, en concepto de penalidad",
+ "enunciado": "Un centro penitenciario adjudica un contrato de suministro, pero la empresa adjudicataria, por causas que le son imputables, no lo formaliza dentro del plazo. Según el artículo 153.4 de la Ley 9/2017, de Contratos del Sector Público, se le exigirá en concepto de penalidad:",
+ "opciones": [
+  {
+   "texto": "El 3 por ciento del presupuesto base de licitación, IVA excluido."
+  },
+  {
+   "texto": "El 5 por ciento del precio final ofertado, IVA excluido.",
+   "fallo": "Ese es el importe de la garantía definitiva (art. 107.1), contra la que se cobra en primer lugar la penalidad si ya está constituida."
+  },
+  {
+   "texto": "El 3 por ciento del precio de adjudicación, IVA excluido.",
+   "fallo": "El porcentaje es correcto, pero se calcula sobre el presupuesto base de licitación, no sobre el precio de adjudicación."
+  },
+  {
+   "texto": "El 10 por ciento del presupuesto base de licitación, IVA incluido.",
+   "fallo": "El artículo 153.4 fija el 3 por ciento y excluye el IVA; el 10 por 100 es el máximo de la garantía total en casos especiales (art. 107.2)."
+  }
+ ],
+ "explicacion": "La falta de formalización imputable al adjudicatario se penaliza con el **3 por ciento del presupuesto base de licitación**, sin IVA. El contrato se adjudica entonces al siguiente licitador clasificado."
+},
+{
+ "tema": 10,
+ "ley": "LCSP",
+ "art": "198",
+ "prueba": "Si la demora en el pago fuese superior a cuatro meses, el contratista podrá proceder, en su caso, a la suspensión del cumplimiento del contrato, debiendo comunicar a la Administración, con un mes de antelación, tal circunstancia",
+ "enunciado": "La empresa que presta el servicio de mantenimiento de un centro penitenciario dependiente de la Administración General del Estado acumula cinco meses de demora en el pago. Según el artículo 198 de la Ley 9/2017, de Contratos del Sector Público, podrá:",
+ "opciones": [
+  {
+   "texto": "Suspender el cumplimiento del contrato, comunicándolo con un mes de antelación."
+  },
+  {
+   "texto": "Suspender el cumplimiento del contrato, comunicándolo con quince días de antelación.",
+   "fallo": "La suspensión es posible, pero la comunicación previa ha de hacerse con un mes de antelación (art. 198.5)."
+  },
+  {
+   "texto": "Resolver el contrato y exigir el resarcimiento de los perjuicios que se le originen.",
+   "fallo": "La resolución por impago exige una demora superior a seis meses (art. 198.6) y aquí solo han pasado cinco."
+  },
+  {
+   "texto": "Suspender el cumplimiento del contrato de forma inmediata, sin comunicación previa.",
+   "fallo": "El artículo 198.5 obliga a comunicar la suspensión a la Administración con un mes de antelación."
+  }
+ ],
+ "explicacion": "Hay dos escalones: con demora **superior a cuatro meses** cabe suspender, avisando con un mes de antelación; con demora superior a seis meses cabe resolver el contrato y reclamar los perjuicios."
+},
+{
+ "tema": 10,
+ "ley": "LCSP",
+ "art": "212",
+ "prueba": "Los expedientes de resolución contractual deberán ser instruidos y resueltos en el plazo máximo de ocho meses",
+ "enunciado": "Según el artículo 212.8 de la Ley 9/2017, de Contratos del Sector Público, un expediente de resolución contractual tramitado por la Administración General del Estado deberá ser instruido y resuelto en el plazo máximo de:",
+ "opciones": [
+  {
+   "texto": "Ocho meses."
+  },
+  {
+   "texto": "Tres meses.",
+   "fallo": "Tres meses es el plazo general supletorio del artículo 21.3 de la Ley 39/2015; la Ley de Contratos fija aquí uno propio."
+  },
+  {
+   "texto": "Seis meses.",
+   "fallo": "Seis meses es la demora en el pago que permite al contratista resolver (art. 198.6), no la duración del expediente de resolución."
+  },
+  {
+   "texto": "Doce meses.",
+   "fallo": "El artículo 212.8 no llega al año: limita la instrucción y resolución del expediente a ocho meses."
+  }
+ ],
+ "explicacion": "La Ley de Contratos fija un plazo específico de **ocho meses** para instruir y resolver los expedientes de resolución contractual. No se aplica, por tanto, el supletorio de tres meses de la Ley 39/2015."
+},
+{
+ "tema": 10,
+ "ley": "LCSP",
+ "art": "214",
+ "prueba": "Que el cedente tenga ejecutado al menos un 20 por 100 del importe del contrato",
+ "enunciado": "Señale la respuesta INCORRECTA. Según el artículo 214.2 de la Ley 9/2017, de Contratos del Sector Público, para que el contratista pueda ceder a un tercero un contrato de servicios, los pliegos deberán exigir como mínimo:",
+ "opciones": [
+  {
+   "texto": "Que el cedente tenga ejecutado al menos un 50 por 100 del importe del contrato."
+  },
+  {
+   "texto": "Que el órgano de contratación autorice la cesión de forma previa y expresa.",
+   "fallo": "Es un requisito verdadero: figura en el artículo 214.2.a, con silencio positivo a los dos meses."
+  },
+  {
+   "texto": "Que la cesión se formalice entre adjudicatario y cesionario en escritura pública.",
+   "fallo": "Es un requisito verdadero: lo exige el artículo 214.2.d."
+  },
+  {
+   "texto": "Que el cesionario tenga capacidad para contratar y la solvencia que resulte exigible.",
+   "fallo": "Es un requisito verdadero: lo recoge el artículo 214.2.c, junto a no estar incurso en prohibición de contratar."
+  }
+ ],
+ "explicacion": "El cedente debe haber ejecutado al menos el **20 por 100** del importe del contrato, no la mitad. Ese requisito no se aplica si la cesión se produce estando el contratista en concurso."
+},
+{
+ "tema": 10,
+ "ley": "LCSP",
+ "art": "213",
+ "prueba": "Cuando el contrato se resuelva por incumplimiento culpable del contratista le será incautada la garantía y deberá, además, indemnizar a la Administración los daños y perjuicios ocasionados en lo que excedan del importe de la garantía incautada",
+ "enunciado": "Según el artículo 213.3 de la Ley 9/2017, de Contratos del Sector Público, cuando el contrato se resuelva por incumplimiento culpable del contratista:",
+ "opciones": [
+  {
+   "texto": "Se le incautará la garantía y deberá indemnizar los daños que excedan de su importe."
+  },
+  {
+   "texto": "Se le incautará la garantía, cuyo importe agotará toda su responsabilidad por daños.",
+   "fallo": "La incautación no limita la responsabilidad: responde además de los daños que excedan del importe de la garantía."
+  },
+  {
+   "texto": "Se le devolverá la garantía una vez abonados los daños y perjuicios ocasionados.",
+   "fallo": "En caso de incumplimiento culpable la garantía se incauta; no se devuelve a cambio de la indemnización."
+  },
+  {
+   "texto": "Se le exigirá una indemnización del 3 por ciento de la prestación dejada de realizar.",
+   "fallo": "Ese 3 por ciento lo cobra el contratista cuando la resolución se debe a la imposibilidad de ejecutar la prestación (art. 213.4)."
+  }
+ ],
+ "explicacion": "El incumplimiento culpable tiene doble efecto: **incautación de la garantía** e indemnización de los daños en lo que excedan de ella. Todo acuerdo de resolución debe pronunciarse sobre el destino de la garantía."
+},
+{
+ "tema": 10,
+ "ley": "LCSP",
+ "art": "152",
+ "prueba": "El desistimiento del procedimiento deberá estar fundado en una infracción no subsanable de las normas de preparación del contrato o de las reguladoras del procedimiento de adjudicación",
+ "enunciado": "Según el artículo 152.4 de la Ley 9/2017, de Contratos del Sector Público, el desistimiento del procedimiento de adjudicación por la Administración deberá estar fundado en:",
+ "opciones": [
+  {
+   "texto": "Una infracción no subsanable de las normas de preparación o de adjudicación."
+  },
+  {
+   "texto": "Razones de interés público debidamente justificadas en el expediente.",
+   "fallo": "Esas razones fundamentan la decisión de no adjudicar o no celebrar el contrato (art. 152.3), que es una figura distinta del desistimiento."
+  },
+  {
+   "texto": "El acuerdo entre el órgano de contratación y los licitadores admitidos.",
+   "fallo": "El desistimiento lo acuerda el órgano de contratación; no depende de la conformidad de los licitadores (art. 152.2)."
+  },
+  {
+   "texto": "Una infracción subsanable advertida antes de la apertura de las ofertas.",
+   "fallo": "La infracción debe ser precisamente no subsanable; si puede corregirse, no justifica desistir."
+  }
+ ],
+ "explicacion": "El **desistimiento** exige una infracción no subsanable y permite iniciar de inmediato otra licitación. La decisión de **no adjudicar** se basa en el interés público e impide licitar de nuevo mientras subsistan esas razones."
+},
+{
+ "tema": 10,
+ "ley": "LCSP",
+ "art": "44",
+ "prueba": "Contratos de obras cuyo valor estimado sea superior a tres millones de euros, y de suministro y servicios, que tenga un valor estimado superior a cien mil euros",
+ "enunciado": "Según el artículo 44.1.a) de la Ley 9/2017, de Contratos del Sector Público, son susceptibles de recurso especial los actos relativos a contratos cuyo valor estimado sea superior a:",
+ "opciones": [
+  {
+   "texto": "Tres millones de euros en obras y cien mil euros en servicios."
+  },
+  {
+   "texto": "Tres millones de euros en obras y quince mil euros en servicios.",
+   "fallo": "Quince mil euros es el umbral del contrato menor de suministro o servicios (art. 118.1), no el del recurso especial."
+  },
+  {
+   "texto": "Un millón de euros en obras y cien mil euros en servicios.",
+   "fallo": "El umbral de los servicios es correcto, pero en obras la ley exige más de tres millones de euros."
+  },
+  {
+   "texto": "Cinco millones de euros en obras y tres millones en servicios.",
+   "fallo": "Los tres millones de euros son el umbral de las obras y de las concesiones (art. 44.1), no el de los servicios."
+  }
+ ],
+ "explicacion": "El recurso especial procede en obras de más de **tres millones de euros** y en suministros y servicios de más de **cien mil euros** de valor estimado. Es potestativo y gratuito para los recurrentes."
+},
+{
+ "tema": 11,
+ "ley": "LVOL",
+ "art": "8",
+ "prueba": "Los menores de 16 años y mayores de 12 podrán llevar a cabo acciones de voluntariado si cuentan con la autorización expresa de sus progenitores, tutores o representantes legales",
+ "enunciado": "Una adolescente de 14 años quiere colaborar como voluntaria en una entidad de voluntariado. Según el artículo 8.2 de la Ley 45/2015, de Voluntariado:",
+ "opciones": [
+  {
+   "texto": "Podrá hacerlo con autorización expresa de sus progenitores, tutores o representantes."
+  },
+  {
+   "texto": "Podrá hacerlo por su sola voluntad, al haber cumplido ya los doce años de edad.",
+   "fallo": "Tener más de doce años permite ser voluntaria, pero no dispensa de la autorización expresa (art. 8.2.b)."
+  },
+  {
+   "texto": "No podrá hacerlo, porque la edad mínima para ser voluntario es de dieciséis años.",
+   "fallo": "A los dieciséis cambia el requisito (basta el consentimiento), pero la ley admite voluntarios mayores de doce años."
+  },
+  {
+   "texto": "Podrá hacerlo con autorización del Ministerio Fiscal, previa audiencia de la menor.",
+   "fallo": "La ley no atribuye esa autorización al Ministerio Fiscal, sino a progenitores, tutores o representantes legales."
+  }
+ ],
+ "explicacion": "Entre los 12 y los 16 años se exige **autorización expresa**, en la que se valorará si la actividad perjudica el desarrollo y la formación integral del menor. Entre los 16 y los 18 basta el consentimiento."
+},
+{
+ "tema": 11,
+ "ley": "LVOL",
+ "art": "12",
+ "prueba": "se dirimirán por vía arbitral de conformidad con lo dispuesto en la Ley 60/2003, de 23 de diciembre, de Arbitraje, si así se ha pactado en el acuerdo de incorporación y, en defecto de pacto, por la jurisdicción competente",
+ "enunciado": "Según el artículo 12.4 de la Ley 45/2015, de Voluntariado, los conflictos entre los voluntarios y las entidades de voluntariado en el ejercicio de las actividades propias de voluntariado se dirimirán:",
+ "opciones": [
+  {
+   "texto": "Por vía arbitral si así se ha pactado y, en defecto de pacto, por la jurisdicción competente."
+  },
+  {
+   "texto": "Por vía arbitral en todo caso, aunque no se haya previsto en el acuerdo de incorporación.",
+   "fallo": "El arbitraje exige pacto en el acuerdo de incorporación; sin él conoce la jurisdicción competente."
+  },
+  {
+   "texto": "Por la Administración que financie el programa y, en su defecto, por la vía arbitral.",
+   "fallo": "La ley no atribuye a la Administración financiadora la resolución de estos conflictos."
+  },
+  {
+   "texto": "Por los órganos de gobierno de la entidad, sin posibilidad de acudir a los tribunales.",
+   "fallo": "A falta de pacto arbitral, el artículo 12.4 remite expresamente a la jurisdicción competente."
+  }
+ ],
+ "explicacion": "El **arbitraje** solo opera si se ha pactado en el acuerdo de incorporación. **En defecto de pacto**, resuelve la jurisdicción competente conforme a las normas procesales."
+},
+{
+ "tema": 11,
+ "ley": "LVOL",
+ "art": "24",
+ "prueba": "En ella deberán constar, como mínimo, además de los datos personales e identificativos del voluntario y de la entidad de voluntariado, la fecha de incorporación a la entidad y la duración, descripción de las tareas realizadas o funciones asumidas y el lugar donde se ha llevado a cabo la actividad",
+ "enunciado": "Según el artículo 24.1 de la Ley 45/2015, de Voluntariado, entre los datos que como mínimo deben constar en la certificación que acredita la prestación de servicios voluntarios NO se encuentra:",
+ "opciones": [
+  {
+   "texto": "La valoración de las competencias adquiridas."
+  },
+  {
+   "texto": "El lugar donde se ha llevado a cabo la actividad.",
+   "fallo": "Sí es contenido mínimo: el artículo 24.1 lo cita de forma expresa al final de la enumeración."
+  },
+  {
+   "texto": "La fecha de incorporación a la entidad.",
+   "fallo": "Sí es contenido mínimo: el artículo 24.1 exige la fecha de incorporación y la duración."
+  },
+  {
+   "texto": "La descripción de las tareas realizadas.",
+   "fallo": "Sí es contenido mínimo: el artículo 24.1 pide describir las tareas realizadas o las funciones asumidas."
+  }
+ ],
+ "explicacion": "La certificación recoge datos objetivos: identidad, fecha de incorporación, duración, tareas y lugar. El **reconocimiento de competencias** va aparte y sigue su normativa general, según el artículo 24.2."
+},
+{
+ "tema": 11,
+ "ley": "LVOL",
+ "art": "14",
+ "prueba": "Las entidades de voluntariado responderán frente a terceros por los daños y perjuicios causados por los voluntarios que participen en sus programas, como consecuencia de la realización de actuaciones de voluntariado",
+ "enunciado": "Según el artículo 14.3 de la Ley 45/2015, de Voluntariado, ¿quién responde frente a terceros de los daños causados por los voluntarios al realizar actuaciones de voluntariado?",
+ "opciones": [
+  {
+   "texto": "La entidad de voluntariado en cuyos programas participen."
+  },
+  {
+   "texto": "La Administración pública que subvencione el programa.",
+   "fallo": "Conceder una subvención no convierte a la Administración en responsable: el artículo 14.3 señala a la entidad."
+  },
+  {
+   "texto": "El propio voluntario, de forma personal y exclusiva.",
+   "fallo": "La ley hace responsable frente al tercero perjudicado a la entidad, no al voluntario en exclusiva."
+  },
+  {
+   "texto": "La entidad, solo cuando el voluntario sea insolvente.",
+   "fallo": "El artículo 14.3 no condiciona la responsabilidad de la entidad a la insolvencia previa del voluntario."
+  }
+ ],
+ "explicacion": "Responde la **entidad de voluntariado**, de acuerdo con el Código Civil y demás normativa aplicable. El seguro de responsabilidad civil es potestativo, salvo que la normativa sectorial lo exija."
+},
+{
+ "tema": 12,
+ "ley": "LOI",
+ "art": "60",
+ "prueba": "en las convocatorias de los correspondientes cursos de formación se reservará al menos un 40% de las plazas para su adjudicación a aquéllas que reúnan los requisitos establecidos",
+ "enunciado": "Según el artículo 60.2 de la Ley Orgánica 3/2007, para la igualdad efectiva de mujeres y hombres, con el fin de facilitar el acceso de las empleadas públicas a puestos directivos en la Administración General del Estado, en las convocatorias de los cursos de formación se les reservará al menos un:",
+ "opciones": [
+  {
+   "texto": "40 % de las plazas."
+  },
+  {
+   "texto": "25 % de las plazas.",
+   "fallo": "El artículo 60.2 no menciona el 25 %: la reserva mínima para las empleadas públicas es mayor."
+  },
+  {
+   "texto": "50 % de las plazas.",
+   "fallo": "La ley no llega a la paridad estricta: el mínimo reservado en estos cursos es del 40 %."
+  },
+  {
+   "texto": "60 % de las plazas.",
+   "fallo": "El 60 % no figura en este precepto: el artículo 60.2 fija una reserva mínima del 40 %."
+  }
+ ],
+ "explicacion": "La reserva mínima es del **40 % de las plazas** para las empleadas públicas que reúnan los requisitos. Es distinta de la preferencia de un año tras un permiso o excedencia, prevista en el artículo 60.1."
+},
+{
+ "tema": 12,
+ "ley": "LGD",
+ "art": "4",
+ "prueba": "así como una discapacidad del 65 por ciento a las personas a las que se les haya reconocido oficialmente una situación de dependencia en grado II y III",
+ "enunciado": "Según el artículo 4.2 del Real Decreto Legislativo 1/2013, por el que se aprueba el Texto Refundido de la Ley General de derechos de las personas con discapacidad, se considerará que quien tiene reconocida oficialmente una situación de dependencia en grado II presenta una discapacidad del:",
+ "opciones": [
+  {
+   "texto": "65 por ciento."
+  },
+  {
+   "texto": "33 por ciento.",
+   "fallo": "El 33 por ciento corresponde a quienes tienen reconocida la dependencia en grado I."
+  },
+  {
+   "texto": "50 por ciento.",
+   "fallo": "La ley solo establece dos asimilaciones por dependencia, al 33 y al 65 por ciento; ninguna al 50."
+  },
+  {
+   "texto": "75 por ciento.",
+   "fallo": "El 75 por ciento no figura en el artículo 4.2: los grados II y III comparten la asimilación al 65 por ciento."
+  }
+ ],
+ "explicacion": "La asimilación es del 33 por ciento para el grado I de dependencia y del **65 por ciento para los grados II y III**. No se aplica en el ámbito tributario y no impide pedir la valoración de la discapacidad real."
+},
+{
+ "tema": 12,
+ "ley": "LDEP",
+ "art": "28",
+ "prueba": "se efectuarán directamente por las Administraciones Públicas, no pudiendo ser objeto de delegación, contratación o concierto con entidades privadas",
+ "enunciado": "Señale la respuesta INCORRECTA. Según el artículo 28 de la Ley 39/2006, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia, en el procedimiento para el reconocimiento de la situación de dependencia:",
+ "opciones": [
+  {
+   "texto": "La valoración de la situación podrá concertarse con entidades privadas acreditadas."
+  },
+  {
+   "texto": "El plazo máximo para la resolución del procedimiento será de tres meses.",
+   "fallo": "Es una afirmación verdadera: el artículo 28.1 fija ese plazo máximo de tres meses."
+  },
+  {
+   "texto": "La resolución de reconocimiento tendrá validez en todo el territorio del Estado.",
+   "fallo": "Es una afirmación verdadera: así lo establece el artículo 28.2."
+  },
+  {
+   "texto": "El inicio se producirá a instancia de la persona afectada o de su representante.",
+   "fallo": "Es una afirmación verdadera: el artículo 28.1 atribuye la iniciativa a la persona o a quien ostente su representación."
+  }
+ ],
+ "explicacion": "La valoración, la prescripción de servicios y la gestión de prestaciones económicas las realizan **directamente las Administraciones Públicas**. No cabe delegarlas, contratarlas ni concertarlas con entidades privadas."
+},
+{
+ "tema": 12,
+ "ley": "LOVG",
+ "art": "23",
+ "prueba": "En el caso de víctimas menores de edad, la acreditación podrá realizarse, además, por documentos sanitarios oficiales de comunicación a la Fiscalía o al órgano judicial",
+ "enunciado": "El artículo 23 de la Ley Orgánica 1/2004, de Medidas de Protección Integral contra la Violencia de Género, añade expresamente un medio para acreditar la situación de violencia cuando la víctima es menor de edad. ¿Cuál es?",
+ "opciones": [
+  {
+   "texto": "Los documentos sanitarios oficiales de comunicación a la Fiscalía o al órgano judicial."
+  },
+  {
+   "texto": "Los informes del centro educativo de comunicación a la inspección o al equipo directivo.",
+   "fallo": "La ley no menciona los informes escolares: el medio añadido para menores es de carácter sanitario."
+  },
+  {
+   "texto": "Las declaraciones responsables de quienes ejerzan la patria potestad, la tutela o la guarda.",
+   "fallo": "El artículo 23 no admite la mera declaración de los representantes del menor como medio de acreditación."
+  },
+  {
+   "texto": "Las actas de exploración del menor levantadas por la entidad pública de protección.",
+   "fallo": "No figuran en el artículo 23; el medio que se suma para los menores es el documento sanitario oficial."
+  }
+ ],
+ "explicacion": "Para las víctimas menores, a los medios generales (sentencia, orden de protección, informe del Ministerio Fiscal, etc.) se suman los **documentos sanitarios oficiales** de comunicación a la Fiscalía o al juzgado."
+},
+{
+ "tema": 13,
+ "ley": "LTBG",
+ "art": "3",
+ "prueba": "o cuando al menos el 40 % del total de sus ingresos anuales tengan carácter de ayuda o subvención pública, siempre que alcancen como mínimo la cantidad de 5.000 euros",
+ "enunciado": "Una asociación privada obtiene en un año 60.000 euros de ingresos, de los que 30.000 euros proceden de subvenciones públicas. Según el artículo 3 de la Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno, ¿le es aplicable el capítulo relativo a la publicidad activa?",
+ "opciones": [
+  {
+   "texto": "Sí, porque la subvención alcanza el 40 % de sus ingresos y supera los 5.000 euros."
+  },
+  {
+   "texto": "Sí, porque toda entidad privada subvencionada está obligada, sea cual sea el importe.",
+   "fallo": "No basta con recibir una ayuda: hay que superar los 100.000 euros o alcanzar el 40 % de los ingresos con un mínimo de 5.000 euros."
+  },
+  {
+   "texto": "No, porque la cuantía de las subvenciones recibidas no supera los 100.000 euros.",
+   "fallo": "Superar los 100.000 euros es solo uno de los dos supuestos alternativos; aquí se cumple el del porcentaje."
+  },
+  {
+   "texto": "No, porque las subvenciones deberían representar al menos el 60 % de sus ingresos.",
+   "fallo": "El porcentaje legal es el 40 % del total de ingresos anuales, y en este caso es el 50 %."
+  }
+ ],
+ "explicacion": "Hay dos vías alternativas: percibir **más de 100.000 euros** al año, o que las ayudas sean **al menos el 40 %** de los ingresos con un mínimo de 5.000 euros. Aquí las subvenciones suponen el 50 % de los ingresos."
+},
+{
+ "tema": 13,
+ "ley": "LTBG",
+ "art": "19",
+ "prueba": "se les concederá un plazo de quince días para que puedan realizar las alegaciones que estimen oportunas",
+ "enunciado": "Según el artículo 19.3 de la Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno, si la información solicitada puede afectar a derechos o intereses de terceros debidamente identificados, se les concederá para realizar alegaciones un plazo de:",
+ "opciones": [
+  {
+   "texto": "Quince días."
+  },
+  {
+   "texto": "Cinco días.",
+   "fallo": "El artículo 19 no prevé ningún plazo de cinco días: a los terceros afectados les concede quince."
+  },
+  {
+   "texto": "Diez días.",
+   "fallo": "Diez días es el plazo que se da al solicitante para que concrete una petición imprecisa (art. 19.2)."
+  },
+  {
+   "texto": "Un mes.",
+   "fallo": "Un mes es el plazo máximo para notificar la resolución sobre el acceso (art. 20.1), no el de alegaciones de terceros."
+  }
+ ],
+ "explicacion": "Los terceros afectados disponen de **quince días** para alegar, y ese trámite suspende el plazo para dictar resolución. El solicitante debe ser informado de ambas circunstancias."
+},
+{
+ "tema": 13,
+ "ley": "LTBG",
+ "art": "17",
+ "prueba": "No obstante, la ausencia de motivación no será por si sola causa de rechazo de la solicitud",
+ "enunciado": "Teniendo en cuenta los artículos 17 y 18 de la Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno, NO es por sí sola causa de inadmisión o rechazo de una solicitud de acceso a la información:",
+ "opciones": [
+  {
+   "texto": "Que carezca de motivación."
+  },
+  {
+   "texto": "Que se refiera a información en curso de elaboración.",
+   "fallo": "Sí es causa de inadmisión: la recoge el artículo 18.1.a, junto a la información en curso de publicación general."
+  },
+  {
+   "texto": "Que tenga un carácter abusivo no justificado.",
+   "fallo": "Sí es causa de inadmisión: el artículo 18.1.e la prevé junto a las solicitudes manifiestamente repetitivas."
+  },
+  {
+   "texto": "Que se refiera a información auxiliar o de apoyo.",
+   "fallo": "Sí es causa de inadmisión: el artículo 18.1.b cita como ejemplos las notas, los borradores o los resúmenes."
+  }
+ ],
+ "explicacion": "El solicitante **no está obligado a motivar** su petición. Puede exponer sus motivos, que podrán tenerse en cuenta al resolver, pero su ausencia no basta para rechazarla."
+},
+{
+ "tema": 13,
+ "ley": "LTBG",
+ "art": "37",
+ "prueba": "El Presidente del Consejo de Transparencia y Buen Gobierno será nombrado por un período no renovable de cinco años mediante Real Decreto",
+ "enunciado": "Según el artículo 37.1 de la Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno, el Presidente del Consejo de Transparencia y Buen Gobierno será nombrado por un período de:",
+ "opciones": [
+  {
+   "texto": "Cinco años, no renovable."
+  },
+  {
+   "texto": "Cinco años, renovable una sola vez.",
+   "fallo": "La duración es correcta, pero el artículo 37.1 excluye expresamente la renovación."
+  },
+  {
+   "texto": "Cuatro años, renovable una sola vez.",
+   "fallo": "La ley no vincula el mandato a cuatro años ni admite renovarlo: son cinco años improrrogables."
+  },
+  {
+   "texto": "Seis años, no renovable.",
+   "fallo": "Acierta en que no es renovable, pero el mandato legal es de cinco años."
+  }
+ ],
+ "explicacion": "El mandato es de **cinco años no renovable**. El nombramiento se hace por real decreto y debe refrendarlo la comisión competente del Congreso por mayoría absoluta."
+},
+{
+ "tema": 13,
+ "ley": "LTBG",
+ "art": "36",
+ "prueba": "Un representante del Tribunal de Cuentas. e) Un representante del Defensor del Pueblo. f) Un representante de la Agencia Española de Protección de Datos. g) Un representante de la Secretaría de Estado de Administraciones Públicas. h) Un representante de la Autoridad Independiente de Responsabilidad Fiscal",
+ "enunciado": "Según el artículo 36.2 de la Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno, NO forma parte de la Comisión de Transparencia y Buen Gobierno un representante:",
+ "opciones": [
+  {
+   "texto": "Del Consejo de Estado."
+  },
+  {
+   "texto": "Del Tribunal de Cuentas.",
+   "fallo": "Sí forma parte de la Comisión: está previsto en el artículo 36.2.d."
+  },
+  {
+   "texto": "Del Defensor del Pueblo.",
+   "fallo": "Sí forma parte de la Comisión: está previsto en el artículo 36.2.e."
+  },
+  {
+   "texto": "De la Agencia Española de Protección de Datos.",
+   "fallo": "Sí forma parte de la Comisión: está previsto en el artículo 36.2.f."
+  }
+ ],
+ "explicacion": "La Comisión la integran el Presidente, un Diputado, un Senador y representantes de **cinco instituciones**: Tribunal de Cuentas, Defensor del Pueblo, Agencia de Protección de Datos, Secretaría de Estado de Administraciones Públicas y Autoridad Independiente de Responsabilidad Fiscal."
+},
+{
+ "tema": 13,
+ "ley": "LTBG",
+ "art": "23",
+ "prueba": "contra las resoluciones dictadas por los órganos previstos en el artículo 2.1.f) sólo cabrá la interposición de recurso contencioso-administrativo",
+ "enunciado": "Una ciudadana solicita información al Consejo General del Poder Judicial, órgano previsto en el artículo 2.1.f) de la Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno, y recibe una resolución denegatoria. Según el artículo 23.2 de la misma ley, contra ella cabe:",
+ "opciones": [
+  {
+   "texto": "Únicamente recurso contencioso-administrativo."
+  },
+  {
+   "texto": "Reclamación potestativa ante el Consejo de Transparencia.",
+   "fallo": "Es la vía general del artículo 24, pero no procede frente a los órganos del artículo 2.1.f."
+  },
+  {
+   "texto": "Recurso potestativo de reposición ante el mismo órgano.",
+   "fallo": "El artículo 23.2 solo admite el recurso contencioso-administrativo, sin recursos administrativos previos."
+  },
+  {
+   "texto": "Queja ante el Defensor del Pueblo con efectos suspensivos.",
+   "fallo": "La ley no prevé esa queja como recurso; al Defensor del Pueblo solo se le comunican resoluciones del Consejo (art. 24.5)."
+  }
+ ],
+ "explicacion": "Frente a la Casa del Rey, las Cortes, el Tribunal Constitucional, el Poder Judicial y demás órganos del artículo 2.1.f **solo cabe el contencioso-administrativo**. Queda excluida la reclamación ante el Consejo de Transparencia."
+},
+{
+ "tema": 14,
+ "ley": "LPAC",
+ "art": "6",
+ "prueba": "Los poderes inscritos en el registro tendrán una validez determinada máxima de cinco años a contar desde la fecha de inscripción",
+ "enunciado": "Según el artículo 6.6 de la Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas, los poderes inscritos en los registros electrónicos de apoderamientos tendrán una validez máxima de:",
+ "opciones": [
+  {
+   "texto": "Cinco años desde la fecha de inscripción."
+  },
+  {
+   "texto": "Tres años desde la fecha de inscripción.",
+   "fallo": "El punto inicial del cómputo es correcto, pero la validez máxima legal es de cinco años."
+  },
+  {
+   "texto": "Cinco años desde la fecha de otorgamiento.",
+   "fallo": "La duración es correcta, pero se cuenta desde la inscripción en el registro, no desde el otorgamiento."
+  },
+  {
+   "texto": "Diez años desde la fecha de otorgamiento.",
+   "fallo": "Ni la duración ni el cómputo son correctos: la ley fija cinco años desde la inscripción."
+  }
+ ],
+ "explicacion": "Los poderes inscritos valen como máximo **cinco años desde la inscripción**. Antes de que venza ese plazo, el poderdante puede revocarlos o prorrogarlos."
+},
+{
+ "tema": 14,
+ "ley": "LPAC",
+ "art": "30",
+ "prueba": "Cuando un día fuese hábil en el municipio o Comunidad Autónoma en que residiese el interesado, e inhábil en la sede del órgano administrativo, o a la inversa, se considerará inhábil en todo caso",
+ "enunciado": "El último día de un plazo es hábil en el municipio donde reside el interesado, pero inhábil en la localidad donde tiene su sede el órgano administrativo. Según el artículo 30.6 de la Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas, ese día se considerará:",
+ "opciones": [
+  {
+   "texto": "Inhábil en todo caso."
+  },
+  {
+   "texto": "Hábil en todo caso.",
+   "fallo": "La regla legal es la contraria: basta con que sea inhábil en uno de los dos lugares para que no compute."
+  },
+  {
+   "texto": "Hábil solo para el interesado.",
+   "fallo": "La ley no divide el cómputo entre las partes: el día es inhábil para todos los efectos del plazo."
+  },
+  {
+   "texto": "Inhábil solo para el órgano.",
+   "fallo": "El artículo 30.6 declara el día inhábil en todo caso, no únicamente para la Administración."
+  }
+ ],
+ "explicacion": "Si el día es inhábil **en la residencia del interesado o en la sede del órgano**, se considera inhábil en todo caso. Al ser el último del plazo, este se prorroga al primer día hábil siguiente (art. 30.5)."
+},
+{
+ "tema": 14,
+ "ley": "LPAC",
+ "art": "32",
+ "prueba": "En ningún caso podrá ser objeto de ampliación un plazo ya vencido",
+ "enunciado": "Señale la respuesta INCORRECTA en relación con la ampliación de plazos regulada en el artículo 32 de la Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas:",
+ "opciones": [
+  {
+   "texto": "Podrá ampliarse un plazo ya vencido si no se perjudican derechos de tercero."
+  },
+  {
+   "texto": "La ampliación acordada no podrá exceder de la mitad del plazo establecido.",
+   "fallo": "Es una afirmación verdadera: ese es el límite que marca el artículo 32.1."
+  },
+  {
+   "texto": "El acuerdo de ampliación deberá ser notificado a los interesados.",
+   "fallo": "Es una afirmación verdadera: lo exige el último inciso del artículo 32.1."
+  },
+  {
+   "texto": "La Administración podrá concederla de oficio o a petición de los interesados.",
+   "fallo": "Es una afirmación verdadera: el artículo 32.1 admite las dos formas de iniciativa."
+  }
+ ],
+ "explicacion": "Tanto la petición como la decisión de ampliar deben producirse **antes del vencimiento** del plazo. No perjudicar a terceros es un requisito de la ampliación, pero no permite reabrir un plazo vencido."
+},
+{
+ "tema": 14,
+ "ley": "LPAC",
+ "art": "11",
+ "prueba": "Las Administraciones Públicas sólo requerirán a los interesados el uso obligatorio de firma para: a) Formular solicitudes. b) Presentar declaraciones responsables o comunicaciones. c) Interponer recursos. d) Desistir de acciones. e) Renunciar a derechos",
+ "enunciado": "Según el artículo 11.2 de la Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas, las Administraciones Públicas requerirán a los interesados el uso obligatorio de firma para:",
+ "opciones": [
+  {
+   "texto": "Desistir de acciones."
+  },
+  {
+   "texto": "Formular alegaciones.",
+   "fallo": "Las alegaciones no están en la lista cerrada del artículo 11.2; basta con la identificación previa del interesado."
+  },
+  {
+   "texto": "Aportar documentos.",
+   "fallo": "Aportar documentos no exige firma obligatoria según el artículo 11.2: rige la regla general de identificación (art. 11.1)."
+  },
+  {
+   "texto": "Acceder al expediente.",
+   "fallo": "Para acceder al expediente basta con identificarse (art. 11.1); no figura entre los supuestos de firma obligatoria."
+  }
+ ],
+ "explicacion": "La regla general es que basta con **identificarse**. La firma solo es obligatoria en cinco supuestos: solicitudes, declaraciones responsables o comunicaciones, recursos, desistimiento de acciones y renuncia a derechos."
+},
+{
+ "tema": 14,
+ "ley": "LPAC",
+ "art": "25",
+ "prueba": "En los procedimientos en que la Administración ejercite potestades sancionadoras o, en general, de intervención, susceptibles de producir efectos desfavorables o de gravamen, se producirá la caducidad",
+ "enunciado": "Según el artículo 25.1 de la Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas, en los procedimientos iniciados de oficio en los que la Administración ejercite potestades sancionadoras, el vencimiento del plazo máximo sin que se haya notificado resolución expresa producirá:",
+ "opciones": [
+  {
+   "texto": "La caducidad del procedimiento."
+  },
+  {
+   "texto": "La prescripción de la infracción.",
+   "fallo": "La caducidad extingue el procedimiento, pero no produce por sí sola la prescripción (art. 95.3)."
+  },
+  {
+   "texto": "El silencio administrativo positivo.",
+   "fallo": "El silencio estimatorio es propio de los procedimientos iniciados a solicitud del interesado (art. 24), no de los sancionadores."
+  },
+  {
+   "texto": "El silencio administrativo negativo.",
+   "fallo": "Ese efecto es para los procedimientos de oficio de los que pudieran derivarse derechos o situaciones favorables (art. 25.1.a)."
+  }
+ ],
+ "explicacion": "En los procedimientos de oficio **desfavorables** se produce la caducidad y se ordena el archivo de las actuaciones. En los que pueden reconocer derechos, los interesados pueden entender desestimadas sus pretensiones."
+},
+{
+ "tema": 15,
+ "ley": "LPAC",
+ "art": "42",
+ "prueba": "podrá hacerse cargo de la misma cualquier persona mayor de catorce años que se encuentre en el domicilio y haga constar su identidad",
+ "enunciado": "Un funcionario acude a practicar una notificación en papel al domicilio del interesado, donde solo se encuentra su hija de 15 años, que acepta recogerla y hace constar su identidad. Según el artículo 42.2 de la Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas, la entrega es:",
+ "opciones": [
+  {
+   "texto": "Válida, porque la hija es mayor de catorce años."
+  },
+  {
+   "texto": "Válida, porque la hija es familiar directo, sea cual sea su edad.",
+   "fallo": "El parentesco es irrelevante: lo decisivo es tener más de catorce años, estar en el domicilio e identificarse."
+  },
+  {
+   "texto": "Inválida, porque la hija no ha cumplido los dieciséis años.",
+   "fallo": "La edad mínima para hacerse cargo de la notificación no son dieciséis años, sino más de catorce."
+  },
+  {
+   "texto": "Inválida, porque la hija no ha cumplido los dieciocho años.",
+   "fallo": "La ley no exige la mayoría de edad para recoger la notificación en el domicilio."
+  }
+ ],
+ "explicacion": "Puede hacerse cargo **cualquier persona mayor de catorce años** que esté en el domicilio y haga constar su identidad. Si nadie la recoge, el intento se repite una sola vez, en hora distinta y dentro de los tres días siguientes."
+},
+{
+ "tema": 15,
+ "ley": "LPAC",
+ "art": "52",
+ "prueba": "El acto de convalidación producirá efecto desde su fecha, salvo lo dispuesto en el artículo 39.3 para la retroactividad de los actos administrativos",
+ "enunciado": "Según el artículo 52.2 de la Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas, y salvo lo previsto para la retroactividad de los actos administrativos, el acto de convalidación producirá efecto:",
+ "opciones": [
+  {
+   "texto": "Desde la fecha del propio acto de convalidación."
+  },
+  {
+   "texto": "Desde la fecha del acto que se convalida.",
+   "fallo": "Eso sería aplicar siempre efecto retroactivo, que solo cabe en los términos excepcionales del artículo 39.3."
+  },
+  {
+   "texto": "Desde su publicación en el diario oficial.",
+   "fallo": "El artículo 52 no supedita la eficacia de la convalidación a su publicación oficial."
+  },
+  {
+   "texto": "Desde que lo ratifique el superior jerárquico.",
+   "fallo": "El superior interviene para convalidar cuando el vicio es de incompetencia (art. 52.3); no ratifica después el acto."
+  }
+ ],
+ "explicacion": "La convalidación surte efecto **desde su propia fecha**, no desde la del acto viciado. Solo alcanza a los actos anulables, no a los nulos de pleno derecho."
+},
+{
+ "tema": 15,
+ "ley": "LPAC",
+ "art": "48",
+ "prueba": "La realización de actuaciones administrativas fuera del tiempo establecido para ellas sólo implicará la anulabilidad del acto cuando así lo imponga la naturaleza del término o plazo",
+ "enunciado": "Según el artículo 48.3 de la Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas, la realización de actuaciones administrativas fuera del tiempo establecido para ellas implicará:",
+ "opciones": [
+  {
+   "texto": "La anulabilidad, solo cuando lo imponga la naturaleza del término o plazo."
+  },
+  {
+   "texto": "La nulidad de pleno derecho, por infringir el procedimiento establecido.",
+   "fallo": "El retraso no equivale a prescindir total y absolutamente del procedimiento (art. 47.1.e): su consecuencia posible es la anulabilidad."
+  },
+  {
+   "texto": "La anulabilidad en todo caso, sin atender a la naturaleza del plazo.",
+   "fallo": "La ley limita la anulabilidad a los casos en que lo imponga la naturaleza del término o plazo."
+  },
+  {
+   "texto": "La irregularidad no invalidante en todo caso, sin afectar al acto.",
+   "fallo": "Es lo habitual, pero no siempre: el acto es anulable si así lo impone la naturaleza del plazo."
+  }
+ ],
+ "explicacion": "La actuación tardía es, como regla, válida. Solo provoca **anulabilidad** cuando lo imponga la **naturaleza del término o plazo**, sin perjuicio de la responsabilidad por el retraso."
+},
+{
+ "tema": 15,
+ "ley": "LPAC",
+ "art": "109",
+ "prueba": "rectificar en cualquier momento, de oficio o a instancia de los interesados, los errores materiales, de hecho o aritméticos existentes en sus actos",
+ "enunciado": "Según el artículo 109.2 de la Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas, las Administraciones Públicas podrán rectificar los errores materiales, de hecho o aritméticos existentes en sus actos:",
+ "opciones": [
+  {
+   "texto": "En cualquier momento, de oficio o a instancia de los interesados."
+  },
+  {
+   "texto": "En cualquier momento, previo dictamen favorable del Consejo de Estado.",
+   "fallo": "Ese dictamen se exige para la revisión de oficio de los actos nulos (art. 106.1), no para corregir errores materiales."
+  },
+  {
+   "texto": "Dentro de los cuatro años siguientes a la fecha en que se dictaron.",
+   "fallo": "Cuatro años es el límite para declarar la lesividad de los actos anulables (art. 107), no para rectificar errores."
+  },
+  {
+   "texto": "Mientras no haya transcurrido el plazo de prescripción, solo de oficio.",
+   "fallo": "El límite de la prescripción se refiere a la revocación de los actos desfavorables (art. 109.1)."
+  }
+ ],
+ "explicacion": "La rectificación de errores **no tiene límite de plazo** y puede iniciarla la Administración o pedirla el interesado. No debe confundirse con la revocación de los actos de gravamen, limitada por la prescripción."
+},
+{
+ "tema": 15,
+ "ley": "LPAC",
+ "art": "117",
+ "prueba": "La ejecución del acto impugnado se entenderá suspendida si transcurrido un mes desde que la solicitud de suspensión haya tenido entrada en el registro electrónico",
+ "enunciado": "Según el artículo 117.3 de la Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas, la ejecución del acto impugnado se entenderá suspendida si el órgano competente para resolver el recurso no notifica resolución expresa sobre la solicitud de suspensión en el plazo de:",
+ "opciones": [
+  {
+   "texto": "Un mes."
+  },
+  {
+   "texto": "Quince días.",
+   "fallo": "El artículo 117 no prevé quince días: ese plazo es el máximo del trámite de audiencia en los recursos (art. 118.1)."
+  },
+  {
+   "texto": "Dos meses.",
+   "fallo": "La ley no espera dos meses: la suspensión opera al transcurrir uno desde la entrada de la solicitud en el registro."
+  },
+  {
+   "texto": "Tres meses.",
+   "fallo": "Tres meses es el plazo para resolver y notificar el recurso de alzada (art. 122.2), no la solicitud de suspensión."
+  }
+ ],
+ "explicacion": "Recurrir no suspende por sí mismo la ejecución del acto. Pero si se solicita la suspensión y pasa **un mes** sin respuesta expresa, la ejecución se entiende suspendida."
+},
+{
+ "tema": 15,
+ "ley": "LPAC",
+ "art": "114",
+ "prueba": "Los emanados de los órganos directivos con nivel de Director general o superior, en relación con las competencias que tengan atribuidas en materia de personal",
+ "enunciado": "Según el artículo 114.2 de la Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas, en el ámbito estatal NO ponen fin a la vía administrativa, con carácter general, los actos emanados de:",
+ "opciones": [
+  {
+   "texto": "Los Directores generales en cualquier materia de su competencia."
+  },
+  {
+   "texto": "Los Secretarios de Estado en el ejercicio de sus competencias.",
+   "fallo": "Sí ponen fin a la vía administrativa, junto con los de los Ministros (art. 114.2.b)."
+  },
+  {
+   "texto": "Los miembros y órganos del Gobierno, cuando sean administrativos.",
+   "fallo": "Sí ponen fin a la vía administrativa: es el supuesto del artículo 114.2.a."
+  },
+  {
+   "texto": "Los Ministros en el ejercicio de las competencias de su órgano.",
+   "fallo": "Sí ponen fin a la vía administrativa: es el supuesto del artículo 114.2.b."
+  }
+ ],
+ "explicacion": "Los actos de los órganos directivos con nivel de Director general o superior agotan la vía **solo en materia de personal**. En las demás materias procede, como regla, el recurso de alzada."
+},
+{
+ "tema": 16,
+ "ley": "LRJSP",
+ "art": "9",
+ "prueba": "En ningún caso podrán ser objeto de delegación las competencias relativas a: a) Los asuntos que se refieran a relaciones con la Jefatura del Estado, la Presidencia del Gobierno de la Nación, las Cortes Generales, las Presidencias de los Consejos de Gobierno de las Comunidades Autónomas y las Asambleas Legislativas de las Comunidades Autónomas. b) La adopción de disposiciones de carácter general",
+ "enunciado": "Según el artículo 9 de la Ley 40/2015, de Régimen Jurídico del Sector Público, NO podrá ser objeto de delegación en ningún caso:",
+ "opciones": [
+  {
+   "texto": "La adopción de disposiciones de carácter general."
+  },
+  {
+   "texto": "La competencia que se delega en un órgano no dependiente jerárquicamente.",
+   "fallo": "Sí es delegable: el artículo 9.1 admite delegar en órganos de la misma Administración aunque no exista dependencia jerárquica."
+  },
+  {
+   "texto": "La competencia propia de un órgano estatal en un organismo público vinculado.",
+   "fallo": "Sí es delegable: el artículo 9.1 lo permite cuando resulte conveniente para sus fines y la eficacia de su gestión."
+  },
+  {
+   "texto": "La resolución de procedimientos con informe preceptivo aún no emitido.",
+   "fallo": "Sí es delegable: solo se prohíbe delegar una vez emitido el dictamen o informe preceptivo (art. 9.5)."
+  }
+ ],
+ "explicacion": "La potestad de dictar **disposiciones de carácter general** es indelegable, igual que resolver recursos en los órganos que dictaron los actos recurridos o las relaciones con las altas instituciones del Estado."
+},
+{
+ "tema": 16,
+ "ley": "LRJSP",
+ "art": "10",
+ "prueba": "Contra el acuerdo de avocación no cabrá recurso, aunque podrá impugnarse en el que, en su caso, se interponga contra la resolución del procedimiento",
+ "enunciado": "Según el artículo 10.2 de la Ley 40/2015, de Régimen Jurídico del Sector Público, contra el acuerdo de avocación:",
+ "opciones": [
+  {
+   "texto": "No cabrá recurso, aunque podrá impugnarse en el que se interponga contra la resolución."
+  },
+  {
+   "texto": "No cabrá recurso, ni podrá impugnarse en el que se interponga contra la resolución.",
+   "fallo": "El acuerdo no es recurrible de forma autónoma, pero sus vicios sí pueden alegarse al recurrir la resolución final."
+  },
+  {
+   "texto": "Cabrá recurso de alzada ante el superior común del órgano avocante y del avocado.",
+   "fallo": "El artículo 10.2 excluye cualquier recurso autónomo contra la avocación, incluida la alzada."
+  },
+  {
+   "texto": "Cabrá recurso potestativo de reposición, que suspenderá la resolución del asunto.",
+   "fallo": "No existe ese recurso contra la avocación; solo cabe impugnarla junto con la resolución del procedimiento."
+  }
+ ],
+ "explicacion": "La avocación exige **acuerdo motivado**, notificado a los interesados antes o a la vez que la resolución final. No es recurrible por separado, pero puede combatirse al recurrir la resolución."
+},
+{
+ "tema": 16,
+ "ley": "LRJSP",
+ "art": "24",
+ "prueba": "Si el recusado niega la causa de recusación, el superior resolverá en el plazo de tres días, previos los informes y comprobaciones que considere oportunos",
+ "enunciado": "En un procedimiento administrativo, un interesado recusa al instructor alegando enemistad manifiesta y el instructor niega que concurra esa causa. Según el artículo 24.4 de la Ley 40/2015, de Régimen Jurídico del Sector Público, su superior resolverá en el plazo de:",
+ "opciones": [
+  {
+   "texto": "Tres días."
+  },
+  {
+   "texto": "Un día.",
+   "fallo": "El día siguiente es el momento en que el recusado manifiesta si se da o no la causa (art. 24.3), no el plazo del superior."
+  },
+  {
+   "texto": "Cinco días.",
+   "fallo": "El artículo 24 no recoge un plazo de cinco días: concede tres al superior para resolver."
+  },
+  {
+   "texto": "Diez días.",
+   "fallo": "Diez días es el plazo habitual de otros trámites del procedimiento común; la recusación tiene uno más breve."
+  }
+ ],
+ "explicacion": "Si el recusado **niega** la causa, el superior resuelve en **tres días**, previos los informes y comprobaciones oportunos. Contra esa decisión no cabe recurso, aunque puede alegarse al recurrir el acto final."
+},
+{
+ "tema": 16,
+ "ley": "LRJSP",
+ "art": "49",
+ "prueba": "Los convenios deberán tener una duración determinada, que no podrá ser superior a cuatro años, salvo que normativamente se prevea un plazo superior",
+ "enunciado": "Según el artículo 49 de la Ley 40/2015, de Régimen Jurídico del Sector Público, salvo que normativamente se prevea un plazo superior, la duración inicial de los convenios no podrá ser superior a:",
+ "opciones": [
+  {
+   "texto": "Cuatro años."
+  },
+  {
+   "texto": "Dos años.",
+   "fallo": "El artículo 49 no menciona los dos años: permite pactar una duración determinada de hasta cuatro."
+  },
+  {
+   "texto": "Cinco años.",
+   "fallo": "Cinco años es el plazo máximo general de los contratos de suministro y servicios de prestación sucesiva, no el de los convenios (art. 29.4 de la Ley 9/2017)."
+  },
+  {
+   "texto": "Ocho años.",
+   "fallo": "Ocho años sería la suma de la duración inicial y de la prórroga máxima, no el límite inicial."
+  }
+ ],
+ "explicacion": "Los convenios deben tener duración determinada, con un máximo de **cuatro años**. Antes de que finalice el plazo, los firmantes pueden acordar por unanimidad prorrogarlos hasta cuatro años adicionales."
+},
+{
+ "tema": 16,
+ "ley": "LPAC",
+ "art": "77",
+ "prueba": "el instructor del mismo acordará la apertura de un período de prueba por un plazo no superior a treinta días ni inferior a diez",
+ "enunciado": "Según el artículo 77.2 de la Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas, cuando la Administración no tenga por ciertos los hechos alegados por los interesados, el instructor acordará la apertura de un período ordinario de prueba por un plazo:",
+ "opciones": [
+  {
+   "texto": "No superior a treinta días ni inferior a diez."
+  },
+  {
+   "texto": "No superior a quince días ni inferior a diez.",
+   "fallo": "Esos son los límites del trámite de audiencia (art. 82.2), no los del período de prueba."
+  },
+  {
+   "texto": "No superior a treinta días ni inferior a quince.",
+   "fallo": "El máximo es correcto, pero el mínimo legal son diez días y no quince."
+  },
+  {
+   "texto": "No superior a veinte días ni inferior a diez.",
+   "fallo": "El mínimo es correcto, pero el período puede llegar hasta los treinta días."
+  }
+ ],
+ "explicacion": "El período ordinario de prueba dura **entre diez y treinta días**. A petición de los interesados puede abrirse otro extraordinario, que no excederá de diez días."
+},
+{
+ "tema": 16,
+ "ley": "LPAC",
+ "art": "67",
+ "prueba": "En caso de daños de carácter físico o psíquico a las personas, el plazo empezará a computarse desde la curación o la determinación del alcance de las secuelas",
+ "enunciado": "Una visitante sufre lesiones físicas al desprenderse parte del techo de un centro penitenciario y quiere reclamar la responsabilidad patrimonial de la Administración. Según el artículo 67.1 de la Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas, su derecho a reclamar prescribirá:",
+ "opciones": [
+  {
+   "texto": "Al año de la curación o de la determinación del alcance de las secuelas."
+  },
+  {
+   "texto": "Al año del accidente, con independencia de la evolución de las lesiones.",
+   "fallo": "Contar desde el hecho lesivo es la regla general, pero en los daños físicos el cómputo empieza con la curación o las secuelas."
+  },
+  {
+   "texto": "A los seis meses de la curación o de la determinación de las secuelas.",
+   "fallo": "El cómputo inicial es correcto, pero el plazo es de un año; seis meses es el plazo tras el que se entiende denegada la indemnización (art. 91.3)."
+  },
+  {
+   "texto": "A los cuatro años del accidente o de la manifestación de su efecto lesivo.",
+   "fallo": "El derecho a reclamar prescribe al año, no a los cuatro años (art. 67.1)."
+  }
+ ],
+ "explicacion": "El derecho a reclamar prescribe **al año**. En los daños físicos o psíquicos, el plazo se cuenta desde la **curación** o la determinación del alcance de las secuelas, no desde el accidente."
+},
+{
+ "tema": 16,
+ "ley": "LPAC",
+ "art": "85",
+ "prueba": "el órgano competente para resolver el procedimiento aplicará reducciones de, al menos, el 20 % sobre el importe de la sanción propuesta, siendo éstos acumulables entre sí",
+ "enunciado": "Según el artículo 85.3 de la Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas, en los procedimientos sancionadores en que la sanción tenga únicamente carácter pecuniario, las reducciones por reconocimiento de la responsabilidad y por pago voluntario serán:",
+ "opciones": [
+  {
+   "texto": "De al menos el 20 % de la sanción propuesta, acumulables entre sí."
+  },
+  {
+   "texto": "De al menos el 20 % de la sanción propuesta, no acumulables entre sí.",
+   "fallo": "El porcentaje es correcto, pero la ley declara expresamente que las reducciones son acumulables."
+  },
+  {
+   "texto": "De al menos el 30 % de la sanción propuesta, acumulables entre sí.",
+   "fallo": "El mínimo legal es el 20 %, aunque puede incrementarse por vía reglamentaria."
+  },
+  {
+   "texto": "Del 20 % de la sanción propuesta como máximo, acumulables entre sí.",
+   "fallo": "El 20 % es el mínimo de cada reducción, no un tope: el reglamento puede aumentarlo."
+  }
+ ],
+ "explicacion": "Cada reducción es de **al menos el 20 %** y ambas son **acumulables**. Su efectividad se condiciona a desistir o renunciar a cualquier acción o recurso en vía administrativa contra la sanción."
+},
+{
+ "tema": 17,
+ "ley": "LGP",
+ "art": "37",
+ "prueba": "será remitido a las Cortes Generales antes del día 1 de octubre del año anterior al que se refiera",
+ "enunciado": "Según el artículo 37.1 de la Ley 47/2003, General Presupuestaria, el proyecto de Ley de Presupuestos Generales del Estado será remitido a las Cortes Generales, en el año anterior al que se refiera, antes del día:",
+ "opciones": [
+  {
+   "texto": "1 de octubre."
+  },
+  {
+   "texto": "1 de agosto.",
+   "fallo": "Antes del 1 de agosto se informa sobre el límite de gasto no financiero al Consejo de Política Fiscal y Financiera (art. 30 de la Ley Orgánica 2/2012)."
+  },
+  {
+   "texto": "15 de octubre.",
+   "fallo": "Antes del 15 de octubre publica la Autoridad Independiente de Responsabilidad Fiscal su informe sobre el proyecto (art. 17.1 de la Ley Orgánica 2/2012)."
+  },
+  {
+   "texto": "1 de noviembre.",
+   "fallo": "Sería incompatible con el artículo 134.3 de la Constitución, que exige al menos tres meses de antelación al fin del ejercicio."
+  }
+ ],
+ "explicacion": "El proyecto debe remitirse **antes del 1 de octubre**. La fecha concreta el mandato constitucional de presentarlo al menos tres meses antes de que expiren los presupuestos del año anterior."
+},
+{
+ "tema": 17,
+ "ley": "CE",
+ "art": "134",
+ "prueba": "Toda proposición o enmienda que suponga aumento de los créditos o disminución de los ingresos presupuestarios requerirá la conformidad del Gobierno para su tramitación",
+ "enunciado": "Según el artículo 134.6 de la Constitución Española, la tramitación de toda proposición o enmienda que suponga aumento de los créditos o disminución de los ingresos presupuestarios requerirá:",
+ "opciones": [
+  {
+   "texto": "La conformidad del Gobierno."
+  },
+  {
+   "texto": "El informe favorable del Tribunal de Cuentas.",
+   "fallo": "El Tribunal de Cuentas fiscaliza las cuentas y la gestión económica (art. 136); no autoriza la tramitación de enmiendas."
+  },
+  {
+   "texto": "El dictamen favorable del Consejo de Estado.",
+   "fallo": "La Constitución no exige dictamen del Consejo de Estado para tramitar estas iniciativas."
+  },
+  {
+   "texto": "La mayoría absoluta del Congreso.",
+   "fallo": "La mayoría absoluta se exige para apreciar las situaciones que permiten superar los límites de déficit y deuda (art. 135.4)."
+  }
+ ],
+ "explicacion": "Es una garantía del equilibrio del presupuesto elaborado por el Gobierno: sin su **conformidad** no se tramitan iniciativas que aumenten créditos o reduzcan ingresos presupuestarios."
+},
+{
+ "tema": 17,
+ "ley": "LGP",
+ "art": "50",
+ "prueba": "por importe del dos por ciento del total de gastos para operaciones no financieras",
+ "enunciado": "Según el artículo 50.1 de la Ley 47/2003, General Presupuestaria, el presupuesto del Estado incluirá una sección denominada «Fondo de Contingencia de ejecución presupuestaria», cuyo importe, con las exclusiones que la propia norma señala, será del:",
+ "opciones": [
+  {
+   "texto": "Dos por ciento del total de gastos para operaciones no financieras."
+  },
+  {
+   "texto": "Tres por ciento del total de gastos para operaciones no financieras.",
+   "fallo": "La base de cálculo es correcta, pero el porcentaje fijado por la ley es el dos por ciento."
+  },
+  {
+   "texto": "Dos por ciento del total de gastos para operaciones financieras.",
+   "fallo": "El porcentaje es correcto, pero se calcula sobre las operaciones no financieras."
+  },
+  {
+   "texto": "Cinco por ciento del total de gastos para operaciones corrientes.",
+   "fallo": "Ni el porcentaje ni la base coinciden con el artículo 50.1: es el dos por ciento de las operaciones no financieras."
+  }
+ ],
+ "explicacion": "El Fondo de Contingencia equivale al **dos por ciento de los gastos no financieros**, excluida la financiación de comunidades autónomas y entidades locales. Atiende necesidades inaplazables y no discrecionales."
+},
+{
+ "tema": 17,
+ "ley": "LGP",
+ "art": "52",
+ "prueba": "No podrán realizarse desde créditos para operaciones financieras al resto de los créditos, ni desde créditos para operaciones de capital a créditos para operaciones corrientes",
+ "enunciado": "Señale la respuesta INCORRECTA. Según el artículo 52.1 de la Ley 47/2003, General Presupuestaria, y con carácter general, las transferencias de crédito:",
+ "opciones": [
+  {
+   "texto": "Podrán realizarse desde operaciones de capital a operaciones corrientes."
+  },
+  {
+   "texto": "Podrán realizarse incluso con la creación de créditos nuevos.",
+   "fallo": "Es una afirmación verdadera: el artículo 52.1 admite expresamente crear créditos nuevos."
+  },
+  {
+   "texto": "No podrán realizarse entre distintas secciones presupuestarias.",
+   "fallo": "Es una afirmación verdadera: es la restricción general del artículo 52.1.b."
+  },
+  {
+   "texto": "No minorarán créditos extraordinarios.",
+   "fallo": "Es una afirmación verdadera: lo prohíbe con carácter general el artículo 52.1.c."
+  }
+ ],
+ "explicacion": "Las transferencias son traspasos de dotaciones entre créditos. Entre sus límites está que **no pueden pasar de capital a corriente**, ni de operaciones financieras al resto de los créditos."
+},
+{
+ "tema": 17,
+ "ley": "LOEP",
+ "art": "32",
+ "prueba": "este se destinará, en el caso del Estado, Comunidades Autónomas, y Corporaciones Locales, a reducir el nivel de endeudamiento neto",
+ "enunciado": "Según el artículo 32.1 de la Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, si la liquidación presupuestaria del Estado se sitúa en superávit, este se destinará a:",
+ "opciones": [
+  {
+   "texto": "Reducir el nivel de endeudamiento neto."
+  },
+  {
+   "texto": "Dotar el Fondo de Contingencia.",
+   "fallo": "El Fondo de Contingencia se dota en el propio presupuesto del Estado (art. 50 de la Ley 47/2003), no con el superávit."
+  },
+  {
+   "texto": "Dotar el Fondo de Reserva.",
+   "fallo": "El Fondo de Reserva es el destino prioritario del superávit de la Seguridad Social (art. 32.2), no del Estado."
+  },
+  {
+   "texto": "Aumentar el gasto del ejercicio siguiente.",
+   "fallo": "La ley no permite aplicarlo libremente a más gasto: impone reducir el endeudamiento neto."
+  }
+ ],
+ "explicacion": "El superávit del Estado se aplica a **reducir el endeudamiento neto**, con el límite del volumen de endeudamiento existente. En la Seguridad Social va prioritariamente al Fondo de Reserva."
+},
+{
+ "tema": 17,
+ "ley": "LOEP",
+ "art": "15",
+ "prueba": "dichos objetivos se someterán a nueva votación en el Pleno del Congreso, aprobándose si este los ratifica por mayoría simple",
+ "enunciado": "Según el artículo 15.6 de la Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, si los objetivos de estabilidad presupuestaria y de deuda pública son aprobados por el Congreso y rechazados por el Senado, se someterán a nueva votación en el Pleno del Congreso, aprobándose si este los ratifica por:",
+ "opciones": [
+  {
+   "texto": "Mayoría simple."
+  },
+  {
+   "texto": "Mayoría absoluta.",
+   "fallo": "La mayoría absoluta del Congreso se exige para apreciar las situaciones excepcionales que permiten el déficit estructural (art. 11.3)."
+  },
+  {
+   "texto": "Mayoría de dos tercios.",
+   "fallo": "La ley no exige una mayoría reforzada de dos tercios para ratificar los objetivos."
+  },
+  {
+   "texto": "Mayoría de tres quintos.",
+   "fallo": "La mayoría de tres quintos no aparece en el artículo 15: basta la mayoría simple del Congreso."
+  }
+ ],
+ "explicacion": "El rechazo del Senado se supera con una nueva votación del Congreso por **mayoría simple**. Si los objetivos son rechazados, el Gobierno remite un nuevo acuerdo en el plazo máximo de un mes."
+},
+{
+ "tema": 18,
+ "ley": "CP",
+ "art": "7",
+ "prueba": "los delitos se consideran cometidos en el momento en que el sujeto ejecuta la acción u omite el acto que estaba obligado a realizar",
+ "enunciado": "Una persona dispara a otra el 10 de marzo. El 20 de marzo entra en vigor una reforma del Código Penal y el 2 de abril la víctima fallece a causa del disparo. Según el artículo 7 del Código Penal, a efectos de determinar la ley penal aplicable en el tiempo, el delito se considera cometido:",
+ "opciones": [
+  {
+   "texto": "El 10 de marzo, al ejecutarse la acción."
+  },
+  {
+   "texto": "El 20 de marzo, al entrar en vigor la reforma.",
+   "fallo": "La entrada en vigor de una nueva ley no determina cuándo se comete el delito; lo decisivo es la conducta del autor."
+  },
+  {
+   "texto": "El 2 de abril, al producirse el resultado.",
+   "fallo": "El artículo 7 atiende al momento de la acción u omisión, no al del resultado."
+  },
+  {
+   "texto": "El día en que se dicte la sentencia firme.",
+   "fallo": "La sentencia declara el delito, pero este se considera cometido cuando el autor actúa u omite."
+  }
+ ],
+ "explicacion": "El Código Penal sigue el **criterio de la acción**: cuenta el momento en que el sujeto actúa u omite, no el del resultado. La reforma posterior solo se aplicaría si favoreciera al reo (art. 2.2)."
+},
+{
+ "tema": 18,
+ "ley": "CP",
+ "art": "6",
+ "prueba": "Las medidas de seguridad no pueden resultar ni más gravosas ni de mayor duración que la pena abstractamente aplicable al hecho cometido",
+ "enunciado": "Según el artículo 6.2 del Código Penal, las medidas de seguridad no pueden resultar ni más gravosas ni de mayor duración que:",
+ "opciones": [
+  {
+   "texto": "La pena abstractamente aplicable al hecho cometido."
+  },
+  {
+   "texto": "La pena concretamente impuesta en la sentencia firme.",
+   "fallo": "El límite no es la pena impuesta en concreto, sino la prevista en abstracto para el hecho cometido."
+  },
+  {
+   "texto": "La pena mínima señalada por la ley al hecho cometido.",
+   "fallo": "La ley no toma como referencia el mínimo legal, sino la pena abstractamente aplicable."
+  },
+  {
+   "texto": "La pena inferior en grado a la prevista para el hecho.",
+   "fallo": "El artículo 6.2 no rebaja la referencia en un grado: es la propia pena abstractamente aplicable."
+  }
+ ],
+ "explicacion": "El artículo 6.2 fija dos límites: la **pena abstractamente aplicable al hecho** y lo necesario para prevenir la peligrosidad del autor. El fundamento de las medidas es esa peligrosidad criminal."
+},
+{
+ "tema": 18,
+ "ley": "CP",
+ "art": "8",
+ "prueba": "En defecto de los criterios anteriores, el precepto penal más grave excluirá los que castiguen el hecho con pena menor",
+ "enunciado": "Señale la respuesta INCORRECTA. Según el artículo 8 del Código Penal, los hechos susceptibles de ser calificados con arreglo a dos o más preceptos, y no comprendidos en los artículos 73 a 77, se castigarán observando las siguientes reglas:",
+ "opciones": [
+  {
+   "texto": "En defecto de otros criterios, el precepto más leve excluirá al más grave."
+  },
+  {
+   "texto": "El precepto especial se aplicará con preferencia al general.",
+   "fallo": "Es una regla verdadera: es el criterio de especialidad del artículo 8.1.ª."
+  },
+  {
+   "texto": "El precepto subsidiario se aplicará solo en defecto del principal.",
+   "fallo": "Es una regla verdadera: es el criterio de subsidiariedad del artículo 8.2.ª."
+  },
+  {
+   "texto": "El precepto más amplio absorberá a los que castiguen lo consumido en él.",
+   "fallo": "Es una regla verdadera: es el criterio de absorción o consunción del artículo 8.3.ª."
+  }
+ ],
+ "explicacion": "Los criterios son especialidad, subsidiariedad, absorción y, en su defecto, **alternatividad**. Este último da preferencia al **precepto más grave**, no al más leve."
+},
+{
+ "tema": 18,
+ "ley": "CP",
+ "art": "4",
+ "prueba": "suspenderá la ejecución de la misma en tanto no se resuelva sobre la petición formulada",
+ "enunciado": "Según el artículo 4.4 del Código Penal, si media petición de indulto y el Juez o Tribunal ha apreciado en resolución fundada que por el cumplimiento de la pena puede resultar vulnerado el derecho a un proceso sin dilaciones indebidas:",
+ "opciones": [
+  {
+   "texto": "Suspenderá la ejecución de la pena en tanto no se resuelva la petición."
+  },
+  {
+   "texto": "Ejecutará desde luego la sentencia y expondrá al Gobierno su parecer.",
+   "fallo": "Esa es la actuación prevista cuando la pena resulta notablemente excesiva o la conducta no debiera penarse (art. 4.3)."
+  },
+  {
+   "texto": "Sustituirá la pena por una medida de seguridad de menor duración.",
+   "fallo": "El artículo 4 no permite sustituir la pena por una medida de seguridad mientras se tramita el indulto."
+  },
+  {
+   "texto": "Podrá suspender la ejecución, si lo solicita el Ministerio Fiscal.",
+   "fallo": "En este supuesto la suspensión es obligada y no depende del Fiscal; es potestativa si la finalidad del indulto pudiera resultar ilusoria."
+  }
+ ],
+ "explicacion": "La suspensión es **obligatoria** si peligra el derecho a un proceso sin dilaciones indebidas («suspenderá»). Es **potestativa** cuando ejecutar la sentencia podría hacer ilusoria la finalidad del indulto («podrá»)."
+},
+{
+ "tema": 18,
+ "ley": "CP",
+ "art": "2",
+ "prueba": "Los hechos cometidos bajo la vigencia de una Ley temporal serán juzgados, sin embargo, conforme a ella, salvo que se disponga expresamente lo contrario",
+ "enunciado": "Según el artículo 2.2 del Código Penal, los hechos cometidos bajo la vigencia de una ley temporal serán juzgados:",
+ "opciones": [
+  {
+   "texto": "Conforme a ella, salvo que se disponga expresamente lo contrario."
+  },
+  {
+   "texto": "Conforme a la ley posterior, siempre que sea más favorable al reo.",
+   "fallo": "La retroactividad favorable es la regla general, pero la ley temporal es precisamente su excepción."
+  },
+  {
+   "texto": "Conforme a la ley vigente en el momento de celebrarse el juicio.",
+   "fallo": "La fecha del juicio no determina la ley aplicable: rige la ley temporal vigente al cometerse los hechos."
+  },
+  {
+   "texto": "Conforme a la ley que elija el reo, una vez que haya sido oído.",
+   "fallo": "El reo es oído si hay duda sobre cuál es la ley más favorable (art. 2.2), pero no elige la norma aplicable."
+  }
+ ],
+ "explicacion": "Las **leyes temporales** se aplican a los hechos cometidos durante su vigencia, aunque después haya una ley más favorable. Solo una disposición expresa en contrario lo evita."
+},
+{
+ "tema": 19,
+ "ley": "CP",
+ "art": "13",
+ "prueba": "Cuando la pena, por su extensión, pueda considerarse como leve y como menos grave, el delito se considerará, en todo caso, como leve",
+ "enunciado": "Según el artículo 13.4 del Código Penal, cuando la pena, por su extensión, pueda considerarse como leve y como menos grave, el delito se considerará:",
+ "opciones": [
+  {
+   "texto": "Leve, en todo caso."
+  },
+  {
+   "texto": "Menos grave, en todo caso.",
+   "fallo": "En esta duda la ley opta por la calificación inferior; la superior solo prevalece entre grave y menos grave."
+  },
+  {
+   "texto": "Grave, en todo caso.",
+   "fallo": "La calificación como grave procede cuando la pena puede incluirse a la vez entre las graves y las menos graves."
+  },
+  {
+   "texto": "Leve o menos grave, según decida el Tribunal.",
+   "fallo": "No queda a criterio judicial: el artículo 13.4 impone una única calificación «en todo caso»."
+  }
+ ],
+ "explicacion": "Las dos reglas van en sentido opuesto: entre grave y menos grave, el delito es **grave**; entre menos grave y leve, el delito es **leve**."
+},
+{
+ "tema": 19,
+ "ley": "CP",
+ "art": "14",
+ "prueba": "Si el error, atendidas las circunstancias del hecho y las personales del autor, fuera vencible, la infracción será castigada, en su caso, como imprudente",
+ "enunciado": "Un cazador dispara contra lo que cree un jabalí y hiere a una persona. El Tribunal aprecia un error vencible sobre un hecho constitutivo de la infracción penal. Según el artículo 14.1 del Código Penal:",
+ "opciones": [
+  {
+   "texto": "La infracción será castigada, en su caso, como imprudente."
+  },
+  {
+   "texto": "Quedará excluida la responsabilidad criminal del cazador.",
+   "fallo": "Ese es el efecto del error invencible (art. 14.1, primer inciso), y aquí el Tribunal lo considera vencible."
+  },
+  {
+   "texto": "Se aplicará la pena inferior en uno o dos grados.",
+   "fallo": "Esa consecuencia corresponde al error vencible sobre la ilicitud del hecho (art. 14.3), no sobre un hecho constitutivo."
+  },
+  {
+   "texto": "Se impondrá la pena del delito doloso con una atenuante.",
+   "fallo": "El error vencible de este tipo no se trata como atenuante: remite, en su caso, al castigo como imprudente."
+  }
+ ],
+ "explicacion": "El error sobre un **hecho constitutivo** excluye la responsabilidad si es invencible y lleva al castigo **como imprudente** si es vencible. El error sobre la ilicitud, si es vencible, rebaja la pena en uno o dos grados."
+},
+{
+ "tema": 19,
+ "ley": "CP",
+ "art": "17",
+ "prueba": "La conspiración existe cuando dos o más personas se conciertan para la ejecución de un delito y resuelven ejecutarlo",
+ "enunciado": "Dos personas acuerdan atracar una joyería, trazan el plan y resuelven ejecutarlo, pero son detenidas antes de realizar ningún acto de ejecución. Según las definiciones de los artículos 16 a 18 del Código Penal, se trata de:",
+ "opciones": [
+  {
+   "texto": "Conspiración."
+  },
+  {
+   "texto": "Proposición.",
+   "fallo": "En la proposición, quien ya ha resuelto delinquir invita a otros a participar (art. 17.2); aquí hay concierto y resolución conjunta."
+  },
+  {
+   "texto": "Provocación.",
+   "fallo": "La provocación exige incitar directamente a delinquir por medios que faciliten la publicidad o ante una concurrencia de personas (art. 18.1)."
+  },
+  {
+   "texto": "Tentativa.",
+   "fallo": "La tentativa requiere dar principio a la ejecución por hechos exteriores (art. 16.1), y aquí no ha comenzado."
+  }
+ ],
+ "explicacion": "La **conspiración** reúne dos notas: concierto de dos o más personas y resolución de ejecutar el delito. Solo se castiga en los casos especialmente previstos en la ley (art. 17.3)."
+},
+{
+ "tema": 19,
+ "ley": "CP",
+ "art": "20",
+ "prueba": "Primero. Que el mal causado no sea mayor que el que se trate de evitar",
+ "enunciado": "Según el artículo 20.5.º del Código Penal, NO es requisito de la eximente de estado de necesidad:",
+ "opciones": [
+  {
+   "texto": "Que el mal causado sea, en todo caso, menor que el que se trate de evitar."
+  },
+  {
+   "texto": "Que el necesitado no tenga, por su oficio o cargo, obligación de sacrificarse.",
+   "fallo": "Sí es un requisito: figura en tercer lugar en el artículo 20.5.º."
+  },
+  {
+   "texto": "Que la situación no haya sido provocada intencionadamente por el sujeto.",
+   "fallo": "Sí es un requisito: figura en segundo lugar en el artículo 20.5.º."
+  },
+  {
+   "texto": "Que la lesión del bien jurídico se cause para evitar un mal propio o ajeno.",
+   "fallo": "Sí se exige: el artículo 20.5.º parte de quien, para evitar un mal propio o ajeno, lesiona un bien jurídico o infringe un deber."
+  }
+ ],
+ "explicacion": "La ley pide que el mal causado **no sea mayor** que el que se quiere evitar, de modo que también cabe la eximente cuando ambos males son iguales. No se exige que sea menor."
+},
+{
+ "tema": 19,
+ "ley": "CP",
+ "art": "23",
+ "prueba": "Es circunstancia que puede atenuar o agravar la responsabilidad, según la naturaleza, los motivos y los efectos del delito, ser o haber sido el agraviado cónyuge",
+ "enunciado": "Según el artículo 23 del Código Penal, el hecho de que el agraviado sea o haya sido cónyuge del ofensor:",
+ "opciones": [
+  {
+   "texto": "Puede atenuar o agravar la responsabilidad, según las características del delito."
+  },
+  {
+   "texto": "Agrava la responsabilidad en todo caso, con independencia de la clase de delito.",
+   "fallo": "El parentesco no es siempre agravante: la ley permite que atenúe o agrave según la naturaleza, los motivos y los efectos."
+  },
+  {
+   "texto": "Atenúa la responsabilidad en todo caso, con independencia de la clase de delito.",
+   "fallo": "El artículo 23 no prevé un efecto atenuante automático; depende de la naturaleza, los motivos y los efectos del delito."
+  },
+  {
+   "texto": "Solo puede agravar la responsabilidad mientras se mantenga el vínculo matrimonial.",
+   "fallo": "La ley incluye a quien ha sido cónyuge y admite además el efecto atenuante."
+  }
+ ],
+ "explicacion": "El parentesco es una **circunstancia mixta**: atenúa o agrava según la naturaleza, los motivos y los efectos del delito. Alcanza también a excónyuges, parejas estables, ascendientes, descendientes y hermanos."
+},
+{
+ "tema": 19,
+ "ley": "CP",
+ "art": "21",
+ "prueba": "La de haber procedido el culpable a reparar el daño ocasionado a la víctima, o disminuir sus efectos, en cualquier momento del procedimiento y con anterioridad a la celebración del acto del juicio oral",
+ "enunciado": "Según el artículo 21.5.ª del Código Penal, para apreciar la atenuante de reparación del daño ocasionado a la víctima, el culpable debe haber procedido a repararlo o a disminuir sus efectos con anterioridad a:",
+ "opciones": [
+  {
+   "texto": "La celebración del acto del juicio oral."
+  },
+  {
+   "texto": "El momento de conocer que el proceso se dirige contra él.",
+   "fallo": "Ese límite temporal es el de la atenuante de confesión de la infracción a las autoridades (art. 21.4.ª)."
+  },
+  {
+   "texto": "La firmeza de la sentencia condenatoria.",
+   "fallo": "Sería demasiado tarde: la reparación debe producirse antes de que se celebre el juicio oral."
+  },
+  {
+   "texto": "La interposición de la denuncia o querella.",
+   "fallo": "La ley es más amplia: admite la reparación en cualquier momento del procedimiento anterior al juicio oral."
+  }
+ ],
+ "explicacion": "La **reparación del daño** puede hacerse en cualquier momento del procedimiento anterior al juicio oral. La **confesión**, en cambio, ha de ser previa a conocer que el procedimiento se dirige contra el culpable."
+}
+]

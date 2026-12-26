@@ -1,0 +1,1494 @@
+[
+  {
+    "tema": 1,
+    "ley": "LODP",
+    "art": "2",
+    "prueba": "una vez conseguida la mayoría de los tres quintos en el Congreso, la designación quedará realizada al alcanzarse la mayoría absoluta del Senado",
+    "enunciado": "Según el artículo 2 de la Ley Orgánica 3/1981, del Defensor del Pueblo, si no se alcanzan las mayorías exigidas en la primera propuesta y la Comisión formula otra nueva, el candidato quedará designado cuando obtenga:",
+    "opciones": [
+      {
+        "texto": "Tres quintos en el Congreso y mayoría absoluta en el Senado"
+      },
+      {
+        "texto": "Tres quintos en el Congreso y mayoría simple en el Senado",
+        "fallo": "El Senado rebaja su mayoría en la nueva propuesta, pero solo hasta la absoluta (art. 2.5 LODP). La mayoría simple es la de los acuerdos de la Comisión Mixta (art. 2.3)."
+      },
+      {
+        "texto": "Mayoría absoluta en el Congreso y tres quintos en el Senado",
+        "fallo": "Invierte las Cámaras: el Congreso mantiene siempre los tres quintos y es el Senado el que pasa a la mayoría absoluta (art. 2.5 LODP)."
+      },
+      {
+        "texto": "Mayoría absoluta en el Congreso y mayoría absoluta en el Senado",
+        "fallo": "La rebaja a mayoría absoluta solo afecta al Senado. El Congreso sigue necesitando tres quintos (art. 2.5 LODP)."
+      }
+    ],
+    "explicacion": "En la primera propuesta se exigen tres quintos en ambas Cámaras. Si fracasa, la Comisión formula nuevas propuestas en el plazo máximo de un mes y entonces bastan **tres quintos en el Congreso y mayoría absoluta en el Senado**."
+  },
+  {
+    "tema": 1,
+    "ley": "LODP",
+    "art": "15",
+    "prueba": "en el plazo máximo de un año, contado a partir del momento en que tuviera conocimiento de los hechos objeto de la misma. Dos. Todas las actuaciones del Defensor del Pueblo son gratuitas para el interesado y no será preceptiva la asistencia de Letrado ni de Procurador",
+    "enunciado": "Un interno envía al Defensor del Pueblo una queja razonada, firmada y con sus datos, sobre unos hechos que conoció hace diez meses. No le asiste abogado ni procurador. Conforme al artículo 15 de la Ley Orgánica 3/1981, la queja:",
+    "opciones": [
+      {
+        "texto": "Está en plazo y no necesita abogado ni procurador"
+      },
+      {
+        "texto": "Está fuera de plazo, porque debió presentarla en seis meses",
+        "fallo": "El plazo máximo no es de seis meses, sino de un año desde que se conocieron los hechos (art. 15.1 LODP)."
+      },
+      {
+        "texto": "Está en plazo, pero debe suscribirla también un abogado",
+        "fallo": "La firma exigida es la del interesado. La asistencia de letrado no es preceptiva (art. 15 LODP)."
+      },
+      {
+        "texto": "Está en plazo, pero debe presentarla mediante procurador",
+        "fallo": "El artículo 15.2 LODP dice que no es preceptiva la asistencia de letrado ni de procurador."
+      }
+    ],
+    "explicacion": "La queja se presenta firmada por el interesado, en escrito razonado y en el plazo máximo de **un año** desde que conoció los hechos. Las actuaciones son **gratuitas** y no hace falta abogado ni procurador."
+  },
+  {
+    "tema": 1,
+    "ley": "LODP",
+    "art": "22",
+    "prueba": "En este último supuesto la no remisión de dichos documentos deberá ser acordada por el Consejo de Ministros y se acompañará una certificación acreditativa del acuerdo denegatorio",
+    "enunciado": "Conforme al artículo 22 de la Ley Orgánica 3/1981, del Defensor del Pueblo, la decisión de no remitirle documentos clasificados legalmente como secretos deberá ser acordada por:",
+    "opciones": [
+      {
+        "texto": "El Consejo de Ministros"
+      },
+      {
+        "texto": "El Fiscal General del Estado",
+        "fallo": "El Fiscal General recibe del Defensor las conductas presumiblemente delictivas (art. 25 LODP), pero no decide sobre los documentos secretos."
+      },
+      {
+        "texto": "El Ministro competente por razón de la materia",
+        "fallo": "No basta la decisión de un ministro: el artículo 22.1 LODP exige acuerdo del órgano colegiado, el Consejo de Ministros."
+      },
+      {
+        "texto": "La Comisión Mixta Congreso-Senado",
+        "fallo": "La Comisión Mixta es informada cuando el documento no remitido puede afectar de forma decisiva a la investigación (art. 22.3 LODP), pero no acuerda la negativa."
+      }
+    ],
+    "explicacion": "El Defensor del Pueblo puede solicitar incluso documentos secretos. Si no se le remiten, debe acordarlo el **Consejo de Ministros** y acompañarse certificación del acuerdo denegatorio."
+  },
+  {
+    "tema": 1,
+    "ley": "CE",
+    "art": "90",
+    "prueba": "El veto deberá ser aprobado por mayoría absoluta",
+    "enunciado": "Señale la respuesta INCORRECTA. Según el artículo 90 de la Constitución Española, en la tramitación en el Senado de un proyecto de ley aprobado por el Congreso:",
+    "opciones": [
+      {
+        "texto": "El Senado aprueba su veto por mayoría de tres quintos"
+      },
+      {
+        "texto": "El Senado puede oponer su veto mediante mensaje motivado",
+        "fallo": "Es una afirmación correcta: el artículo 90.2 CE exige mensaje motivado para oponer el veto o introducir enmiendas."
+      },
+      {
+        "texto": "El Senado dispone, con carácter general, de un plazo de dos meses",
+        "fallo": "Es una afirmación correcta: son dos meses desde la recepción del texto (art. 90.2 CE)."
+      },
+      {
+        "texto": "El plazo se reduce a veinte días naturales en los proyectos urgentes",
+        "fallo": "Es una afirmación correcta: así lo prevé el artículo 90.3 CE para los proyectos declarados urgentes por el Gobierno o por el Congreso."
+      }
+    ],
+    "explicacion": "El veto del Senado se aprueba por **mayoría absoluta**, no por tres quintos. El Congreso puede levantarlo ratificando el texto por mayoría absoluta o, pasados dos meses, por mayoría simple."
+  },
+  {
+    "tema": 1,
+    "ley": "CE",
+    "art": "75",
+    "prueba": "Quedan exceptuados de lo dispuesto en el apartado anterior la reforma constitucional, las cuestiones internacionales, las leyes orgánicas y de bases y los Presupuestos Generales del Estado",
+    "enunciado": "De acuerdo con el artículo 75 de la Constitución Española, ¿cuál de los siguientes proyectos puede aprobarse en una Comisión Legislativa Permanente por delegación de la Cámara?",
+    "opciones": [
+      {
+        "texto": "Un proyecto de ley ordinaria sobre comercio interior"
+      },
+      {
+        "texto": "Un proyecto de ley orgánica sobre el derecho de reunión",
+        "fallo": "Las leyes orgánicas están excluidas de la delegación en Comisión por el artículo 75.3 CE."
+      },
+      {
+        "texto": "Un proyecto de ley de bases para formar un texto articulado",
+        "fallo": "Las leyes de bases figuran entre las excepciones del artículo 75.3 CE."
+      },
+      {
+        "texto": "El proyecto de ley de Presupuestos Generales del Estado",
+        "fallo": "Los Presupuestos Generales del Estado no pueden delegarse en las Comisiones (art. 75.3 CE)."
+      }
+    ],
+    "explicacion": "La delegación en Comisiones cabe para proyectos y proposiciones de ley, **salvo** reforma constitucional, cuestiones internacionales, leyes orgánicas y de bases y Presupuestos Generales del Estado. El Pleno puede recabar el debate y la votación en cualquier momento."
+  },
+  {
+    "tema": 1,
+    "ley": "CE",
+    "art": "82",
+    "prueba": "La delegación legislativa deberá otorgarse mediante una ley de bases cuando su objeto sea la formación de textos articulados o por una ley ordinaria cuando se trate de refundir varios textos legales en uno solo",
+    "enunciado": "Según el artículo 82 de la Constitución Española, la delegación legislativa en el Gobierno para refundir varios textos legales en uno solo deberá otorgarse mediante:",
+    "opciones": [
+      {
+        "texto": "Una ley ordinaria"
+      },
+      {
+        "texto": "Una ley de bases",
+        "fallo": "La ley de bases se usa para la formación de textos articulados, no para refundir textos legales (art. 82.2 CE)."
+      },
+      {
+        "texto": "Una ley orgánica",
+        "fallo": "El artículo 82.2 CE pide ley ordinaria. Además, las materias de ley orgánica no pueden ser objeto de delegación (art. 82.1 en relación con el 81 CE)."
+      },
+      {
+        "texto": "Un decreto-ley",
+        "fallo": "El decreto-ley lo dicta el propio Gobierno en casos de extraordinaria y urgente necesidad (art. 86 CE). La delegación la otorgan las Cortes Generales."
+      }
+    ],
+    "explicacion": "Hay dos vías: **ley de bases** para formar textos articulados y **ley ordinaria** para refundir varios textos legales en uno solo. En ambas la delegación es expresa, para materia concreta y con plazo."
+  },
+  {
+    "tema": 2,
+    "ley": "LOPJ",
+    "art": "586",
+    "prueba": "o bien ser un jurista de reconocida competencia con más de veinticinco años de antigüedad en el ejercicio de su profesión",
+    "enunciado": "Conforme al artículo 586 de la Ley Orgánica 6/1985, del Poder Judicial, un jurista de reconocida competencia ajeno a la carrera judicial podrá ser elegido Presidente del Tribunal Supremo y del Consejo General del Poder Judicial. Para ello la ley exige una antigüedad en el ejercicio de su profesión de:",
+    "opciones": [
+      {
+        "texto": "Más de veinticinco años"
+      },
+      {
+        "texto": "Más de quince años",
+        "fallo": "Quince años es lo que se pide a los vocales juristas del Consejo (art. 122.3 CE) y al Fiscal General del Estado (art. 29 EOMF)."
+      },
+      {
+        "texto": "Más de veinte años",
+        "fallo": "El artículo 586.1 LOPJ no fija veinte años, sino más de veinticinco. Veinte es el número de vocales del Consejo."
+      },
+      {
+        "texto": "Más de diez años",
+        "fallo": "Diez años no alcanza la antigüedad que exige el artículo 586.1 LOPJ para este cargo."
+      }
+    ],
+    "explicacion": "Pueden ser elegidos los Magistrados del Tribunal Supremo que reúnan las condiciones para ser Presidente de Sala, o juristas de reconocida competencia con **más de veinticinco años** de ejercicio. La elección exige tres quintos de los miembros del Pleno."
+  },
+  {
+    "tema": 2,
+    "ley": "LOTC",
+    "art": "9",
+    "prueba": "El nombre del elegido se elevará al Rey para su nombramiento por un período de tres años, expirado el cual podrá ser reelegido por una sola vez",
+    "enunciado": "Según el artículo 9 de la Ley Orgánica 2/1979, del Tribunal Constitucional, el Presidente del Tribunal es nombrado por un período de:",
+    "opciones": [
+      {
+        "texto": "Tres años, con posibilidad de una sola reelección"
+      },
+      {
+        "texto": "Tres años, sin posibilidad de ninguna reelección",
+        "fallo": "Acierta el período, pero la ley permite reelegirlo una vez (art. 9.3 LOTC)."
+      },
+      {
+        "texto": "Cinco años, con posibilidad de una sola reelección",
+        "fallo": "Cinco años es el mandato de los vocales del Consejo General del Poder Judicial (art. 122.3 CE), no el del Presidente del Tribunal Constitucional."
+      },
+      {
+        "texto": "Nueve años, sin posibilidad de reelección inmediata",
+        "fallo": "Nueve años es la duración del cargo de Magistrado del Tribunal Constitucional (art. 159.3 CE), no la de su Presidencia."
+      }
+    ],
+    "explicacion": "El Pleno elige al Presidente entre sus miembros por votación secreta y lo propone al Rey. El nombramiento es por **tres años** y admite **una sola reelección**. Igual período tiene el Vicepresidente."
+  },
+  {
+    "tema": 2,
+    "ley": "LOTC",
+    "art": "44",
+    "prueba": "El plazo para interponer el recurso de amparo será de 30 días, a partir de la notificación de la resolución recaída en el proceso judicial",
+    "enunciado": "Una persona considera que una sentencia firme ha vulnerado, de modo inmediato y directo, su derecho a la tutela judicial efectiva, y ha agotado los medios de impugnación. Según el artículo 44 de la Ley Orgánica 2/1979, del Tribunal Constitucional, el plazo para recurrir en amparo es de:",
+    "opciones": [
+      {
+        "texto": "Treinta días"
+      },
+      {
+        "texto": "Veinte días",
+        "fallo": "Veinte días es el plazo cuando la lesión procede del Gobierno, de la Administración o de sus autoridades y funcionarios (art. 43.2 LOTC)."
+      },
+      {
+        "texto": "Tres meses",
+        "fallo": "Tres meses es el plazo del recurso de inconstitucionalidad desde la publicación de la ley (art. 33.1 LOTC)."
+      },
+      {
+        "texto": "Diez días",
+        "fallo": "Diez días es el plazo de alegaciones de las partes y del Ministerio Fiscal antes de plantear la cuestión de inconstitucionalidad (art. 35.2 LOTC)."
+      }
+    ],
+    "explicacion": "Si la vulneración nace de un acto u omisión de un **órgano judicial**, el plazo es de **30 días** desde la notificación de la resolución. Si nace del poder ejecutivo, es de 20 días (art. 43.2)."
+  },
+  {
+    "tema": 2,
+    "ley": "CE",
+    "art": "122",
+    "prueba": "cuatro a propuesta del Congreso de los Diputados, y cuatro a propuesta del Senado, elegidos en ambos casos por mayoría de tres quintos de sus miembros, entre abogados y otros juristas",
+    "enunciado": "Conforme al artículo 122.3 de la Constitución Española, ¿cuántos vocales del Consejo General del Poder Judicial se nombran a propuesta del Senado entre abogados y otros juristas, y con qué mayoría?",
+    "opciones": [
+      {
+        "texto": "Cuatro, elegidos por mayoría de tres quintos"
+      },
+      {
+        "texto": "Cuatro, elegidos por mayoría absoluta",
+        "fallo": "El número es correcto, pero la mayoría que exige el artículo 122.3 CE es la de tres quintos de los miembros de la Cámara."
+      },
+      {
+        "texto": "Ocho, elegidos por mayoría de tres quintos",
+        "fallo": "Ocho es la suma de las dos Cámaras: cuatro a propuesta del Congreso y cuatro a propuesta del Senado (art. 122.3 CE)."
+      },
+      {
+        "texto": "Doce, elegidos por mayoría de dos tercios",
+        "fallo": "Doce son los vocales procedentes de Jueces y Magistrados (art. 122.3 CE), y la mayoría de dos tercios no aparece en este precepto."
+      }
+    ],
+    "explicacion": "El Consejo tiene un Presidente y veinte vocales nombrados por el Rey por cinco años: doce entre Jueces y Magistrados y ocho juristas, **cuatro por cada Cámara**, elegidos por **tres quintos** de sus miembros."
+  },
+  {
+    "tema": 2,
+    "ley": "EOMF",
+    "art": "31",
+    "prueba": "únicamente podrá cesar por los siguientes motivos: a) a petición propia, b) por incurrir en alguna de las incompatibilidades o prohibiciones establecidas en esta Ley, c) en caso de incapacidad o enfermedad que lo inhabilite para el cargo, d) por incumplimiento grave o reiterado de sus funciones, e) cuando cese el Gobierno que lo hubiera propuesto",
+    "enunciado": "Según el artículo 31 de la Ley 50/1981, por la que se regula el Estatuto Orgánico del Ministerio Fiscal, NO es causa de cese del Fiscal General del Estado antes de concluir su mandato:",
+    "opciones": [
+      {
+        "texto": "La reprobación acordada por el Congreso de los Diputados"
+      },
+      {
+        "texto": "La petición de cese formulada por el propio Fiscal General",
+        "fallo": "Sí es causa de cese: es la prevista en la letra a) del artículo 31.1 EOMF."
+      },
+      {
+        "texto": "El cese del Gobierno que lo hubiera propuesto",
+        "fallo": "Sí es causa de cese: la recoge la letra e) del artículo 31.1 EOMF."
+      },
+      {
+        "texto": "El incumplimiento grave o reiterado de sus funciones",
+        "fallo": "Sí es causa de cese: figura en la letra d) del artículo 31.1 EOMF y la aprecia el Consejo de Ministros."
+      }
+    ],
+    "explicacion": "La lista de causas es **cerrada**, porque la ley dice que «únicamente» podrá cesar por ellas. La reprobación parlamentaria no figura. El mandato dura **cuatro años** y, como regla, no es renovable."
+  },
+  {
+    "tema": 2,
+    "ley": "LOTC",
+    "art": "35",
+    "prueba": "El órgano judicial sólo podrá plantear la cuestión una vez concluso el procedimiento y dentro del plazo para dictar sentencia, o la resolución jurisdiccional que procediese",
+    "enunciado": "Un Juez duda de la constitucionalidad de una ley aplicable al caso y de cuya validez depende el fallo. Según el artículo 35 de la Ley Orgánica 2/1979, del Tribunal Constitucional, ¿en qué momento podrá plantear la cuestión de inconstitucionalidad?",
+    "opciones": [
+      {
+        "texto": "Concluso el procedimiento y dentro del plazo para dictar sentencia"
+      },
+      {
+        "texto": "Admitida la demanda y antes de dar traslado de ella a la otra parte",
+        "fallo": "La cuestión no puede plantearse al inicio del proceso: hay que esperar a que el procedimiento esté concluso (art. 35.2 LOTC)."
+      },
+      {
+        "texto": "Contestada la demanda y antes de abrirse el período de prueba",
+        "fallo": "En ese momento el procedimiento no está concluso, que es lo que exige el artículo 35.2 LOTC."
+      },
+      {
+        "texto": "Dictada la sentencia y dentro del plazo previsto para recurrirla",
+        "fallo": "Una vez dictada la sentencia ya es tarde para ese Juez: debe plantearla antes, dentro del plazo para sentenciar (art. 35.2 LOTC)."
+      }
+    ],
+    "explicacion": "El órgano judicial espera a que el procedimiento esté **concluso** y actúa **dentro del plazo para dictar sentencia** o la resolución que proceda. Antes oye a las partes y al Ministerio Fiscal por plazo común de diez días."
+  },
+  {
+    "tema": 3,
+    "ley": "CE",
+    "art": "113",
+    "prueba": "La moción de censura no podrá ser votada hasta que transcurran cinco días desde su presentación. En los dos primeros días de dicho plazo podrán presentarse mociones alternativas",
+    "enunciado": "Según el artículo 113 de la Constitución Española, la moción de censura no puede votarse hasta que transcurra un plazo desde su presentación. Podrán presentarse mociones alternativas durante:",
+    "opciones": [
+      {
+        "texto": "Los dos primeros días del plazo"
+      },
+      {
+        "texto": "Los tres primeros días del plazo",
+        "fallo": "El artículo 113.3 CE limita las mociones alternativas a los dos primeros días, no a los tres."
+      },
+      {
+        "texto": "Los cinco días del plazo completo",
+        "fallo": "Cinco días es lo que debe transcurrir antes de votar la moción. Las alternativas solo caben en los dos primeros (art. 113.3 CE)."
+      },
+      {
+        "texto": "Los dos últimos días del plazo",
+        "fallo": "El número de días es correcto, pero son los dos primeros del plazo, no los últimos (art. 113.3 CE)."
+      }
+    ],
+    "explicacion": "La moción la propone al menos la décima parte de los Diputados y no se vota hasta que pasen cinco días. Las alternativas se presentan en los **dos primeros días** de ese plazo."
+  },
+  {
+    "tema": 3,
+    "ley": "CE",
+    "art": "112",
+    "prueba": "La confianza se entenderá otorgada cuando vote a favor de la misma la mayoría simple de los Diputados",
+    "enunciado": "Señale la respuesta INCORRECTA. En relación con la cuestión de confianza regulada en el artículo 112 de la Constitución Española:",
+    "opciones": [
+      {
+        "texto": "Se otorga con la mayoría absoluta de los Diputados"
+      },
+      {
+        "texto": "La plantea el Presidente ante el Congreso de los Diputados",
+        "fallo": "Es una afirmación correcta: el artículo 112 CE atribuye la iniciativa al Presidente del Gobierno y la residencia ante el Congreso."
+      },
+      {
+        "texto": "Requiere previa deliberación del Consejo de Ministros",
+        "fallo": "Es una afirmación correcta: el artículo 112 CE exige esa deliberación previa."
+      },
+      {
+        "texto": "Puede versar sobre una declaración de política general",
+        "fallo": "Es una afirmación correcta: cabe sobre el programa o sobre una declaración de política general (art. 112 CE)."
+      }
+    ],
+    "explicacion": "Para la confianza basta la **mayoría simple** de los Diputados. La mayoría absoluta es la que necesita la moción de censura (art. 113.1 CE)."
+  },
+  {
+    "tema": 3,
+    "ley": "CE",
+    "art": "99",
+    "prueba": "De no alcanzarse dicha mayoría, se someterá la misma propuesta a nueva votación cuarenta y ocho horas después de la anterior, y la confianza se entenderá otorgada si obtuviere la mayoría simple",
+    "enunciado": "En la primera votación de investidura, el candidato propuesto por el Rey obtiene 170 votos a favor, 174 en contra y 6 abstenciones. Conforme al artículo 99.3 de la Constitución Española:",
+    "opciones": [
+      {
+        "texto": "Se votará de nuevo a las 48 horas y bastará la mayoría simple"
+      },
+      {
+        "texto": "Se votará de nuevo a las 48 horas y se exigirá mayoría absoluta",
+        "fallo": "El plazo es correcto, pero en la segunda votación basta la mayoría simple. La absoluta solo se exige en la primera (art. 99.3 CE)."
+      },
+      {
+        "texto": "El Rey deberá proponer un candidato distinto en el plazo de 48 horas",
+        "fallo": "La misma propuesta se somete a una segunda votación. Las sucesivas propuestas llegan si tampoco entonces se otorga la confianza (art. 99.4 CE)."
+      },
+      {
+        "texto": "El Rey disolverá ambas Cámaras y convocará nuevas elecciones",
+        "fallo": "La disolución solo procede si pasan dos meses desde la primera votación sin que nadie obtenga la confianza (art. 99.5 CE)."
+      }
+    ],
+    "explicacion": "Primera votación: **mayoría absoluta**. Si no se alcanza, segunda votación de la misma propuesta **48 horas después**, en la que basta la **mayoría simple**."
+  },
+  {
+    "tema": 3,
+    "ley": "LRJSP",
+    "art": "74",
+    "prueba": "existirá un Subdelegado del Gobierno, con nivel de Subdirector General, que será nombrado por aquél mediante el procedimiento de libre designación entre funcionarios de carrera",
+    "enunciado": "De acuerdo con el artículo 74 de la Ley 40/2015, de Régimen Jurídico del Sector Público, los Subdelegados del Gobierno en las provincias serán nombrados por:",
+    "opciones": [
+      {
+        "texto": "El Delegado del Gobierno en la Comunidad Autónoma"
+      },
+      {
+        "texto": "El Consejo de Ministros, mediante Real Decreto",
+        "fallo": "Ese es el nombramiento de los Delegados del Gobierno (art. 72.4 LRJSP), no el de los Subdelegados."
+      },
+      {
+        "texto": "El Ministro del Interior, mediante Orden ministerial",
+        "fallo": "Interior ejerce la dependencia funcional en seguridad ciudadana (art. 73.3 LRJSP), pero no nombra a los Subdelegados."
+      },
+      {
+        "texto": "El Presidente del Gobierno, mediante Real Decreto",
+        "fallo": "El Presidente del Gobierno propone el nombramiento de los Delegados (art. 72.4 LRJSP). No nombra a los Subdelegados."
+      }
+    ],
+    "explicacion": "El Subdelegado, con nivel de Subdirector General, lo nombra el **Delegado del Gobierno** por **libre designación** entre funcionarios de carrera del Subgrupo A1 del Estado, las Comunidades Autónomas o las Entidades Locales."
+  },
+  {
+    "tema": 3,
+    "ley": "LRJSP",
+    "art": "72",
+    "prueba": "En las Comunidades Autónomas uniprovinciales en las que no exista Subdelegado la suplencia corresponderá al Secretario General",
+    "enunciado": "El Delegado del Gobierno en una Comunidad Autónoma uniprovincial en la que no existe Subdelegado enferma y debe ser suplido. Según el artículo 72.5 de la Ley 40/2015, la suplencia corresponderá:",
+    "opciones": [
+      {
+        "texto": "Al Secretario General"
+      },
+      {
+        "texto": "Al Subdelegado de la provincia limítrofe",
+        "fallo": "La ley no acude a otra Comunidad. Suple un Subdelegado de la propia Comunidad y, si no existe, el Secretario General (art. 72.5 LRJSP)."
+      },
+      {
+        "texto": "Al Presidente de la Comunidad Autónoma",
+        "fallo": "El Presidente autonómico ostenta la representación ordinaria del Estado (art. 72.1 LRJSP), pero no suple al Delegado del Gobierno."
+      },
+      {
+        "texto": "Al Subsecretario del Interior",
+        "fallo": "El Delegado tiene rango de Subsecretario (art. 72.3 LRJSP), pero su suplencia no recae en el Subsecretario de un Ministerio."
+      }
+    ],
+    "explicacion": "Como regla, suple al Delegado el Subdelegado que él designe y, en su defecto, el de la provincia de la sede. Si la Comunidad es uniprovincial y no hay Subdelegado, suple el **Secretario General**."
+  },
+  {
+    "tema": 3,
+    "ley": "LGOB",
+    "art": "18",
+    "prueba": "se levantará acta en la que figurarán, exclusivamente, las circunstancias relativas al tiempo y lugar de su celebración, la relación de asistentes, los acuerdos adoptados y los informes presentados",
+    "enunciado": "Según el artículo 18 de la Ley 50/1997, del Gobierno, ¿cuál de los siguientes extremos NO figurará en el acta de las sesiones del Consejo de Ministros?",
+    "opciones": [
+      {
+        "texto": "Las deliberaciones mantenidas"
+      },
+      {
+        "texto": "Los informes presentados",
+        "fallo": "Sí figuran en el acta: los menciona expresamente el artículo 18.4 de la Ley del Gobierno."
+      },
+      {
+        "texto": "La relación de asistentes",
+        "fallo": "Sí figura en el acta, conforme al artículo 18.4 de la Ley del Gobierno."
+      },
+      {
+        "texto": "El lugar de celebración",
+        "fallo": "Sí figura: el acta recoge las circunstancias de tiempo y lugar de la sesión (art. 18.4 de la Ley del Gobierno)."
+      }
+    ],
+    "explicacion": "El acta recoge **exclusivamente** tiempo y lugar, asistentes, acuerdos adoptados e informes presentados. Lo deliberado queda fuera porque no aparece en esa lista cerrada."
+  },
+  {
+    "tema": 4,
+    "ley": "CE",
+    "art": "155",
+    "prueba": "el Gobierno, previo requerimiento al Presidente de la Comunidad Autónoma y, en el caso de no ser atendido, con la aprobación por mayoría absoluta del Senado, podrá adoptar las medidas necesarias",
+    "enunciado": "Según el artículo 155 de la Constitución Española, si una Comunidad Autónoma incumple sus obligaciones y desatiende el requerimiento del Gobierno, este podrá adoptar las medidas necesarias con la aprobación de:",
+    "opciones": [
+      {
+        "texto": "El Senado, por mayoría absoluta"
+      },
+      {
+        "texto": "El Congreso, por mayoría absoluta",
+        "fallo": "La mayoría es correcta, pero la Cámara no: el artículo 155.1 CE atribuye la aprobación al Senado."
+      },
+      {
+        "texto": "El Senado, por mayoría de tres quintos",
+        "fallo": "La Cámara es correcta, pero el artículo 155.1 CE exige mayoría absoluta, no tres quintos."
+      },
+      {
+        "texto": "Las Cortes Generales, por mayoría absoluta de cada Cámara",
+        "fallo": "Esa fórmula es la de la apreciación de la necesidad de armonizar normas autonómicas (art. 150.3 CE), no la del artículo 155."
+      }
+    ],
+    "explicacion": "El Gobierno requiere primero al Presidente de la Comunidad Autónoma. Si no es atendido, necesita la aprobación del **Senado por mayoría absoluta**. Para ejecutar las medidas puede dar instrucciones a todas las autoridades autonómicas."
+  },
+  {
+    "tema": 4,
+    "ley": "CE",
+    "art": "150",
+    "prueba": "Corresponde a las Cortes Generales, por mayoría absoluta de cada Cámara, la apreciación de esta necesidad",
+    "enunciado": "De conformidad con el artículo 150.3 de la Constitución Española, apreciar la necesidad de que el Estado dicte leyes que armonicen las disposiciones normativas de las Comunidades Autónomas corresponde:",
+    "opciones": [
+      {
+        "texto": "A las Cortes Generales, por mayoría absoluta de cada Cámara"
+      },
+      {
+        "texto": "A las Cortes Generales, por mayoría de tres quintos de cada Cámara",
+        "fallo": "El órgano es correcto, pero el artículo 150.3 CE pide mayoría absoluta de cada Cámara."
+      },
+      {
+        "texto": "Al Senado, por mayoría absoluta de sus miembros",
+        "fallo": "Esa es la aprobación del artículo 155.1 CE. Para armonizar deben pronunciarse las dos Cámaras (art. 150.3 CE)."
+      },
+      {
+        "texto": "Al Gobierno, previo dictamen del Consejo de Estado",
+        "fallo": "Así se controla el ejercicio de las funciones delegadas (art. 153 b) CE), no se aprecia la necesidad de armonizar."
+      }
+    ],
+    "explicacion": "Las leyes de armonización caben incluso en materias de competencia autonómica cuando lo exija el interés general. Esa necesidad la aprecian las **Cortes Generales por mayoría absoluta de cada Cámara**."
+  },
+  {
+    "tema": 4,
+    "ley": "CE",
+    "art": "153",
+    "prueba": "Por el Gobierno, previo dictamen del Consejo de Estado, el del ejercicio de funciones delegadas a que se refiere el apartado 2 del artículo 150",
+    "enunciado": "Según el artículo 153 de la Constitución Española, el control del ejercicio por las Comunidades Autónomas de las funciones delegadas a que se refiere el artículo 150.2 se ejercerá por:",
+    "opciones": [
+      {
+        "texto": "El Gobierno, previo dictamen del Consejo de Estado"
+      },
+      {
+        "texto": "El Senado, previo informe de la Comunidad Autónoma afectada",
+        "fallo": "El artículo 153 CE no atribuye funciones de control al Senado. Su intervención específica está en el artículo 155 CE."
+      },
+      {
+        "texto": "La jurisdicción contencioso-administrativa, a instancia del Estado",
+        "fallo": "Esta jurisdicción controla la administración autónoma y sus normas reglamentarias (art. 153 c) CE)."
+      },
+      {
+        "texto": "El Tribunal Constitucional, previo requerimiento del Gobierno",
+        "fallo": "El Tribunal Constitucional controla la constitucionalidad de las disposiciones autonómicas con fuerza de ley (art. 153 a) CE)."
+      }
+    ],
+    "explicacion": "Hay cuatro controles: Tribunal Constitucional (normas con fuerza de ley), **Gobierno con dictamen del Consejo de Estado (funciones delegadas)**, jurisdicción contencioso-administrativa (administración y reglamentos) y Tribunal de Cuentas (económico y presupuestario)."
+  },
+  {
+    "tema": 4,
+    "ley": "CE",
+    "art": "151",
+    "prueba": "por las tres cuartas partes de los municipios de cada una de las provincias afectadas que representen, al menos, la mayoría del censo electoral de cada una de ellas",
+    "enunciado": "Conforme al artículo 151.1 de la Constitución Española, para no tener que dejar transcurrir el plazo de cinco años del artículo 148.2, la iniciativa autonómica debe ser acordada, además de por las Diputaciones u órganos interinsulares, por:",
+    "opciones": [
+      {
+        "texto": "Las tres cuartas partes de los municipios de cada provincia afectada"
+      },
+      {
+        "texto": "Las dos terceras partes de los municipios de cada provincia afectada",
+        "fallo": "Dos terceras partes es la proporción de la vía ordinaria del artículo 143.2 CE, no la del artículo 151.1."
+      },
+      {
+        "texto": "Las tres quintas partes de los municipios de cada provincia afectada",
+        "fallo": "El artículo 151.1 CE no habla de tres quintos, sino de tres cuartas partes de los municipios."
+      },
+      {
+        "texto": "La mayoría absoluta de los municipios de cada provincia afectada",
+        "fallo": "La mayoría absoluta se exige a los electores de cada provincia en el referéndum de ratificación (art. 151.1 CE), no a los municipios."
+      }
+    ],
+    "explicacion": "La vía del artículo 151 exige **tres cuartas partes** de los municipios de cada provincia, que representen al menos la mayoría del censo, y un **referéndum** ratificado por la mayoría absoluta de los electores de cada provincia."
+  },
+  {
+    "tema": 4,
+    "ley": "CE",
+    "art": "145",
+    "prueba": "En los demás supuestos, los acuerdos de cooperación entre las Comunidades Autónomas necesitarán la autorización de las Cortes Generales",
+    "enunciado": "Dos Comunidades Autónomas quieren celebrar un acuerdo de cooperación que no encaja en los convenios de gestión y prestación de servicios propios previstos en sus Estatutos. Según el artículo 145.2 de la Constitución Española, necesitarán:",
+    "opciones": [
+      {
+        "texto": "La autorización de las Cortes Generales"
+      },
+      {
+        "texto": "La mera comunicación a las Cortes Generales",
+        "fallo": "La comunicación se refiere a los convenios de gestión y prestación de servicios propios previstos en los Estatutos. Los demás acuerdos necesitan autorización (art. 145.2 CE)."
+      },
+      {
+        "texto": "La autorización del Consejo de Ministros",
+        "fallo": "El artículo 145.2 CE atribuye la autorización a las Cortes Generales, no al Gobierno."
+      },
+      {
+        "texto": "La ratificación mediante referéndum",
+        "fallo": "El referéndum aparece en la vía del artículo 151 y en la reforma de los Estatutos así aprobados (art. 152.2 CE), no en los acuerdos de cooperación."
+      }
+    ],
+    "explicacion": "Los convenios para gestionar servicios propios se rigen por lo previsto en los Estatutos y se **comunican** a las Cortes. El resto de acuerdos de cooperación necesita **autorización de las Cortes Generales**. La federación no se admite en ningún caso."
+  },
+  {
+    "tema": 4,
+    "ley": "CE",
+    "art": "158",
+    "prueba": "se constituirá un Fondo de Compensación con destino a gastos de inversión, cuyos recursos serán distribuidos por las Cortes Generales entre las Comunidades Autónomas y provincias, en su caso",
+    "enunciado": "Según el artículo 158.2 de la Constitución Española, los recursos del Fondo de Compensación destinado a corregir desequilibrios económicos interterritoriales serán distribuidos por:",
+    "opciones": [
+      {
+        "texto": "Las Cortes Generales"
+      },
+      {
+        "texto": "El Consejo de Ministros",
+        "fallo": "El artículo 158.2 CE reserva la distribución a las Cortes Generales, no al Gobierno."
+      },
+      {
+        "texto": "El Tribunal de Cuentas",
+        "fallo": "El Tribunal de Cuentas ejerce el control económico y presupuestario de las Comunidades Autónomas (art. 153 d) CE), no reparte el Fondo."
+      },
+      {
+        "texto": "Las propias Comunidades Autónomas",
+        "fallo": "Las Comunidades Autónomas son destinatarias del Fondo, junto con las provincias en su caso, pero no lo distribuyen (art. 158.2 CE)."
+      }
+    ],
+    "explicacion": "El Fondo de Compensación hace efectivo el principio de solidaridad y se destina a **gastos de inversión**. Lo distribuyen las **Cortes Generales** entre las Comunidades Autónomas y, en su caso, las provincias."
+  },
+  {
+    "tema": 5,
+    "ley": "CE",
+    "art": "94",
+    "prueba": "El Congreso y el Senado serán inmediatamente informados de la conclusión de los restantes tratados o convenios",
+    "enunciado": "Según el artículo 94 de la Constitución Española, ¿cuál de los siguientes tratados o convenios NO requiere la previa autorización de las Cortes Generales, sino solo que se informe de su conclusión a las Cámaras?",
+    "opciones": [
+      {
+        "texto": "Uno de intercambio cultural, sin efectos financieros ni legislativos"
+      },
+      {
+        "texto": "Uno de carácter militar, sin efectos financieros ni legislativos",
+        "fallo": "Los convenios de carácter militar requieren siempre autorización previa (art. 94.1 b) CE)."
+      },
+      {
+        "texto": "Uno de cooperación técnica que exija derogar alguna ley vigente",
+        "fallo": "Requieren autorización los que supongan modificación o derogación de alguna ley (art. 94.1 e) CE)."
+      },
+      {
+        "texto": "Uno de cooperación sanitaria con obligaciones para la Hacienda Pública",
+        "fallo": "Requieren autorización los que impliquen obligaciones financieras para la Hacienda Pública (art. 94.1 d) CE)."
+      }
+    ],
+    "explicacion": "La autorización previa se exige a los tratados políticos, militares, los que afecten a la integridad territorial o a derechos del Título I, los que impliquen obligaciones financieras y los que afecten a leyes. De los **restantes** solo se **informa** al Congreso y al Senado."
+  },
+  {
+    "tema": 5,
+    "ley": "CE",
+    "art": "95",
+    "prueba": "El Gobierno o cualquiera de las Cámaras puede requerir al Tribunal Constitucional para que declare si existe o no esa contradicción",
+    "enunciado": "De acuerdo con el artículo 95.2 de la Constitución Española, ¿quién puede requerir al Tribunal Constitucional para que declare si un tratado internacional contiene estipulaciones contrarias a la Constitución?",
+    "opciones": [
+      {
+        "texto": "El Gobierno o cualquiera de las Cámaras"
+      },
+      {
+        "texto": "El Gobierno o cincuenta Diputados o Senadores",
+        "fallo": "Cincuenta Diputados o cincuenta Senadores pueden interponer el recurso de inconstitucionalidad (art. 162.1 CE), pero no este requerimiento."
+      },
+      {
+        "texto": "El Gobierno o el Defensor del Pueblo",
+        "fallo": "El Defensor del Pueblo está legitimado para el recurso de inconstitucionalidad y el de amparo (art. 162.1 CE), no para el requerimiento del artículo 95.2."
+      },
+      {
+        "texto": "El Gobierno o el Consejo de Estado",
+        "fallo": "El Consejo de Estado es órgano consultivo del Gobierno (art. 107 CE) y no figura en el artículo 95.2 CE."
+      }
+    ],
+    "explicacion": "Un tratado con estipulaciones contrarias a la Constitución exige la **previa revisión constitucional**. Para despejar la duda pueden acudir al Tribunal Constitucional el **Gobierno o cualquiera de las Cámaras**."
+  },
+  {
+    "tema": 5,
+    "prueba": "al menos el 55 % de los miembros que incluya como mínimo a quince y represente al 65 % de la población",
+    "enunciado": "Según el artículo 16 del Tratado de la Unión Europea, la mayoría cualificada en el Consejo exige, como regla general, reunir al menos a quince de sus miembros que representen, como mínimo:",
+    "opciones": [
+      {
+        "texto": "El 55 % de los miembros y el 65 % de la población"
+      },
+      {
+        "texto": "El 65 % de los miembros y el 55 % de la población",
+        "fallo": "Los porcentajes están invertidos: el 55 % se refiere a los miembros del Consejo y el 65 % a la población (art. 16 TUE)."
+      },
+      {
+        "texto": "El 55 % de los miembros y el 55 % de la población",
+        "fallo": "El porcentaje de miembros es correcto, pero la población representada debe alcanzar el 65 % (art. 16 TUE)."
+      },
+      {
+        "texto": "El 65 % de los miembros y el 65 % de la población",
+        "fallo": "El porcentaje de población es correcto, pero el de miembros del Consejo es del 55 % (art. 16 TUE)."
+      }
+    ],
+    "explicacion": "La mayoría cualificada es doble: **55 % de los miembros** del Consejo, con un mínimo de quince, y **65 % de la población** de la Unión. La minoría de bloqueo exige al menos cuatro miembros."
+  },
+  {
+    "tema": 5,
+    "prueba": "Elige a su Presidente por mayoría cualificada para dos años y medio, renovables una sola vez",
+    "enunciado": "Conforme al artículo 15 del Tratado de la Unión Europea, el mandato del Presidente del Consejo Europeo tiene una duración de:",
+    "opciones": [
+      {
+        "texto": "Dos años y medio, renovable una sola vez"
+      },
+      {
+        "texto": "Dos años y medio, no renovable",
+        "fallo": "La duración es correcta, pero el mandato puede renovarse una vez (art. 15 TUE)."
+      },
+      {
+        "texto": "Cinco años, renovable una sola vez",
+        "fallo": "Cinco años duran el mandato de la Comisión Europea (art. 17 TUE) y el del Parlamento Europeo (art. 14 TUE)."
+      },
+      {
+        "texto": "Seis meses, por turno entre los Estados",
+        "fallo": "La rotación cada seis meses es propia de la presidencia del Consejo (art. 16 TUE), institución distinta del Consejo Europeo."
+      }
+    ],
+    "explicacion": "El Consejo Europeo elige a su Presidente por mayoría cualificada para **dos años y medio**, renovables **una sola vez**. No debe confundirse con la presidencia semestral rotatoria del Consejo."
+  },
+  {
+    "tema": 5,
+    "prueba": "Maastricht (7 de febrero de 1992): Tratado de la Unión Europea, ciudadanía europea y moneda única. En vigor el 1 de noviembre de 1993",
+    "enunciado": "¿Qué tratado, en vigor desde el 1 de noviembre de 1993, introdujo la ciudadanía europea y la moneda única?",
+    "opciones": [
+      {
+        "texto": "El Tratado de Maastricht"
+      },
+      {
+        "texto": "El Tratado de Ámsterdam",
+        "fallo": "El Tratado de Ámsterdam es de 1997, posterior a esa fecha, y se centró en la reforma institucional y la ampliación."
+      },
+      {
+        "texto": "El Acta Única Europea",
+        "fallo": "El Acta Única Europea es de 1986 y se asocia al mercado interior, no a la ciudadanía europea."
+      },
+      {
+        "texto": "El Tratado de Lisboa",
+        "fallo": "El Tratado de Lisboa entró en vigor el 1 de diciembre de 2009 y dio personalidad jurídica a la Unión."
+      }
+    ],
+    "explicacion": "El Tratado de la Unión Europea se firmó en **Maastricht** el 7 de febrero de 1992 y entró en vigor el **1 de noviembre de 1993**. Trajo la ciudadanía europea y la moneda única."
+  },
+  {
+    "tema": 5,
+    "prueba": "Directiva: obliga al Estado destinatario en cuanto al resultado y deja a las autoridades nacionales la forma y los medios",
+    "enunciado": "La Unión Europea adopta un acto que obliga a España a alcanzar un resultado determinado, pero deja a las autoridades españolas la elección de la forma y de los medios. Según el artículo 288 del Tratado de Funcionamiento de la Unión Europea, se trata de:",
+    "opciones": [
+      {
+        "texto": "Una directiva"
+      },
+      {
+        "texto": "Un reglamento",
+        "fallo": "El reglamento es obligatorio en todos sus elementos y directamente aplicable, sin dejar a los Estados la forma y los medios (art. 288 TFUE)."
+      },
+      {
+        "texto": "Una decisión",
+        "fallo": "La decisión es obligatoria en todos sus elementos y, si designa destinatarios, solo para ellos (art. 288 TFUE)."
+      },
+      {
+        "texto": "Una recomendación",
+        "fallo": "La recomendación no es vinculante, y el acto descrito sí obliga en cuanto al resultado (art. 288 TFUE)."
+      }
+    ],
+    "explicacion": "La **directiva** obliga al Estado destinatario en cuanto al **resultado** y deja a las autoridades nacionales la **forma y los medios**. El reglamento, en cambio, obliga en todos sus elementos y se aplica directamente."
+  },
+  {
+    "tema": 6,
+    "ley": "RDMIR",
+    "art": "8",
+    "prueba": "La Dirección General de Ejecución Penal y Reinserción Social está integrada por los siguientes órganos directivos con nivel orgánico de subdirección general: a) La Subdirección General de Medio Abierto y de Penas y Medidas Alternativas. b) La Subdirección General de Sanidad Penitenciaria",
+    "enunciado": "Según el artículo 8 del Real Decreto 207/2024, por el que se desarrolla la estructura orgánica básica del Ministerio del Interior, forma parte de la Dirección General de Ejecución Penal y Reinserción Social la Subdirección General de:",
+    "opciones": [
+      {
+        "texto": "Sanidad Penitenciaria"
+      },
+      {
+        "texto": "Análisis e Inspección",
+        "fallo": "Se integra directamente en la Secretaría General de Instituciones Penitenciarias (art. 7.2 d) del Real Decreto 207/2024)."
+      },
+      {
+        "texto": "Recursos Humanos",
+        "fallo": "Se integra directamente en la Secretaría General de Instituciones Penitenciarias (art. 7.2 b) del Real Decreto 207/2024)."
+      },
+      {
+        "texto": "Planificación y Gestión Económica",
+        "fallo": "Se integra directamente en la Secretaría General de Instituciones Penitenciarias (art. 7.2 c) del Real Decreto 207/2024)."
+      }
+    ],
+    "explicacion": "La Dirección General de Ejecución Penal y Reinserción Social tiene **dos** subdirecciones generales: Medio Abierto y Penas y Medidas Alternativas, y **Sanidad Penitenciaria**. Las otras cuatro se integran directamente en la Secretaría General."
+  },
+  {
+    "tema": 6,
+    "ley": "RDTPFE",
+    "art": "8",
+    "prueba": "Determinar anualmente el módulo retributivo de los internos que realicen trabajos productivos en los talleres penitenciarios",
+    "enunciado": "De acuerdo con el Real Decreto 122/2015, por el que se aprueba el Estatuto de la entidad Trabajo Penitenciario y Formación para el Empleo, ¿a quién corresponde determinar anualmente el módulo retributivo de los internos que trabajan en los talleres penitenciarios?",
+    "opciones": [
+      {
+        "texto": "Al Consejo de Administración"
+      },
+      {
+        "texto": "Al Presidente de la entidad",
+        "fallo": "El Presidente aprueba los planes generales de actuación y los gastos, y ordena los pagos (art. 6), pero no fija el módulo retributivo."
+      },
+      {
+        "texto": "Al Director-Gerente",
+        "fallo": "El Director-Gerente dirige los talleres y elabora el anteproyecto de presupuesto (art. 9.2), pero el módulo lo determina otro órgano."
+      },
+      {
+        "texto": "Al titular del Ministerio del Interior",
+        "fallo": "El Ministro nombra y cesa al Director-Gerente (art. 9.1). El módulo retributivo lo determina un órgano de la propia entidad."
+      }
+    ],
+    "explicacion": "El artículo 8 atribuye al **Consejo de Administración** la determinación anual del módulo retributivo, además de aprobar el anteproyecto de presupuestos, las cuentas anuales y el plan de actuación."
+  },
+  {
+    "tema": 6,
+    "ley": "RDTPFE",
+    "art": "9",
+    "prueba": "será nombrado y cesado por el titular del Ministerio del Interior, a propuesta del titular de la Secretaría General de Instituciones Penitenciarias",
+    "enunciado": "Según el artículo 9 del Estatuto de la entidad Trabajo Penitenciario y Formación para el Empleo, aprobado por Real Decreto 122/2015, el Director-Gerente será nombrado y cesado por:",
+    "opciones": [
+      {
+        "texto": "El titular del Ministerio del Interior"
+      },
+      {
+        "texto": "El Consejo de Administración de la entidad",
+        "fallo": "El Consejo aprueba presupuestos, cuentas y plan de actuación (art. 8), pero no nombra al Director-Gerente."
+      },
+      {
+        "texto": "El titular de la Secretaría General de Instituciones Penitenciarias",
+        "fallo": "El Secretario General propone el nombramiento, pero quien nombra y cesa es el titular del Ministerio (art. 9.1)."
+      },
+      {
+        "texto": "El Consejo de Ministros, mediante Real Decreto",
+        "fallo": "El Director-Gerente tiene nivel de subdirector general y su nombramiento no se eleva al Consejo de Ministros (art. 9.1)."
+      }
+    ],
+    "explicacion": "Lo nombra y cesa el **titular del Ministerio del Interior**, a propuesta del titular de la Secretaría General. Debe ser funcionario del subgrupo A1 y se elige entre preseleccionados con publicidad y concurrencia."
+  },
+  {
+    "tema": 6,
+    "ley": "RDTPFE",
+    "art": "10",
+    "prueba": "En cada uno de los centros penitenciarios, existirá la figura de Delegado de la entidad Trabajo Penitenciario y Formación para el Empleo, que ostentará el titular de la Dirección del centro penitenciario",
+    "enunciado": "En un centro penitenciario hay que identificar quién ostenta la condición de Delegado de la entidad Trabajo Penitenciario y Formación para el Empleo. Conforme al artículo 10 de su Estatuto, aprobado por Real Decreto 122/2015, esa figura corresponde:",
+    "opciones": [
+      {
+        "texto": "Al Director del centro"
+      },
+      {
+        "texto": "Al Administrador del centro",
+        "fallo": "El artículo 10.2 del Estatuto no menciona al Administrador: la figura va unida a la Dirección del centro."
+      },
+      {
+        "texto": "Al funcionario que designe el Director-Gerente",
+        "fallo": "El Director-Gerente se coordina con el Delegado, pero no lo designa: el cargo corresponde a quien dirige el centro (art. 10.2)."
+      },
+      {
+        "texto": "Al Subdirector de Tratamiento del centro",
+        "fallo": "Aunque el trabajo guarde relación con el tratamiento, el artículo 10.2 atribuye la figura al titular de la Dirección."
+      }
+    ],
+    "explicacion": "En cada centro hay un Delegado de la entidad, que es siempre el **titular de la Dirección**. Supervisa la actividad de la entidad en el centro en coordinación con el Director-Gerente."
+  },
+  {
+    "tema": 6,
+    "ley": "RDMIR",
+    "art": "7",
+    "prueba": "La coordinación de las relaciones, comunicaciones e informes con el Defensor del Pueblo, las Cortes Generales y en materia de transparencia",
+    "enunciado": "Según el artículo 7 del Real Decreto 207/2024, dentro de la Secretaría General de Instituciones Penitenciarias, coordinar las relaciones, comunicaciones e informes con el Defensor del Pueblo y las Cortes Generales corresponde a la Subdirección General de:",
+    "opciones": [
+      {
+        "texto": "Relaciones Institucionales y Coordinación Territorial"
+      },
+      {
+        "texto": "Medio Abierto y de Penas y Medidas Alternativas",
+        "fallo": "Esta subdirección gestiona el régimen abierto y las penas alternativas y depende de la Dirección General de Ejecución Penal y Reinserción Social (art. 8.3)."
+      },
+      {
+        "texto": "Planificación y Gestión Económica",
+        "fallo": "Se ocupa del presupuesto, la contratación, los inmuebles y los planes informáticos (art. 7.5)."
+      },
+      {
+        "texto": "Análisis e Inspección",
+        "fallo": "Atiende y resuelve las quejas de los internos sobre los servicios (art. 7.6 e)), pero no coordina las relaciones con el Defensor del Pueblo."
+      }
+    ],
+    "explicacion": "El artículo 7.3 d) atribuye a **Relaciones Institucionales y Coordinación Territorial** la coordinación con el Defensor del Pueblo y las Cortes Generales, además de la transparencia. No debe confundirse con las quejas de los internos, que resuelve Análisis e Inspección."
+  },
+  {
+    "tema": 6,
+    "ley": "RDTPFE",
+    "art": "8",
+    "prueba": "Serán atribuciones del Consejo de Administración: a) Cumplir y velar por el cumplimiento de los fines esenciales de la entidad Trabajo Penitenciario y Formación para el Empleo. b) Aprobar el anteproyecto de presupuestos, así como, las cuentas anuales de la entidad",
+    "enunciado": "De acuerdo con los artículos 6 y 8 del Estatuto de la entidad Trabajo Penitenciario y Formación para el Empleo, aprobado por Real Decreto 122/2015, NO corresponde al Presidente de la entidad:",
+    "opciones": [
+      {
+        "texto": "Aprobar las cuentas anuales de la entidad"
+      },
+      {
+        "texto": "Aprobar los planes generales de actuación de la entidad",
+        "fallo": "Sí corresponde al Presidente, según la letra a) del artículo 6."
+      },
+      {
+        "texto": "Rendir las cuentas anuales al Tribunal de Cuentas",
+        "fallo": "Sí corresponde al Presidente, según la letra f) del artículo 6. Rendirlas es distinto de aprobarlas."
+      },
+      {
+        "texto": "Convocar las sesiones del Consejo de Administración",
+        "fallo": "Sí corresponde al Presidente, que además las preside (art. 6 b))."
+      }
+    ],
+    "explicacion": "Las cuentas anuales pasan por tres manos: las **formula** el Director-Gerente (art. 9), las **aprueba el Consejo de Administración** (art. 8) y las **rinde** el Presidente al Tribunal de Cuentas (art. 6)."
+  },
+  {
+    "tema": 7,
+    "ley": "RP",
+    "art": "284",
+    "prueba": "En los supuestos de vacante, ausencia o enfermedad del Director, el centro directivo, mediante resolución motivada, designará su suplente entre los Subdirectores del centro penitenciario",
+    "enunciado": "El Director de un centro penitenciario causa baja por enfermedad. Según el artículo 284 del Reglamento Penitenciario, su suplente será designado por:",
+    "opciones": [
+      {
+        "texto": "El centro directivo, entre los Subdirectores del centro"
+      },
+      {
+        "texto": "El centro directivo, entre los Jefes de Servicios del centro",
+        "fallo": "El órgano es correcto, pero la designación recae en un Subdirector. El Jefe de Servicios coordina el área de vigilancia (art. 283 RP)."
+      },
+      {
+        "texto": "El propio Director, entre los funcionarios del centro",
+        "fallo": "Esa regla es la de la suplencia del Administrador cuando no lo designe el órgano competente (art. 284.2 RP)."
+      },
+      {
+        "texto": "El Consejo de Dirección, entre los Subdirectores del centro",
+        "fallo": "La designación corresponde al centro directivo mediante resolución motivada, no a un órgano colegiado del centro (art. 284.1 RP)."
+      }
+    ],
+    "explicacion": "En vacante, ausencia o enfermedad del Director, el **centro directivo** designa suplente **entre los Subdirectores**, con resolución motivada. Para el Administrador, en defecto de designación, resuelve el Director entre los funcionarios del centro."
+  },
+  {
+    "tema": 7,
+    "ley": "RP81",
+    "art": "307",
+    "prueba": "Por la noche no abrirá sin previo conocimiento y autorización del Jefe de Servicios",
+    "enunciado": "Conforme al artículo 307 del Reglamento Penitenciario aprobado por Real Decreto 1201/1981, el funcionario encargado de la Unidad de rastrillo no abrirá por la noche sin previo conocimiento y autorización de:",
+    "opciones": [
+      {
+        "texto": "El Jefe de Servicios"
+      },
+      {
+        "texto": "El Jefe de la Guardia exterior",
+        "fallo": "El Jefe de la Guardia exterior puede recibir las llaves de la Unidad de acceso al acabar la jornada (art. 305.3 a)), pero no autoriza la apertura del rastrillo."
+      },
+      {
+        "texto": "El Director del establecimiento",
+        "fallo": "El artículo 307.2 a) no exige acudir al Director: basta el conocimiento y la autorización del Jefe de Servicios."
+      },
+      {
+        "texto": "El encargado de la galería",
+        "fallo": "El encargado de galería autoriza por escrito las salidas de internos de su Unidad (art. 309.3 c)), no la apertura nocturna del rastrillo."
+      }
+    ],
+    "explicacion": "El encargado del rastrillo abre y cierra personalmente y conserva siempre las llaves. De noche necesita el previo conocimiento y la autorización del **Jefe de Servicios**."
+  },
+  {
+    "tema": 7,
+    "ley": "L39",
+    "art": "3",
+    "prueba": "Cuerpo Especial de Instituciones Penitenciarias. Corresponde a los funcionarios de este Cuerpo realizar los cometidos de colaboración no asignados al Cuerpo Técnico de Instituciones Penitenciarias",
+    "enunciado": "Según el artículo 3 de la Ley 39/1970, de reestructuración de los Cuerpos Penitenciarios, realizar los cometidos de colaboración no asignados al Cuerpo Técnico y encargarse de la administración del establecimiento corresponde al:",
+    "opciones": [
+      {
+        "texto": "Cuerpo Especial de Instituciones Penitenciarias"
+      },
+      {
+        "texto": "Cuerpo de Ayudantes de Instituciones Penitenciarias",
+        "fallo": "Los Ayudantes realizan la vigilancia y custodia interior y las tareas administrativas de colaboración o trámite precisas (art. 3 de la Ley 36/1977)."
+      },
+      {
+        "texto": "Cuerpo de Enfermeros de Instituciones Penitenciarias",
+        "fallo": "Es la nueva denominación de los Ayudantes Técnicos Sanitarios (art. 4.Dos de la Ley 39/1970), un cuerpo sanitario."
+      },
+      {
+        "texto": "Cuerpo Facultativo de Sanidad Penitenciaria",
+        "fallo": "Es la nueva denominación de la Escala Facultativa de Sanidad de Prisiones (art. 3.Dos de la Ley 39/1970), de carácter sanitario."
+      }
+    ],
+    "explicacion": "El **Cuerpo Especial** asume la colaboración no asignada al Cuerpo Técnico, vela por el régimen y la disciplina y se encarga de la **administración del establecimiento**. También puede ejercer funciones de dirección e inspección."
+  },
+  {
+    "tema": 7,
+    "ley": "LOGP",
+    "art": "80",
+    "prueba": "que hubiesen presenciado los hechos, constituirán base suficiente para adoptar la resolución que proceda, salvo prueba en contrario",
+    "enunciado": "De acuerdo con el artículo 80 de la Ley Orgánica General Penitenciaria, en los procedimientos disciplinarios, los informes de los funcionarios penitenciarios que hubiesen presenciado los hechos en el ejercicio de sus funciones:",
+    "opciones": [
+      {
+        "texto": "Son base suficiente para resolver, salvo prueba en contrario"
+      },
+      {
+        "texto": "Son base suficiente para resolver, sin admitir prueba en contrario",
+        "fallo": "La ley deja a salvo la prueba en contrario, así que el informe puede ser desvirtuado (art. 80.Dos LOGP)."
+      },
+      {
+        "texto": "Tienen valor de simple denuncia y no bastan para resolver",
+        "fallo": "El artículo 80.Dos LOGP les da más fuerza: constituyen base suficiente para adoptar la resolución."
+      },
+      {
+        "texto": "Son base suficiente solo si los ratifica el Jefe de Servicios",
+        "fallo": "El artículo 80.Dos LOGP no exige ninguna ratificación. Lo que pide es haber presenciado los hechos."
+      }
+    ],
+    "explicacion": "El informe del funcionario que presenció los hechos es **base suficiente** para resolver, pero cabe **prueba en contrario**. El funcionario debe aportar además todos los elementos probatorios disponibles."
+  },
+  {
+    "tema": 8,
+    "ley": "TREBEP",
+    "art": "48",
+    "prueba": "Por fallecimiento del cónyuge, pareja de hecho o familiar dentro del primer grado de consanguinidad, diez días hábiles",
+    "enunciado": "Fallece la madre de un funcionario del Cuerpo de Ayudantes en la misma localidad donde este presta servicio. Según el artículo 48 del texto refundido de la Ley del Estatuto Básico del Empleado Público, le corresponde un permiso de:",
+    "opciones": [
+      {
+        "texto": "Diez días hábiles"
+      },
+      {
+        "texto": "Cinco días hábiles",
+        "fallo": "Cinco días corresponden, por ejemplo, al fallecimiento de un familiar de segundo grado en distinta localidad (art. 48 a bis) TREBEP)."
+      },
+      {
+        "texto": "Tres días hábiles",
+        "fallo": "Tres días corresponden al fallecimiento en la misma localidad de un familiar de primer grado de afinidad o de segundo grado (art. 48 a bis) TREBEP)."
+      },
+      {
+        "texto": "Cuatro días hábiles",
+        "fallo": "Cuatro días es el permiso por accidente o enfermedad graves u hospitalización de un familiar de segundo grado (art. 48 a) TREBEP)."
+      }
+    ],
+    "explicacion": "Por fallecimiento del cónyuge, pareja de hecho o familiar de **primer grado de consanguinidad** el permiso es de **diez días hábiles**, sin distinguir localidad. Puede iniciarse dentro de las cuatro semanas posteriores al fallecimiento."
+  },
+  {
+    "tema": 8,
+    "ley": "TREBEP",
+    "art": "39",
+    "prueba": "Hasta 30 funcionarios se elegirá un Delegado, y de 31 a 49 se elegirán tres, que ejercerán su representación conjunta y mancomunadamente",
+    "enunciado": "Una unidad electoral cuenta con 40 funcionarios. Según el artículo 39 del texto refundido de la Ley del Estatuto Básico del Empleado Público, su representación corresponderá a:",
+    "opciones": [
+      {
+        "texto": "Tres Delegados de Personal"
+      },
+      {
+        "texto": "Un Delegado de Personal",
+        "fallo": "Un solo Delegado se elige en unidades de hasta 30 funcionarios (art. 39.2 TREBEP)."
+      },
+      {
+        "texto": "Cinco Delegados de Personal",
+        "fallo": "Cinco es el número de representantes de una Junta de Personal en unidades de 50 a 100 funcionarios (art. 39.5 TREBEP)."
+      },
+      {
+        "texto": "Una Junta de Personal",
+        "fallo": "La Junta de Personal exige un censo mínimo de 50 funcionarios (art. 39.3 TREBEP)."
+      }
+    ],
+    "explicacion": "Entre 6 y 49 funcionarios representan los Delegados de Personal: **uno hasta 30** y **tres de 31 a 49**. A partir de 50 se constituye Junta de Personal."
+  },
+  {
+    "tema": 8,
+    "ley": "TREBEP",
+    "art": "96",
+    "prueba": "Demérito, que consistirá en la penalización a efectos de carrera, promoción o movilidad voluntaria",
+    "enunciado": "Entre las sanciones disciplinarias del artículo 96 del texto refundido de la Ley del Estatuto Básico del Empleado Público figura el demérito, que consiste en:",
+    "opciones": [
+      {
+        "texto": "La penalización a efectos de carrera, promoción o movilidad voluntaria"
+      },
+      {
+        "texto": "La pérdida temporal del complemento específico del puesto de trabajo",
+        "fallo": "El artículo 96 TREBEP no vincula el demérito a las retribuciones, sino a la carrera, la promoción y la movilidad voluntaria."
+      },
+      {
+        "texto": "El traslado forzoso a otro puesto sin cambio de localidad de residencia",
+        "fallo": "El traslado forzoso, con o sin cambio de localidad, es otra sanción, recogida en la letra d) del artículo 96.1 TREBEP."
+      },
+      {
+        "texto": "El apartamiento temporal de las funciones con pérdida de derechos",
+        "fallo": "Eso describe la suspensión firme de funciones, prevista en la letra c) del artículo 96.1 TREBEP con un máximo de seis años."
+      }
+    ],
+    "explicacion": "El demérito penaliza al funcionario en su **carrera, promoción o movilidad voluntaria**. Es una sanción distinta del traslado forzoso, de la suspensión firme y del apercibimiento."
+  },
+  {
+    "tema": 8,
+    "ley": "RDDIS",
+    "art": "36",
+    "prueba": "El pliego de cargos se notificará al inculpado concediéndosele un plazo de diez días para que pueda contestarlo con las alegaciones que considere convenientes a su defensa",
+    "enunciado": "Según el artículo 36 del Reglamento de Régimen Disciplinario de los Funcionarios de la Administración del Estado, aprobado por Real Decreto 33/1986, el plazo concedido al inculpado para contestar el pliego de cargos es de:",
+    "opciones": [
+      {
+        "texto": "Diez días"
+      },
+      {
+        "texto": "Quince días",
+        "fallo": "El artículo 36 no concede quince días. Diez días es también el plazo de alegaciones de los artículos 41 y 43."
+      },
+      {
+        "texto": "Un mes",
+        "fallo": "Un mes es el plazo máximo del Instructor para formular el pliego de cargos (art. 35.1) y el previsto para practicar las pruebas (art. 37.1)."
+      },
+      {
+        "texto": "Cinco días",
+        "fallo": "El artículo 36 no fija cinco días: concede diez para alegar, aportar documentos y solicitar pruebas."
+      }
+    ],
+    "explicacion": "El Instructor formula el pliego de cargos en un plazo no superior a un mes desde la incoación y el inculpado dispone de **diez días** para contestarlo. En ese trámite debe pedir las pruebas que considere necesarias."
+  },
+  {
+    "tema": 8,
+    "ley": "RDDIS",
+    "art": "16",
+    "prueba": "no podrán obtener nuevo destino por ningún procedimiento en la localidad desde la que fueron trasladados, durante tres años, cuando hubiere sido impuesta por falta muy grave, y durante uno cuando hubiere correspondido a la comisión de una falta grave",
+    "enunciado": "Un funcionario es sancionado por una falta grave con traslado con cambio de residencia. Conforme al artículo 16 del Real Decreto 33/1986, no podrá obtener nuevo destino en la localidad desde la que fue trasladado durante:",
+    "opciones": [
+      {
+        "texto": "Un año"
+      },
+      {
+        "texto": "Tres años",
+        "fallo": "Tres años es la prohibición cuando el traslado se impone por falta muy grave (art. 16 del Real Decreto 33/1986)."
+      },
+      {
+        "texto": "Dos años",
+        "fallo": "Dos años no aparece en el artículo 16, que solo distingue entre tres años por falta muy grave y uno por falta grave."
+      },
+      {
+        "texto": "Seis meses",
+        "fallo": "El artículo 16 no prevé seis meses para el traslado. La prohibición mínima es de un año, por falta grave."
+      }
+    ],
+    "explicacion": "La prohibición de volver a la localidad dura **tres años si la falta es muy grave y uno si es grave**. Se computa desde el momento en que se efectuó el traslado."
+  },
+  {
+    "tema": 8,
+    "ley": "LINC",
+    "art": "12",
+    "prueba": "La participación superior al 10 por 100 en el capital de las Empresas o Sociedades a que se refiere el párrafo anterior",
+    "enunciado": "Según el artículo 12 de la Ley 53/1984, de incompatibilidades, el límite máximo de participación que el personal incluido en su ámbito puede tener en el capital de empresas concesionarias o contratistas del sector público es del:",
+    "opciones": [
+      {
+        "texto": "10 por 100"
+      },
+      {
+        "texto": "5 por 100",
+        "fallo": "El límite que fija el artículo 12.1 d) es del 10 por 100. Una participación del 6 por 100, por ejemplo, no lo supera."
+      },
+      {
+        "texto": "30 por 100",
+        "fallo": "El 30 por 100 aparece en el artículo 16.4, como tope del complemento específico respecto de la retribución básica para reconocer la compatibilidad privada."
+      },
+      {
+        "texto": "50 por 100",
+        "fallo": "El 50 por 100 es el incremento máximo de remuneración para los funcionarios del grupo E en dos actividades públicas (art. 7.1)."
+      }
+    ],
+    "explicacion": "El artículo 12.1 d) prohíbe la participación **superior al 10 por 100** en empresas concesionarias, contratistas, arrendatarias o administradoras de monopolios, o con participación o aval del sector público."
+  },
+  {
+    "tema": 8,
+    "ley": "LINC",
+    "art": "10",
+    "prueba": "A falta de opción en el plazo señalado se entenderá que optan por el nuevo puesto, pasando a la situación de excedencia voluntaria en los que vinieran desempeñando",
+    "enunciado": "Una funcionaria accede a un nuevo puesto del sector público incompatible con el que desempeña y deja pasar el plazo de toma de posesión sin optar por ninguno. Según el artículo 10 de la Ley 53/1984, de incompatibilidades, se entenderá que opta por:",
+    "opciones": [
+      {
+        "texto": "El nuevo puesto, con excedencia voluntaria en el anterior"
+      },
+      {
+        "texto": "El nuevo puesto, con excedencia forzosa en el anterior",
+        "fallo": "La opción presunta es correcta, pero la situación en el puesto anterior es la de excedencia voluntaria (art. 10)."
+      },
+      {
+        "texto": "El puesto anterior, con renuncia al nombramiento en el nuevo",
+        "fallo": "Es al revés: el silencio se interpreta a favor del nuevo puesto (art. 10)."
+      },
+      {
+        "texto": "El puesto anterior, con excedencia voluntaria en el nuevo",
+        "fallo": "El artículo 10 presume la opción por el nuevo puesto, y la excedencia voluntaria se produce en el que se venía desempeñando."
+      }
+    ],
+    "explicacion": "Hay que optar dentro del plazo de toma de posesión. Si no se hace, la ley presume que se elige el **nuevo puesto** y se pasa a **excedencia voluntaria** en el anterior."
+  },
+  {
+    "tema": 8,
+    "ley": "RDDIS",
+    "art": "8",
+    "prueba": "Son faltas leves: a) El incumplimiento injustificado del horario de trabajo, cuando no suponga falta grave. b) La falta de asistencia injustificada de un día",
+    "enunciado": "Según el Reglamento de Régimen Disciplinario aprobado por Real Decreto 33/1986, ¿cuál de las siguientes conductas NO constituye falta grave, sino leve?",
+    "opciones": [
+      {
+        "texto": "La falta de asistencia injustificada de un día"
+      },
+      {
+        "texto": "La grave desconsideración con los compañeros",
+        "fallo": "Es falta grave conforme al artículo 7.1 e). La que es leve es la mera incorrección con los compañeros (art. 8 c))."
+      },
+      {
+        "texto": "El abuso de autoridad en el ejercicio del cargo",
+        "fallo": "Es falta grave conforme al artículo 7.1 b)."
+      },
+      {
+        "texto": "La evasión de los sistemas de control de horarios",
+        "fallo": "Es falta grave conforme al artículo 7.1 p), que castiga las acciones u omisiones dirigidas a evadir esos sistemas."
+      }
+    ],
+    "explicacion": "Faltar **un día** sin justificación es falta **leve** (art. 8 b)). Pasa a ser grave la tercera falta injustificada en tres meses cuando las dos anteriores se sancionaron como leves (art. 7.1 m))."
+  },
+  {
+    "tema": 9,
+    "ley": "TREBEP",
+    "art": "60",
+    "prueba": "El personal de elección o de designación política, los funcionarios interinos y el personal eventual no podrán formar parte de los órganos de selección",
+    "enunciado": "Conforme al artículo 60 del texto refundido de la Ley del Estatuto Básico del Empleado Público, NO podrán formar parte de los órganos de selección:",
+    "opciones": [
+      {
+        "texto": "Los funcionarios interinos"
+      },
+      {
+        "texto": "Los funcionarios de carrera del mismo cuerpo",
+        "fallo": "Pueden formar parte. En la Administración General del Estado el límite es que no sean mayoría (art. 13.1 del Real Decreto 364/1995)."
+      },
+      {
+        "texto": "Los funcionarios de carrera de otros cuerpos",
+        "fallo": "El artículo 60.2 TREBEP no los excluye. Solo aparta al personal político, a los interinos y al personal eventual."
+      },
+      {
+        "texto": "Los funcionarios de carrera con titulación superior",
+        "fallo": "La titulación superior a la exigida no excluye: el artículo 11 del Real Decreto 364/1995 pide nivel igual o superior."
+      }
+    ],
+    "explicacion": "Quedan excluidos el personal de elección o designación política, los **funcionarios interinos** y el personal eventual. La pertenencia es siempre a título individual, no en representación de nadie."
+  },
+  {
+    "tema": 9,
+    "ley": "TREBEP",
+    "art": "62",
+    "prueba": "Nombramiento por el órgano o autoridad competente, que será publicado en el Diario Oficial correspondiente. c) Acto de acatamiento de la Constitución",
+    "enunciado": "El artículo 62 del texto refundido de la Ley del Estatuto Básico del Empleado Público enumera los requisitos sucesivos para adquirir la condición de funcionario de carrera. ¿Cuál sigue inmediatamente al nombramiento por la autoridad competente?",
+    "opciones": [
+      {
+        "texto": "El acto de acatamiento de la Constitución"
+      },
+      {
+        "texto": "La toma de posesión dentro del plazo establecido",
+        "fallo": "Es el último requisito, letra d), y va después del acatamiento de la Constitución (art. 62.1 TREBEP)."
+      },
+      {
+        "texto": "La superación del correspondiente proceso selectivo",
+        "fallo": "Es el primer requisito, letra a), anterior al nombramiento (art. 62.1 TREBEP)."
+      },
+      {
+        "texto": "La incorporación efectiva al puesto de trabajo",
+        "fallo": "No figura como requisito en el artículo 62.1 TREBEP, que termina con la toma de posesión."
+      }
+    ],
+    "explicacion": "El orden es: superación del proceso selectivo, nombramiento publicado, **acatamiento de la Constitución** y toma de posesión. Los cuatro requisitos deben cumplirse de forma **sucesiva**."
+  },
+  {
+    "tema": 9,
+    "ley": "TREBEP",
+    "art": "64",
+    "prueba": "No podrá ser aceptada la renuncia cuando el funcionario esté sujeto a expediente disciplinario",
+    "enunciado": "Un funcionario sujeto a expediente disciplinario presenta por escrito la renuncia voluntaria a su condición. De acuerdo con el artículo 64 del texto refundido de la Ley del Estatuto Básico del Empleado Público, la Administración:",
+    "opciones": [
+      {
+        "texto": "No podrá aceptar la renuncia"
+      },
+      {
+        "texto": "Deberá aceptarla y archivar el expediente",
+        "fallo": "El expediente en curso impide precisamente aceptar la renuncia (art. 64.2 TREBEP)."
+      },
+      {
+        "texto": "Podrá aceptarla si la falta no es muy grave",
+        "fallo": "El artículo 64.2 TREBEP no distingue según la gravedad: basta con estar sujeto a expediente disciplinario."
+      },
+      {
+        "texto": "No tendrá que pronunciarse sobre ella",
+        "fallo": "La renuncia no opera sola: requiere aceptación expresa, que en este caso está prohibida (art. 64.1 y 2 TREBEP)."
+      }
+    ],
+    "explicacion": "La renuncia se presenta por escrito y necesita aceptación expresa. **No puede aceptarse** si hay **expediente disciplinario** o auto de procesamiento o de apertura de juicio oral por algún delito."
+  },
+  {
+    "tema": 9,
+    "ley": "TREBEP",
+    "art": "70",
+    "prueba": "En todo caso, la ejecución de la oferta de empleo público o instrumento similar deberá desarrollarse dentro del plazo improrrogable de tres años",
+    "enunciado": "Según el artículo 70 del texto refundido de la Ley del Estatuto Básico del Empleado Público, la ejecución de la oferta de empleo público deberá desarrollarse dentro del plazo:",
+    "opciones": [
+      {
+        "texto": "Improrrogable de tres años"
+      },
+      {
+        "texto": "Improrrogable de dos años",
+        "fallo": "El carácter improrrogable es correcto, pero el plazo del artículo 70.1 TREBEP es de tres años."
+      },
+      {
+        "texto": "De dos años, prorrogable por otro",
+        "fallo": "El artículo 70.1 TREBEP no admite prórroga y fija tres años desde el principio."
+      },
+      {
+        "texto": "De un año, prorrogable por otro",
+        "fallo": "La oferta se aprueba anualmente (art. 70.2 TREBEP), pero su ejecución dispone de tres años improrrogables."
+      }
+    ],
+    "explicacion": "La oferta se aprueba **cada año**, pero su ejecución tiene un plazo **improrrogable de tres años**. Obliga a convocar las plazas comprometidas y hasta un diez por cien adicional."
+  },
+  {
+    "tema": 9,
+    "ley": "TREBEP",
+    "art": "68",
+    "prueba": "Si transcurrido el plazo para dictar la resolución, no se hubiera producido de forma expresa, se entenderá desestimada la solicitud",
+    "enunciado": "Una persona que perdió la condición de funcionario por una pena de inhabilitación solicita la rehabilitación. Conforme al artículo 68 del texto refundido de la Ley del Estatuto Básico del Empleado Público, si transcurre el plazo sin resolución expresa, la solicitud se entenderá:",
+    "opciones": [
+      {
+        "texto": "Desestimada"
+      },
+      {
+        "texto": "Estimada",
+        "fallo": "En este supuesto el silencio es negativo: la rehabilitación tras inhabilitación es excepcional (art. 68.2 TREBEP)."
+      },
+      {
+        "texto": "Caducada",
+        "fallo": "El artículo 68.2 TREBEP no habla de caducidad, sino de solicitud desestimada por silencio."
+      },
+      {
+        "texto": "Prorrogada",
+        "fallo": "La ley no prorroga la solicitud: vencido el plazo sin resolución expresa le asigna un sentido negativo (art. 68.2 TREBEP)."
+      }
+    ],
+    "explicacion": "Tras una **inhabilitación**, la rehabilitación es excepcional y el silencio es **desestimatorio**. Si la causa fue la pérdida de la nacionalidad o la incapacidad permanente, desaparecida la causa, la rehabilitación se concede."
+  },
+  {
+    "tema": 9,
+    "ley": "TREBEP",
+    "art": "89",
+    "prueba": "El puesto de trabajo desempeñado se reservará, al menos, durante dos años. Transcurrido este periodo, dicha reserva lo será a un puesto en la misma localidad y de igual retribución",
+    "enunciado": "De acuerdo con el artículo 89.4 del texto refundido de la Ley del Estatuto Básico del Empleado Público, en la excedencia por cuidado de hijos el período mínimo de reserva del puesto de trabajo desempeñado es de:",
+    "opciones": [
+      {
+        "texto": "Dos años"
+      },
+      {
+        "texto": "Tres años",
+        "fallo": "Tres años es la duración máxima de la excedencia, no la de la reserva del puesto concreto (art. 89.4 TREBEP)."
+      },
+      {
+        "texto": "Un año",
+        "fallo": "El artículo 89.4 TREBEP garantiza la reserva del puesto desempeñado durante un mínimo de dos años."
+      },
+      {
+        "texto": "Seis meses",
+        "fallo": "Seis meses es la reserva inicial del puesto en la excedencia por violencia de género o violencia sexual (art. 89.5 TREBEP)."
+      }
+    ],
+    "explicacion": "La excedencia puede durar hasta tres años, pero el puesto concreto se reserva al menos **dos años**. Después la reserva es a un puesto en la misma localidad y de igual retribución."
+  },
+  {
+    "tema": 9,
+    "ley": "RGI",
+    "art": "48",
+    "prueba": "El plazo para tomar posesión será de tres días hábiles si no implica cambio de residencia del funcionario, o de un mes si comporta cambio de residencia o el reingreso al servicio activo",
+    "enunciado": "Una funcionaria en activo destinada en Cádiz obtiene por concurso un puesto en Zaragoza, lo que supone cambio de residencia. Según el artículo 48 del Real Decreto 364/1995, el plazo para tomar posesión será de:",
+    "opciones": [
+      {
+        "texto": "Un mes"
+      },
+      {
+        "texto": "Tres días hábiles",
+        "fallo": "Tres días hábiles es el plazo cuando el nuevo destino no implica cambio de residencia (art. 48.1)."
+      },
+      {
+        "texto": "Ocho días",
+        "fallo": "Ocho días es el plazo de las comisiones de servicios voluntarias con cambio de residencia (art. 64.4), no el de los concursos."
+      },
+      {
+        "texto": "Veinte días hábiles",
+        "fallo": "Veinte días hábiles es el máximo por el que puede diferirse el cese o prorrogarse la incorporación (art. 48.2)."
+      }
+    ],
+    "explicacion": "Tras un concurso se toma posesión en **tres días hábiles** si no hay cambio de residencia y en **un mes** si lo hay o si supone el reingreso. El plazo cuenta desde el día siguiente al cese."
+  },
+  {
+    "tema": 9,
+    "ley": "RGI",
+    "art": "11",
+    "prueba": "Estarán constituidos por un número impar de miembros, funcionarios de carrera, no inferior a cinco, debiendo designarse el mismo número de miembros suplentes",
+    "enunciado": "Según el artículo 11 del Real Decreto 364/1995, los Tribunales de selección para el ingreso en Cuerpos o Escalas de funcionarios estarán constituidos por un número impar de miembros, cuyo mínimo legal es de:",
+    "opciones": [
+      {
+        "texto": "Cinco"
+      },
+      {
+        "texto": "Tres",
+        "fallo": "El mínimo no es de tres miembros. El artículo 11 exige un número impar no inferior a cinco."
+      },
+      {
+        "texto": "Siete",
+        "fallo": "Un Tribunal puede tener siete miembros, pero el mínimo que fija el artículo 11 es de cinco."
+      },
+      {
+        "texto": "Nueve",
+        "fallo": "Un Tribunal puede tener nueve miembros, pero el mínimo que fija el artículo 11 es de cinco."
+      }
+    ],
+    "explicacion": "El Tribunal lo forman funcionarios de carrera en número **impar no inferior a cinco**, con igual número de suplentes. Todos deben tener titulación de nivel igual o superior al exigido para el ingreso."
+  },
+  {
+    "tema": 9,
+    "ley": "RGI",
+    "art": "13",
+    "prueba": "No podrán formar parte de los órganos de selección aquellos funcionarios que hubiesen realizado tareas de preparación de aspirantes a pruebas selectivas en los cinco años anteriores a la publicación de la correspondiente convocatoria",
+    "enunciado": "Un funcionario dejó de preparar opositores cuatro años antes de publicarse una convocatoria. Conforme al artículo 13 del Real Decreto 364/1995, ¿puede formar parte del Tribunal?",
+    "opciones": [
+      {
+        "texto": "No, porque no han pasado cinco años"
+      },
+      {
+        "texto": "Sí, porque han pasado más de tres años",
+        "fallo": "El período que hay que dejar transcurrir no es de tres años, sino de cinco (art. 13.2)."
+      },
+      {
+        "texto": "Sí, si no preparó a ninguno de los aspirantes",
+        "fallo": "La prohibición no depende de a quién preparó: alcanza a toda preparación de aspirantes en los cinco años anteriores (art. 13.2)."
+      },
+      {
+        "texto": "No, porque la prohibición es permanente",
+        "fallo": "La prohibición es temporal: se limita a los cinco años anteriores a la publicación de la convocatoria (art. 13.2)."
+      }
+    ],
+    "explicacion": "Quien haya preparado aspirantes en los **cinco años anteriores** a la publicación de la convocatoria no puede formar parte del órgano de selección. Con cuatro años transcurridos, la prohibición sigue vigente."
+  },
+  {
+    "tema": 9,
+    "ley": "RGI",
+    "art": "64",
+    "prueba": "Las citadas comisiones de servicios tendrán una duración máxima de un año prorrogable por otro en caso de no haberse cubierto el puesto con carácter definitivo",
+    "enunciado": "De conformidad con el artículo 64 del Real Decreto 364/1995, las comisiones de servicios para cubrir un puesto vacante tendrán una duración máxima de:",
+    "opciones": [
+      {
+        "texto": "Un año, prorrogable por otro"
+      },
+      {
+        "texto": "Un año, sin posibilidad de prórroga",
+        "fallo": "La duración es correcta, pero cabe prórroga por otro año si el puesto no se ha cubierto con carácter definitivo (art. 64.3)."
+      },
+      {
+        "texto": "Dos años, prorrogables por otro",
+        "fallo": "Dos años es el total posible sumando la prórroga, no la duración inicial (art. 64.3)."
+      },
+      {
+        "texto": "Seis meses, prorrogables por otros seis",
+        "fallo": "El artículo 64.3 no trabaja con períodos de seis meses, sino de un año."
+      }
+    ],
+    "explicacion": "La comisión de servicios dura como máximo **un año, prorrogable por otro** si el puesto no se ha cubierto definitivamente. Al funcionario se le reserva su puesto de trabajo."
+  },
+  {
+    "tema": 9,
+    "ley": "RSA",
+    "art": "22",
+    "prueba": "Si una vez solicitado el reingreso al servicio activo no se concede en el plazo de seis meses, el funcionario será declarado, de oficio, en la situación de excedencia forzosa",
+    "enunciado": "Un funcionario que perdió su puesto por una suspensión firme de dos años solicita en plazo el reingreso, pero pasan seis meses sin que se le conceda. Según el artículo 22 del Real Decreto 365/1995, será declarado de oficio en:",
+    "opciones": [
+      {
+        "texto": "Excedencia forzosa"
+      },
+      {
+        "texto": "Excedencia voluntaria por interés particular",
+        "fallo": "Esa es la consecuencia de no solicitar el reingreso en el tiempo señalado (art. 22.4). Aquí sí lo solicitó."
+      },
+      {
+        "texto": "Expectativa de destino",
+        "fallo": "La expectativa de destino corresponde a los afectados por una reasignación de efectivos (art. 12), no a quien termina una suspensión."
+      },
+      {
+        "texto": "Suspensión provisional",
+        "fallo": "La suspensión provisional es una medida preventiva durante un procedimiento judicial o disciplinario (art. 21), y aquí la responsabilidad ya se extinguió."
+      }
+    ],
+    "explicacion": "Si el suspenso **no pide** el reingreso, pasa a excedencia voluntaria por interés particular. Si lo **pide y no se le concede en seis meses**, pasa de oficio a **excedencia forzosa**, con efectos desde la extinción de la responsabilidad."
+  },
+  {
+    "tema": 9,
+    "ley": "TREBEP",
+    "art": "88",
+    "prueba": "obtengan destino en una Administración Pública distinta, serán declarados en la situación de servicio en otras Administraciones Públicas",
+    "enunciado": "Según los artículos 87 y 88 del texto refundido de la Ley del Estatuto Básico del Empleado Público, NO será declarado en servicios especiales el funcionario de carrera que:",
+    "opciones": [
+      {
+        "texto": "Obtenga por concurso destino en otra Administración Pública"
+      },
+      {
+        "texto": "Sea activado como reservista voluntario en las Fuerzas Armadas",
+        "fallo": "Sí da lugar a servicios especiales, conforme al artículo 87.1 l) TREBEP."
+      },
+      {
+        "texto": "Sea adscrito a los servicios del Defensor del Pueblo",
+        "fallo": "Sí da lugar a servicios especiales, conforme al artículo 87.1 d) TREBEP."
+      },
+      {
+        "texto": "Sea designado miembro del Consejo General del Poder Judicial",
+        "fallo": "Sí da lugar a servicios especiales, conforme al artículo 87.1 g) TREBEP."
+      }
+    ],
+    "explicacion": "Quien obtiene destino en otra Administración por transferencia o por provisión de puestos pasa a **servicio en otras Administraciones Públicas** (art. 88), no a servicios especiales. En esa situación conserva la condición de funcionario de su Administración de origen."
+  }
+]
